@@ -80,6 +80,16 @@
     "reason": "apertura no autonoma"
   },
   {
+    "slug": "colosseum-combo-tickets-inclusion-matrix",
+    "fact": "Twelve concern the underground and four the arena.",
+    "reason": "cifra \"12\" no encontrada"
+  },
+  {
+    "slug": "colosseum-combo-tickets-inclusion-matrix",
+    "fact": "Eight of the 16 learned it on site or within two days of the visit.",
+    "reason": "cifra \"8\" no esta en la frase"
+  },
+  {
     "slug": "colosseum-context-effect-what-predicts-good-visit",
     "fact": "The single largest negative in the clean data is cancellation at 1.26 stars, and no amount of Roman history rescues a tour that never happened.",
     "reason": "escala no textual"
@@ -210,6 +220,16 @@
     "reason": "apertura no autonoma"
   },
   {
+    "slug": "colosseum-opening-hours-and-best-time-to-visit-in-2026",
+    "fact": "All ten of those come from a set of one-to-three-star TripAdvisor reviews that our corpus gathered on purpose, and seven date from 2019.",
+    "reason": "voz editorial interna"
+  },
+  {
+    "slug": "colosseum-opening-hours-and-best-time-to-visit-in-2026",
+    "fact": "The traveler counts come from our corpus of 21,308 items, 8,903 of them reviews with a rating.",
+    "reason": "voz editorial interna"
+  },
+  {
     "slug": "colosseum-premium-tier-not-delivered-refunds",
     "fact": "That is thirteen cents on the dollar, after two rounds of complaint.",
     "reason": "apertura no autonoma"
@@ -241,8 +261,43 @@
   },
   {
     "slug": "colosseum-skip-the-line-timed-entry-explained",
-    "fact": "Skip-the-line is worth paying for.",
-    "reason": "sin cifra"
+    "fact": "That holds for every official ticket that enters the monument, from the €18 standard ticket to the €24 Full Experience tickets.",
+    "reason": "apertura no autonoma"
+  },
+  {
+    "slug": "colosseum-skip-the-line-timed-entry-explained",
+    "fact": "Thirty-six say it worked: they got in quickly or call it worth the money.",
+    "reason": "cifra \"36\" no esta en la frase"
+  },
+  {
+    "slug": "colosseum-skip-the-line-timed-entry-explained",
+    "fact": "Forty say they stood in a line anyway.",
+    "reason": "cifra \"40\" no esta en la frase"
+  },
+  {
+    "slug": "colosseum-skip-the-line-timed-entry-explained",
+    "fact": "Nine of the 40 had bought a tour from a seller on the square that same day.",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
+    "slug": "colosseum-skip-the-line-timed-entry-explained",
+    "fact": "Thirty-four of the 40 accounts of waiting date from 2018 and 2019, one from 2020 and five from 2023 and 2024.",
+    "reason": "cifra \"34\" no esta en la frase"
+  },
+  {
+    "slug": "colosseum-skip-the-line-timed-entry-explained",
+    "fact": "Three of those five waited more than an hour.",
+    "reason": "cifra \"3\" no esta en la frase"
+  },
+  {
+    "slug": "colosseum-skip-the-line-timed-entry-explained",
+    "fact": "Eleven more never reached a line: the booking was cancelled, moved to another hour or not honored on arrival, six of them from 2022 on.",
+    "reason": "cifra \"11\" no esta en la frase"
+  },
+  {
+    "slug": "colosseum-skip-the-line-timed-entry-explained",
+    "fact": "Eleven of the 36 positive ones are five-star reviews from one booking platform where almost every review has five stars; without them, 25 remain.",
+    "reason": "cifra \"11\" no esta en la frase"
   },
   {
     "slug": "colosseum-ticket-name-change-id-check",
@@ -436,8 +491,13 @@
   },
   {
     "slug": "colosseum-vs-vatican-which-to-visit-first",
-    "fact": "This accounts for the visit itself running slightly over, the transfer (20–40 minutes depending on transport), lunch, security at the second site, and a 15-minute buffer for the unexpected.",
-    "reason": "apertura no autonoma"
+    "fact": "On the first Sunday of the month the Colosseum is free, and the park's FAQ says free tickets cannot be booked: they are collected at the ticket offices.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "colosseum-vs-vatican-which-to-visit-first",
+    "fact": "Seventy-five of those reviews belong to tours that do both sites on the same day.",
+    "reason": "cifra \"75\" no esta en la frase"
   },
   {
     "slug": "commodus-passage-colosseum-secret-tunnel-2025",
@@ -703,6 +763,16 @@
     "slug": "what-to-see-near-the-colosseum",
     "fact": "Closer in, the Colle Oppio park (the Oppian Hill) is a public garden, open from 7.00 to dusk",
     "reason": "cifra \"7.00\" sin unidad ni escala"
+  },
+  {
+    "slug": "why-was-the-colosseum-important-why-is-it-famous",
+    "fact": "Britannica gives it some 50,000 seats.",
+    "reason": "cifra \"50,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "why-was-the-colosseum-important-why-is-it-famous",
+    "fact": "Platner and Ashby, writing in 1929, estimate 45,000 seats and room for about 5,000 standing where Britannica gives some 50,000 seats.",
+    "reason": "cifra \"45,000\" sin unidad ni escala"
   },
   {
     "slug": "why-was-the-roman-colosseum-built-the-untold-story",

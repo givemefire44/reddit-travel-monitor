@@ -2714,12 +2714,48 @@
       ]
     },
     "colosseum-combo-tickets-inclusion-matrix": {
-      "hash": "4f64d423da4e0336ef0a8c3f79252505ed76aba95d52d40593383c2de4e246b7",
+      "hash": "9f25a80718f204921fafa6b902d38ed0af89df535784f960cb2513a186cd163b",
       "candidatos": [
         {
-          "fact": "The official combined ticket costs €18 and includes the Colosseum, Roman Forum, and Palatine Hill — but not Arena, Underground, or Attic.",
+          "fact": "The standard ticket costs €18 and covers the first two levels.",
           "figures": [
             "€18"
+          ],
+          "topics": [
+            "tickets",
+            "pricing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The arena, the underground and the attic are three separate €24 tickets, and no ticket has both the underground and the attic.",
+          "figures": [
+            "€24"
+          ],
+          "topics": [
+            "tickets",
+            "pricing",
+            "underground",
+            "arena-floor"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "On the standard ticket, the park's page, read December 7, 2026, allows one entrance to the Forum and Palatine \"within 24 hours before or after the booking time at the Colosseum\".",
+          "figures": [
+            "24"
+          ],
+          "topics": [
+            "tickets",
+            "forum-palatine",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The SUPER sites, a group of restricted-access sites in the Forum and on the Palatine, are included in the 24H Only Arena ticket, in every Full Experience ticket and in the Forum Pass SUPER; holders of the standard ticket add them with a €4 supplement.",
+          "figures": [
+            "€4"
           ],
           "topics": [
             "tickets",
@@ -2729,124 +2765,275 @@
           "scale": null
         },
         {
-          "fact": "Standard guided combo tours covering Colosseum + Forum + Palatine run 2.5 hours according to multiple verifiable corpus items.",
+          "fact": "Visitors under 18 are entitled to a free ticket under the same regulation.",
           "figures": [
-            "2.5 hours"
+            "18"
           ],
           "topics": [
             "tickets",
-            "timing",
-            "forum-palatine"
+            "pricing",
+            "kids-families"
           ],
           "scale": null
         },
         {
-          "fact": "If Underground is the reason you are buying the combo, know that you are paying premium price for a 20–30 minute zone.",
+          "fact": "Its page describes entrance and exit from one side \"with visit only to the floor of the arena\", for 20 minutes.",
           "figures": [
-            "20-30"
+            "20"
           ],
           "topics": [
-            "underground",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "The trade-off: Adding Arena or Underground forces you onto a narrower booking window (1 week for Arena, weeks-ahead-and-sold-out for Underground) and a 20–30 minute window reviewers report on the Underground itself.",
-          "figures": [
-            "1 week",
-            "20-30"
-          ],
-          "topics": [
-            "underground",
             "arena-floor",
             "timing"
           ],
           "scale": null
         },
         {
-          "fact": "The official combined ticket costs €18, children free.",
+          "fact": "It costs the same €18 and covers a different part of the building, as the 24h ticket and the 24h Only Arena compared shows.",
           "figures": [
             "€18"
           ],
           "topics": [
             "tickets",
-            "pricing"
+            "pricing",
+            "arena-floor"
           ],
           "scale": null
         },
         {
-          "fact": "Trustpilot data on third-party combo resellers is sobering: across 424 items the platform-wide rating average sits at 1.63.",
+          "fact": "The underground is entered in accompanied groups of at most 25 people every 15 minutes, according to the same regulation.",
           "figures": [
-            "424",
-            "1.63"
+            "25",
+            "15"
           ],
           "topics": [
-            "operators",
-            "pricing"
-          ],
-          "scale": "Trustpilot: 424 items (avg rating 1.63)"
-        },
-        {
-          "fact": "GetYourGuide's average sits at 4.94 across 581 items — suggesting the operator-level execution gap matters more than the booking channel.",
-          "figures": [
-            "4.94",
-            "581"
-          ],
-          "topics": [
-            "operators",
-            "guides"
-          ],
-          "scale": "GetYourGuide: 581 items (avg rating 4.94)"
-        },
-        {
-          "fact": "Standard combo group sizes sit around 17 people.",
-          "figures": [
-            "17"
-          ],
-          "topics": [
-            "tickets",
-            "guides",
+            "underground",
             "logistics"
           ],
           "scale": null
         },
         {
-          "fact": "Premium small-group products cap at 7 (the GetYourGuide product slug \"max-7-ppl\" makes this explicit).",
+          "fact": "The attic ticket's page, in a notice dated from November 9, 2026, says groups of up to 25 are admitted every 30 minutes and that the panoramic lift is reserved for people with reduced mobility.",
           "figures": [
-            "7"
+            "25",
+            "30"
           ],
           "topics": [
-            "guides",
-            "logistics",
-            "kids-families"
+            "tickets",
+            "accessibility",
+            "logistics"
           ],
           "scale": null
         },
         {
-          "fact": "One reviewer documents booking a 12:00 tour with Colosseum entry not until 13:45 — a 1h45m gap filled by the Forum and Palatine portion.",
+          "fact": "The park's opening times page says sales for the Colosseum open 30 days before the date of the visit; the Full Experience Arena page says 7 days, and adds the ticket offices on the day of the visit.",
           "figures": [
-            "12:00",
-            "13:45",
-            "1h45m"
+            "30",
+            "7"
           ],
           "topics": [
+            "tickets",
             "timing",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The regulation adds a cap for the underground: a buyer can purchase at most 8 underground tickets per day.",
+          "figures": [
+            "8"
+          ],
+          "topics": [
+            "underground",
+            "tickets",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The Full Experience pages say the ticket \"is valid for 2 consecutive days\", with the Forum entrance on the day before or the day after the Colosseum.",
+          "figures": [
+            "2"
+          ],
+          "topics": [
+            "tickets",
+            "timing",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The ticket pages give a last access time for each ticket: 3.00 pm for Full Experience Arena, 4.40 pm for the underground, 6.00 pm for Only Arena.",
+          "figures": [
+            "3.00 pm",
+            "4.40 pm",
+            "6.00 pm"
+          ],
+          "topics": [
+            "tickets",
+            "timing",
+            "underground",
+            "arena-floor"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "They do not say which season those times belong to, and the opening times page gives 3.30 pm as the last admission from October 25, 2026 to February 28, 2027.",
+          "figures": [
+            "3.30 pm"
+          ],
+          "topics": [
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The attic page states a maximum of 8 persons per visit in one line and a maximum of 25 visitors per visit in another.",
+          "figures": [
+            "8",
+            "25"
+          ],
+          "topics": [
+            "tickets",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Between $86 and $194, our catalog has no tour with the underground.",
+          "figures": [
+            "$86",
+            "$194"
+          ],
+          "topics": [
+            "pricing",
+            "underground",
+            "guides",
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The park sells guided options of its own: the official ticketing site, read December 5, 2026, lists the underground ticket with an educational tour at €32 and an educational tour of the Colosseum at €26.",
+          "figures": [
+            "€32",
+            "€26"
+          ],
+          "topics": [
+            "pricing",
+            "underground",
+            "guides",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "It lists the full entry ticket at €20 without online booking and €20 plus €5 with booking on the official website, and €22 and €22 plus €5 from January 1, 2027.",
+          "figures": [
+            "€20",
+            "€5",
+            "€22"
+          ],
+          "topics": [
+            "pricing",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The Forum Pass SUPER costs €18, needs no time reservation and, per its page, \"does not allow access to the Colosseum\".",
+          "figures": [
+            "€18"
+          ],
+          "topics": [
+            "pricing",
             "forum-palatine",
             "tickets"
           ],
           "scale": null
         },
         {
-          "fact": "One verified case shows a 12:00 tour booking with Colosseum entry at 13:45 — a 1h45m gap filled by the Forum and Palatine portion.",
+          "fact": "We counted 32 first-hand accounts of travelers who got less of the Colosseum than they thought they had bought.",
           "figures": [
-            "12:00",
-            "13:45",
-            "1h45m"
+            "32"
           ],
           "topics": [
-            "timing",
-            "forum-palatine"
+            "tickets",
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "In 16 accounts, the ticket did what the official page says and the buyer had assumed more; the table lists them by ticket.",
+          "figures": [
+            "16"
+          ],
+          "topics": [
+            "tickets",
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Twelve concern the underground and four the arena.",
+          "figures": [
+            "12",
+            "4"
+          ],
+          "topics": [
+            "underground",
+            "arena-floor",
+            "operators"
+          ],
+          "scale": "In the other 16, the listing named the area and the operator removed it or did not deliver it."
+        },
+        {
+          "fact": "Eight of the 16 learned it on site or within two days of the visit.",
+          "figures": [
+            "8",
+            "16",
+            "two"
+          ],
+          "topics": [
+            "operators",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Nine accounts describe leaving the Forum-Palatine area and not being let back in, or returning when the ticket no longer worked; three say they bought another ticket.",
+          "figures": [
+            "Nine",
+            "three"
+          ],
+          "topics": [
+            "forum-palatine",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The Full Experience Underground and Arena ticket, €24, includes both.",
+          "figures": [
+            "€24"
+          ],
+          "topics": [
+            "tickets",
+            "pricing",
+            "underground",
+            "arena-floor"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The Full Experience Arena ticket, also €24, and the 24H Only Arena ticket, €18, include the arena without the underground.",
+          "figures": [
+            "€24",
+            "€18"
+          ],
+          "topics": [
+            "tickets",
+            "pricing",
+            "arena-floor"
           ],
           "scale": null
         }
@@ -5310,233 +5497,436 @@
       ]
     },
     "colosseum-opening-hours-and-best-time-to-visit-in-2026": {
-      "hash": "788326b9934de8afbdedc17c94023d606bbfe4fb3fde518e10ba5a29217a6656",
+      "hash": "ea82b454ce81626940d9f87ef675240881416e95fc93dd9a11d67cf148ec0934",
       "candidatos": [
         {
-          "fact": "The Colosseum opens daily at 8:30 AM year-round, with closing times ranging from 4:30 PM in winter to 7:15 PM in summer.",
+          "fact": "The Colosseum opens at 8:30 am all year.",
           "figures": [
-            "8:30 AM",
-            "4:30 PM",
-            "7:15 PM"
+            "8:30 am"
           ],
           "topics": [
             "timing"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "Last entry is always 1 hour before closing, regardless of the season.",
+          "fact": "Until February 28, 2027 it closes at 4:30 pm, with last admission at 3:30 pm.",
           "figures": [
-            "1 hour"
+            "February 28, 2027",
+            "4:30 pm",
+            "3:30 pm"
           ],
           "topics": [
             "timing"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "The Colosseum is least crowded right at opening (around 8:30–9:30 am) and again in the final hours before closing, especially outside peak summer.",
+          "fact": "The park's regulation moves closing to 5:30 pm in March, 7:15 pm from the last Sunday of March to September 30, and 6:30 pm in October.",
           "figures": [
-            "8:30–9:30 am"
+            "5:30 pm",
+            "7:15 pm",
+            "6:30 pm"
           ],
           "topics": [
-            "crowds",
             "timing"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "The Colosseum is closed on December 25 and January 1.",
+          "fact": "It is closed on December 25 and January 1.",
           "figures": [
             "December 25",
             "January 1"
           ],
           "topics": [
             "timing"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "From 2 January to 28 February, the Colosseum runs on a winter schedule of 8:30 am to 4:30 pm, with last entry at 3:30 pm.",
+          "fact": "Worked out from that rule, the 2027 changes fall on March 28 and October 31.",
           "figures": [
-            "2 January",
-            "28 February",
-            "8:30 am",
-            "4:30 pm",
-            "3:30 pm"
+            "March 28",
+            "October 31"
           ],
           "topics": [
             "timing"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "From 1 March until the last Saturday of March, closing is extended to 5:30 pm, giving visitors an extra hour in the late afternoon as daylight increases.",
+          "fact": "The regulation puts last admission one hour before closing in every period, and says the ticket office closes 75 minutes before the park does.",
           "figures": [
-            "1 March",
+            "one hour",
+            "75 minutes"
+          ],
+          "topics": [
+            "timing",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The schedule from late March to September adds two hours and 45 minutes at the end of the day, in the months when reviews report heat.",
+          "figures": [
+            "two hours and 45 minutes"
+          ],
+          "topics": [
+            "timing",
+            "weather"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The opening times page lists two closing days: December 25, 2026 and January 1, 2027.",
+          "figures": [
+            "December 25, 2026",
+            "January 1, 2027"
+          ],
+          "topics": [
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The same page lists free admission in one line: \"first Sunday of the month, 25 April, 2 June, 4 November\".",
+          "figures": [
+            "25 April",
+            "2 June",
+            "4 November"
+          ],
+          "topics": [
+            "pricing",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Last admission is one hour before closing, so it moves with the season: 3:30 pm now, 4:30 pm in March, 6:15 pm from the last Sunday of March to September 30, 5:30 pm in October.",
+          "figures": [
+            "one hour",
+            "3:30 pm",
+            "4:30 pm",
+            "6:15 pm",
             "5:30 pm"
           ],
           "topics": [
             "timing"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "From the last Sunday in March through 30 September, the Colosseum follows its longest schedule of the year, remaining open until 7:15 pm, with last entry at 6:15 pm.",
+          "fact": "The ticket office closes 15 minutes before that.",
           "figures": [
-            "30 September",
-            "7:15 pm",
-            "6:15 pm"
+            "15 minutes"
           ],
           "topics": [
+            "tickets",
             "timing"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "From 1 October to the last Saturday of October, closing time steps down to 6:30 pm, still allowing for late-afternoon visits but with shorter daylight compared to summer.",
+          "fact": "The regulation limits the stay in the Colosseum to 75 minutes with a 24h ticket and 90 minutes with a Full Experience ticket, and the park's ticket pages, read December 7, 2026, repeat it.",
           "figures": [
-            "1 October",
-            "6:30 pm"
+            "75 minutes",
+            "90 minutes"
           ],
           "topics": [
+            "tickets",
             "timing"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "From the last Sunday of October through 31 December, the Colosseum returns to its winter schedule of 8:30 am to 4:30 pm, with last entry at 3:30 pm.",
+          "fact": "The standard ticket page advises arriving at the entrance 15 minutes before the booked time.",
           "figures": [
-            "31 December",
-            "8:30 am",
-            "4:30 pm",
-            "3:30 pm"
+            "15 minutes"
           ],
           "topics": [
+            "tickets",
             "timing"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "The Roman Forum and Palatine Hill follow a very similar seasonal pattern to the Colosseum, but generally open at 9:00 am instead of 8:30 am.",
+          "fact": "Five first-hand accounts say staff closed areas or moved visitors toward the exit before the posted closing time; three of the five are reviews of the Roman Forum.",
+          "figures": [
+            "Five",
+            "three",
+            "five"
+          ],
+          "topics": [
+            "timing",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The Roman Forum-Palatine area opens at 9:00 am, half an hour after the Colosseum, and the regulation gives it the same closing times in every period, with last admission one hour before.",
           "figures": [
             "9:00 am",
-            "8:30 am"
+            "half an hour",
+            "one hour"
           ],
           "topics": [
             "timing",
             "forum-palatine"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "Between late October and the end of February, opening hours are 9:00 am to 4:30 pm, and in March closing moves to 5:30 pm until the last Saturday of the month.",
+          "fact": "The park's Forum Pass SUPER ticket page, read December 7, 2026, says access to the SUPER sites runs from 9:30 am until one hour before closing time.",
           "figures": [
-            "9:00 am",
-            "4:30 pm",
-            "5:30 pm"
+            "9:30 am",
+            "one hour"
           ],
           "topics": [
-            "timing",
-            "forum-palatine"
-          ]
+            "tickets",
+            "forum-palatine",
+            "timing"
+          ],
+          "scale": null
         },
         {
-          "fact": "From the last Sunday of March to the end of September, hours extend to 9:00 am to 7:15 pm, matching the longer Colosseum schedule.",
+          "fact": "The regulation says it gives one timed entry to the Colosseum and one entry to the Forum-Palatine area with no set time, within the 24 hours before or after the Colosseum booking.",
           "figures": [
-            "9:00 am",
-            "7:15 pm"
+            "24 hours"
           ],
           "topics": [
-            "timing",
+            "tickets",
             "forum-palatine"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "In early October, closing shifts gradually to around 6:30 pm before returning to the winter timetable later in the month.",
+          "fact": "Five reviews describe entering the Forum or the Palatine at or near opening, and all five found it quiet or without a line; three of them add that it was busier by late morning or noon.",
           "figures": [
-            "6:30 pm"
+            "Five",
+            "five",
+            "three"
           ],
           "topics": [
-            "timing",
-            "forum-palatine"
-          ]
+            "crowds",
+            "forum-palatine",
+            "timing"
+          ],
+          "scale": null
         },
         {
-          "fact": "The busiest period is late morning to mid-afternoon, roughly between 11:00 am and 3:00 pm, when both crowds and temperatures peak.",
+          "fact": "Twenty first-hand accounts say when they entered at or near opening and what they found.",
           "figures": [
-            "11:00 am",
-            "3:00 pm"
+            "Twenty"
           ],
           "topics": [
             "crowds",
             "timing"
-          ]
+          ],
+          "scale": "The park pages we read give no visitor numbers by hour."
         },
         {
-          "fact": "Summer, from June to August, is the busiest and hottest period of the year, with temperatures often exceeding 30–35°C.",
+          "fact": "Ten found it quiet or walked in with little wait: five at the Colosseum and five at the Forum.",
           "figures": [
-            "30–35°C"
+            "Ten",
+            "five",
+            "five"
           ],
           "topics": [
-            "weather",
+            "crowds",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "All ten of those come from a set of one-to-three-star TripAdvisor reviews that our corpus gathered on purpose, and seven date from 2019.",
+          "figures": [
+            "ten",
+            "seven",
+            "2019"
+          ],
+          "topics": [
             "crowds"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "Additional free-entry days may occur on national holidays such as April 25, June 2 and November 4.",
+          "fact": "Three are from 2023 or later.",
           "figures": [
-            "April 25",
-            "June 2",
-            "November 4"
+            "Three",
+            "2023"
           ],
           "topics": [
-            "tickets",
-            "pricing"
-          ]
+            "crowds"
+          ],
+          "scale": null
         },
         {
-          "fact": "A visit to the Colosseum alone typically takes around 1.5 to 2 hours, while a full visit including the Roman Forum and Palatine Hill usually requires at least 3 to 4 hours in total.",
+          "fact": "Twelve reviews name a day or say weekday or weekend, and they point both ways: five were crowded on a Friday, Saturday or Sunday, three were crowded on a weekday, and four were not crowded, one of them on a Sunday at 9:00 am.",
           "figures": [
-            "1.5",
-            "2 hours",
-            "3 to 4 hours"
+            "Twelve",
+            "five",
+            "three",
+            "four",
+            "9:00 am"
           ],
           "topics": [
-            "timing",
-            "logistics"
-          ]
-        },
-        {
-          "fact": "For a standard self-guided visit of the Colosseum, including the main levels and viewpoints, 60 to 90 minutes is generally sufficient.",
-          "figures": [
-            "60 to 90 minutes"
-          ],
-          "topics": [
-            "timing",
-            "logistics"
-          ]
-        },
-        {
-          "fact": "The Roman Forum and Palatine Hill together usually take between 1.5 and 2.5 hours, depending on how deeply you explore the ruins and viewpoints.",
-          "figures": [
-            "1.5",
-            "2.5 hours"
-          ],
-          "topics": [
-            "timing",
-            "forum-palatine"
-          ]
-        },
-        {
-          "fact": "Guided tours that include all three sites typically last around 2.5 to 3 hours, offering a structured experience but less flexibility.",
-          "figures": [
-            "2.5 to 3 hours"
-          ],
-          "topics": [
-            "guides",
+            "crowds",
             "timing"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "Always arrive 15–30 minutes before your time slot.",
+          "fact": "The mean daily high is 87°F in July and August, about 30°C, and 53°F in January.",
           "figures": [
-            "15–30 minutes"
+            "87°F",
+            "30°C",
+            "53°F"
           ],
           "topics": [
-            "logistics",
+            "weather"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "We counted 123 reviews in which the traveler says it was hot during their own visit to the Colosseum or the Forum and the month can be established.",
+          "figures": [
+            "123"
+          ],
+          "topics": [
+            "weather"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Eighty-eight of them, 72 percent, are visits in June, July or August.",
+          "figures": [
+            "Eighty-eight",
+            "72 percent"
+          ],
+          "topics": [
+            "weather"
+          ],
+          "scale": "We counted 123 reviews in which the traveler says it was hot during their own visit to the Colosseum or the Forum and the month can be established."
+        },
+        {
+          "fact": "September has 18, April 12, May 4 and October 1.",
+          "figures": [
+            "18",
+            "12",
+            "4",
+            "1"
+          ],
+          "topics": [
+            "weather"
+          ],
+          "scale": "We counted 123 reviews in which the traveler says it was hot during their own visit to the Colosseum or the Forum and the month can be established."
+        },
+        {
+          "fact": "Among TripAdvisor reviews that state the month of the visit, 78 of 865 from June to August mention heat on the day, about 9 percent.",
+          "figures": [
+            "78",
+            "865",
+            "9 percent"
+          ],
+          "topics": [
+            "weather"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "For April, May and September it is 29 of 1,140, under 3 percent.",
+          "figures": [
+            "29",
+            "1,140",
+            "3 percent"
+          ],
+          "topics": [
+            "weather"
+          ],
+          "scale": "Among TripAdvisor reviews that state the month of the visit, 78 of 865 from June to August mention heat on the day, about 9 percent."
+        },
+        {
+          "fact": "For October to March it is 1 of 1,598.",
+          "figures": [
+            "1",
+            "1,598"
+          ],
+          "topics": [
+            "weather"
+          ],
+          "scale": "Among TripAdvisor reviews that state the month of the visit, 78 of 865 from June to August mention heat on the day, about 9 percent."
+        },
+        {
+          "fact": "Thirty first-hand accounts describe a visit between November and February and say how busy it was.",
+          "figures": [
+            "Thirty"
+          ],
+          "topics": [
+            "crowds",
             "timing"
-          ]
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Twenty-three report heavy crowds or long lines: ten in February, six in January, four in December and three in November.",
+          "figures": [
+            "Twenty-three",
+            "ten",
+            "six",
+            "four",
+            "three"
+          ],
+          "topics": [
+            "crowds"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Seven report few people or a short wait.",
+          "figures": [
+            "Seven"
+          ],
+          "topics": [
+            "crowds"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Nineteen of the 23 come from the one-to-three-star set, and 14 date from 2018 to 2020.",
+          "figures": [
+            "Nineteen",
+            "23",
+            "14",
+            "2018",
+            "2020"
+          ],
+          "topics": [
+            "crowds"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Outside that set the split is four busy to five quiet, too few to rank the months.",
+          "figures": [
+            "four",
+            "five"
+          ],
+          "topics": [
+            "crowds"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The traveler counts come from our corpus of 21,308 items, 8,903 of them reviews with a rating.",
+          "figures": [
+            "21,308",
+            "8,903"
+          ],
+          "topics": [
+            "crowds"
+          ],
+          "scale": null
         }
       ]
     },
@@ -6370,24 +6760,193 @@
       ]
     },
     "colosseum-skip-the-line-timed-entry-explained": {
-      "hash": "1538df283d8c808b4ffc725d4c6b2606d9c1730088d7d7514ddcc1092e916fe2",
+      "hash": "a19b97187b3225f77ef8e14dccd05f1b85f87b4016a57d974b6d8748d7b0f869",
       "candidatos": [
         {
-          "fact": "You skip the ticket-purchase line (which can run an hour on busy days), but security, Forum entry, group formation, and headset distribution remain.",
+          "fact": "Every official ticket that enters the Colosseum, the €18 standard one included, is sold with a time slot.",
           "figures": [
-            "an hour"
+            "€18"
           ],
           "topics": [
+            "tickets",
             "skip-the-line",
-            "timing",
-            "logistics"
+            "pricing"
           ],
           "scale": null
         },
         {
-          "fact": "Your booked time may not match your entry time (1h45m gap documented).",
+          "fact": "That holds for every official ticket that enters the monument, from the €18 standard ticket to the €24 Full Experience tickets.",
           "figures": [
-            "1h45m"
+            "€18",
+            "€24"
+          ],
+          "topics": [
+            "tickets",
+            "pricing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Its opening-times page, read December 7, 2026, says ticket sales come with \"compulsory reservation of the time slot\" for entry to the Colosseum and open 30 days before the visit.",
+          "figures": [
+            "30 days"
+          ],
+          "topics": [
+            "tickets",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "and the regulation says it closes 75 minutes before the park does",
+          "figures": [
+            "75 minutes"
+          ],
+          "topics": [
+            "tickets",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The regulation caps the stay at 75 minutes for 24h tickets and 90 minutes for Full Experience tickets, and ties that cap to the limit on visitor numbers: its appendix puts the monument's capacity at 3,200 people at once.",
+          "figures": [
+            "75 minutes",
+            "90 minutes",
+            "3,200"
+          ],
+          "topics": [
+            "timing",
+            "tickets",
+            "crowds"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The standard ticket gives one entry to the Roman Forum and Palatine at any moment within the 24 hours before or after the booked Colosseum time.",
+          "figures": [
+            "24 hours"
+          ],
+          "topics": [
+            "tickets",
+            "timing",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The regulation sends a party of more than 8 people, with a guide and the same booked time, through the entrance reserved for groups, with radios.",
+          "figures": [
+            "8"
+          ],
+          "topics": [
+            "guides",
+            "logistics",
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Three of the reviews we read place a wait there, of 15, 30 and 50 minutes; two date from 2019 and one has no date.",
+          "figures": [
+            "15",
+            "30",
+            "50 minutes",
+            "2019"
+          ],
+          "topics": [
+            "forum-palatine",
+            "crowds",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Thirty-six say it worked: they got in quickly or call it worth the money.",
+          "figures": [
+            "36"
+          ],
+          "topics": [
+            "skip-the-line",
+            "crowds"
+          ],
+          "scale": "In our corpus, 36 reviewers with a skip-the-line booking said it worked and 40 still waited, 34 of them in 2018 and 2019."
+        },
+        {
+          "fact": "Forty say they stood in a line anyway.",
+          "figures": [
+            "40"
+          ],
+          "topics": [
+            "skip-the-line",
+            "crowds"
+          ],
+          "scale": "In our corpus, 36 reviewers with a skip-the-line booking said it worked and 40 still waited, 34 of them in 2018 and 2019."
+        },
+        {
+          "fact": "Three waited about 30 minutes, 13 between 31 and 60 minutes, and 17 more than an hour.",
+          "figures": [
+            "30 minutes",
+            "13",
+            "31",
+            "60 minutes",
+            "17"
+          ],
+          "topics": [
+            "crowds",
+            "skip-the-line",
+            "timing"
+          ],
+          "scale": "Thirty-three of those 40 give a length."
+        },
+        {
+          "fact": "Nine of the 40 had bought a tour from a seller on the square that same day.",
+          "figures": [
+            "9",
+            "40"
+          ],
+          "topics": [
+            "skip-the-line",
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Thirty-four of the 40 accounts of waiting date from 2018 and 2019, one from 2020 and five from 2023 and 2024.",
+          "figures": [
+            "34",
+            "40",
+            "2018",
+            "2019",
+            "2020",
+            "2023",
+            "2024"
+          ],
+          "topics": [
+            "skip-the-line",
+            "timing",
+            "crowds"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Three of those five waited more than an hour.",
+          "figures": [
+            "3",
+            "5"
+          ],
+          "topics": [
+            "skip-the-line",
+            "crowds"
+          ],
+          "scale": "Thirty-four of the 40 accounts of waiting date from 2018 and 2019, one from 2020 and five from 2023 and 2024."
+        },
+        {
+          "fact": "Among the 36 who say it worked, 21 date from 2022 or later.",
+          "figures": [
+            "36",
+            "21",
+            "2022"
           ],
           "topics": [
             "skip-the-line",
@@ -6396,135 +6955,63 @@
           "scale": null
         },
         {
-          "fact": "The €18 standard combo — Colosseum + Forum + Palatine, children free — includes timed entry on the official site.",
+          "fact": "Eleven more never reached a line: the booking was cancelled, moved to another hour or not honored on arrival, six of them from 2022 on.",
           "figures": [
+            "11",
+            "6",
+            "2022"
+          ],
+          "topics": [
+            "skip-the-line",
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Eleven of the 36 positive ones are five-star reviews from one booking platform where almost every review has five stars; without them, 25 remain.",
+          "figures": [
+            "11",
+            "36",
+            "25"
+          ],
+          "topics": [
+            "skip-the-line",
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "On December 7, 2026, nearly two in three of the active Colosseum tour pages in this site's own catalog, Vatican combinations aside, carried a skip-the-line label.",
+          "figures": [
+            "two in three"
+          ],
+          "topics": [
+            "skip-the-line",
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "In our catalog, guided group tours of the Colosseum, Roman Forum and Palatine on the standard levels start at $38–$96 (prices last checked December 7, 2026), against €18 for the official standard ticket.",
+          "figures": [
+            "$38–$96",
             "€18"
           ],
           "topics": [
             "pricing",
             "tickets",
-            "skip-the-line"
+            "guides"
           ],
           "scale": null
         },
         {
-          "fact": "Above Standard sit the premium tiers: Arena Floor (gladiator-level, 7-day release), Underground (hypogeum, sells out in seconds), Attic (upper tier), and Night (seasonal; about 7 days ahead in 2025, by travelers' accounts).",
+          "fact": "The regulation allows entry from 15 minutes before the printed time to 15 minutes after.",
           "figures": [
-            "7-day",
-            "7 days"
+            "15 minutes"
           ],
           "topics": [
-            "arena-floor",
-            "underground",
             "tickets",
-            "night-tours"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "You book premium tiers (7 days for Arena, weeks for Underground) and pay 2–3× the €18 base.",
-          "figures": [
-            "7 days",
-            "2–3×",
-            "€18"
-          ],
-          "topics": [
-            "pricing",
-            "arena-floor",
-            "underground",
-            "tickets"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "The Trustpilot corpus (1.63 avg, 424 reviews) documents the failure modes:",
-          "figures": [
-            "1.63",
-            "424"
-          ],
-          "topics": [
-            "operators",
-            "tickets"
-          ],
-          "scale": "Trustpilot: 424 items (avg rating 1.63)"
-        },
-        {
-          "fact": "GetYourGuide (4.94 avg, 581 reviews) provides platform-level dispute resolution that pure resellers do not.",
-          "figures": [
-            "4.94",
-            "581"
-          ],
-          "topics": [
-            "operators",
-            "tickets"
-          ],
-          "scale": "GetYourGuide: 581 items (avg rating 4.94)"
-        },
-        {
-          "fact": "Skip-the-line is worth paying for.",
-          "figures": [],
-          "topics": [
-            "skip-the-line"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "The ticket-purchase queue at the Colosseum can run an hour on busy days, and timed entry eliminates it.",
-          "figures": [
-            "an hour"
-          ],
-          "topics": [
-            "skip-the-line",
-            "timing",
-            "crowds"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "You pay 2–3× the €18 official price for a timed-entry slot.",
-          "figures": [
-            "2–3×",
-            "€18"
-          ],
-          "topics": [
-            "pricing",
-            "skip-the-line",
-            "tickets"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "You save up to an hour at the ticket window on busy days — real, measurable value — while accepting that security, Forum entry, and group formation remain.",
-          "figures": [
-            "an hour"
-          ],
-          "topics": [
-            "skip-the-line",
-            "timing",
-            "crowds"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Arrive 30 minutes early to handle the meeting-point layer.",
-          "figures": [
-            "30 minutes"
-          ],
-          "topics": [
-            "logistics",
-            "timing",
-            "skip-the-line"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "\"I found that the Hypogeum and Attic tickets were unavailable within seconds of release. I think the third party sites use automated bots to scoop them up.\"",
-          "figures": [
-            "seconds"
-          ],
-          "topics": [
-            "underground",
-            "tickets"
+            "timing"
           ],
           "scale": null
         }
@@ -10699,23 +11186,14 @@
       ]
     },
     "colosseum-vs-vatican-which-to-visit-first": {
-      "hash": "52fea3f11e031a1c4fda0df48f6ab5ffdc95911beaf2523207b84f9278e1d8e2",
+      "hash": "a818c7c865a14bb4e2ddb90162c3cf7ad371437f8074c37f4821ebab6b13b4b4",
       "candidatos": [
         {
-          "fact": "The Colosseum + Forum + Palatine Hill takes 3 to 3.5 hours.",
+          "fact": "Until February 28, 2027, the Colosseum's last admission is 3:30 pm and the Vatican Museums' final entry is 6:00 pm, Monday to Saturday: the Colosseum cannot be left for late.",
           "figures": [
-            "3 to 3.5 hours"
-          ],
-          "topics": [
-            "timing",
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "The Vatican Museums + Sistine Chapel + St. Peter's takes 3 to 5 hours.",
-          "figures": [
-            "3 to 5 hours"
+            "February 28, 2027",
+            "3:30 pm",
+            "6:00 pm"
           ],
           "topics": [
             "timing"
@@ -10723,289 +11201,295 @@
           "scale": null
         },
         {
-          "fact": "Both can fit in one day with timed tickets booked at least 4 hours apart.",
+          "fact": "A standard Colosseum visit is capped at 75 minutes; the Museums publish no visit length.",
           "figures": [
-            "4 hours"
+            "75 minutes"
           ],
           "topics": [
-            "timing",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The park's standard ticket costs €18 (ticket page read December 7, 2026).",
+          "figures": [
+            "€18"
+          ],
+          "topics": [
+            "pricing",
             "tickets"
           ],
           "scale": null
         },
         {
-          "fact": "The Colosseum itself takes 1 to 1.5 hours (longer with underground or arena floor access).",
+          "fact": "The Full Experience ticket with the arena costs €24 and is valid for two consecutive days.",
           "figures": [
-            "1 to 1.5 hours"
+            "€24"
           ],
           "topics": [
-            "timing",
-            "underground",
+            "pricing",
+            "tickets",
             "arena-floor"
           ],
           "scale": null
         },
         {
-          "fact": "The Roman Forum and Palatine Hill share the same archaeological park and require an additional 1.5 to 2 hours to walk through at a reasonable pace.",
+          "fact": "The Vatican Museums' price page, read December 5, 2026, lists a full ticket at €20 without online booking and €20 plus €5 with booking on the Museums' own website.",
           "figures": [
-            "1.5 to 2 hours"
+            "€20",
+            "€5"
           ],
           "topics": [
-            "timing",
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "The Vatican Museums span over 7 kilometers of galleries.",
-          "figures": [
-            "7 kilometers"
-          ],
-          "topics": [
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Even a focused highlights route (Gallery of Maps, Raphael Rooms, Sistine Chapel) takes 2 to 2.5 hours.",
-          "figures": [
-            "2 to 2.5 hours"
-          ],
-          "topics": [
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "A deeper visit — adding the Pinacoteca, the Egyptian collection, and the Borgia Apartments — can easily run 3 to 4 hours.",
-          "figures": [
-            "3 to 4 hours"
-          ],
-          "topics": [
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "If you enter from the museum via the Sistine Chapel shortcut (available on guided tours), it adds about 30 to 45 minutes.",
-          "figures": [
-            "30 to 45 minutes"
-          ],
-          "topics": [
-            "timing",
-            "guides"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "If you exit the museum and re-enter the Basilica via St. Peter's Square, add 45 to 90 minutes including the outdoor security queue.",
-          "figures": [
-            "45 to 90 minutes"
-          ],
-          "topics": [
-            "timing",
-            "skip-the-line"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Climbing the dome adds another 30 to 45 minutes on top.",
-          "figures": [
-            "30 to 45 minutes"
-          ],
-          "topics": [
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Total for both in one day: 7 to 9 hours including visits, transfer, lunch, and buffer.",
-          "figures": [
-            "7 to 9 hours"
-          ],
-          "topics": [
-            "timing",
-            "logistics"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "By early afternoon, summer temperatures regularly exceed 33°C (91°F) and the stone radiates heat.",
-          "figures": [
-            "33°C",
-            "91°F"
-          ],
-          "topics": [
-            "weather",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Book the earliest Colosseum entry (8:30 or 9:00 a.m.), walk the Forum while the air is still bearable, finish by noon, take a proper lunch break, and head to the air-conditioned Vatican Museums for the afternoon.",
-          "figures": [
-            "8:30",
-            "9:00"
-          ],
-          "topics": [
-            "timing",
-            "forum-palatine",
-            "crowds"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "When heat is not a factor, starting with the Vatican makes sense because the Museums are most crowded between 10:00 a.m. and 1:00 p.m. — entering at 9:00 gives you the quietest window for the Raphael Rooms and Sistine Chapel.",
-          "figures": [
-            "10:00 a.m.",
-            "1:00 p.m.",
-            "9:00"
-          ],
-          "topics": [
-            "crowds",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "This accounts for the visit itself running slightly over, the transfer (20–40 minutes depending on transport), lunch, security at the second site, and a 15-minute buffer for the unexpected.",
-          "figures": [
-            "20–40 minutes",
-            "15-minute"
-          ],
-          "topics": [
-            "timing",
-            "logistics"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "If your Colosseum entry is at 9:00, do not book the Vatican before 13:00.",
-          "figures": [
-            "9:00",
-            "13:00"
-          ],
-          "topics": [
-            "timing",
+            "pricing",
             "tickets"
           ],
           "scale": null
         },
         {
-          "fact": "Taxi 15–20 min, metro 25–35 min (Line B Colosseo → Termini, Line A → Ottaviano).",
+          "fact": "It already shows the next price: €22, and €22 plus €5, from January 1, 2027.",
           "figures": [
-            "15–20 min",
-            "25–35 min"
-          ],
-          "topics": [
-            "logistics",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "From the last Sunday of October to the end of February the Forum stops admitting at 3:30 PM and closes at 4:30 PM: in those months use the Forum admission on the next morning.",
-          "figures": [
-            "3:30 PM",
-            "4:30 PM"
-          ],
-          "topics": [
-            "forum-palatine",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Both itineraries total approximately 8 to 9 hours from first entry to final exit.",
-          "figures": [
-            "8 to 9 hours"
-          ],
-          "topics": [
-            "timing",
-            "logistics"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "The transfer between sites takes 20 to 30 minutes by taxi or ride-share, and 30 to 40 minutes by metro including walking to and from stations.",
-          "figures": [
-            "20 to 30 minutes",
-            "30 to 40 minutes"
-          ],
-          "topics": [
-            "logistics",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Full-day combo tours (Vatican morning + Colosseum afternoon, approximately 8 hours) exist on GetYourGuide and Viator and are widely reviewed as the safest way to outsource the schedule.",
-          "figures": [
-            "8 hours"
-          ],
-          "topics": [
-            "operators",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Prices range from €90 to €140 per person for standard group combos, and €200+ for small-group or private formats.",
-          "figures": [
-            "€90",
-            "€140",
-            "€200+"
+            "€22",
+            "€5",
+            "January 1, 2027"
           ],
           "topics": [
             "pricing",
-            "operators"
+            "tickets"
           ],
           "scale": null
         },
         {
-          "fact": "Taxi takes 15 to 20 minutes.",
+          "fact": "St. Peter's has its own hours (7:00 am to 7:00 pm until March 28, 2027) and its own security checks, which its site places in the right hemicycle of the square.",
           "figures": [
-            "15 to 20 minutes"
+            "7:00 am",
+            "7:00 pm",
+            "March 28, 2027"
           ],
           "topics": [
-            "logistics"
+            "timing"
           ],
           "scale": null
         },
         {
-          "fact": "Metro takes 25 to 35 minutes (Line B Colosseo → Termini, change to Line A → Ottaviano, then 10-minute walk).",
+          "fact": "The park's standard ticket page says, in capitals, that the stay in the Colosseum is 75 minutes for that ticket; the Full Experience page says 90.",
           "figures": [
-            "25 to 35 minutes",
-            "10-minute"
+            "75 minutes",
+            "90"
           ],
           "topics": [
-            "logistics"
+            "timing"
           ],
           "scale": null
         },
         {
-          "fact": "For first-time visitors who dislike micro-planning, a full-day combo tour (€90–€140) is the most stress-free option.",
+          "fact": "The hours page read December 5, 2026 gives Monday to Saturday, 8:00 am to 8:00 pm, final entry at 6:00 pm, and one instruction about the end of the day: \"Visitors are required to leave the halls 30 minutes before museum closing time\".",
           "figures": [
-            "€90–€140"
+            "8:00 am",
+            "8:00 pm",
+            "6:00 pm",
+            "30 minutes"
           ],
           "topics": [
-            "operators",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The park's hours page, read December 7, 2026, gives 8:30 am to 4:30 pm from October 25, 2026 to February 28, 2027, with last admission at 3:30 pm.",
+          "figures": [
+            "8:30 am",
+            "4:30 pm",
+            "October 25, 2026",
+            "February 28, 2027",
+            "3:30 pm"
+          ],
+          "topics": [
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The park's regulation gives 8:30 am to 7:15 pm from the last Sunday of March to September 30, with last entry one hour before closing: 6:15 pm at the Colosseum against 6:00 pm at the Museums.",
+          "figures": [
+            "8:30 am",
+            "7:15 pm",
+            "September 30",
+            "6:15 pm",
+            "6:00 pm"
+          ],
+          "topics": [
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The Museums are closed on Sundays except the last Sunday of each month, when they open from 9:00 am to 2:00 pm, final entry at 12:30 pm, with free entry.",
+          "figures": [
+            "9:00 am",
+            "2:00 pm",
+            "12:30 pm"
+          ],
+          "topics": [
+            "timing",
             "pricing"
           ],
           "scale": null
         },
         {
-          "fact": "DIY is cheaper (€38–€49 for both tickets: the Colosseum at €18 standard or €24 Full Experience on the park's ticket pages, read November 14, 2026, and the Vatican Museums at €20, or €25 booked online, on their official site, read November 24, 2026) but requires managing two separate booking systems and your own schedule.",
-          "figures": [
-            "€38–€49",
-            "€18",
-            "€24",
-            "€20",
-            "€25"
-          ],
+          "fact": "On the first Sunday of the month the Colosseum is free, and the park's FAQ says free tickets cannot be booked: they are collected at the ticket offices.",
+          "figures": [],
           "topics": [
             "pricing",
             "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The regulation allows arrival up to 15 minutes after the time on a standard ticket; past that, the ticket is good only for the Forum and Palatine and no refund is due.",
+          "figures": [
+            "15 minutes"
+          ],
+          "topics": [
+            "timing",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Rome's transit operator sells a single ticket at €1.50, valid 100 minutes (read December 5, 2026).",
+          "figures": [
+            "€1.50",
+            "100 minutes"
+          ],
+          "topics": [
+            "logistics",
+            "pricing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Seventy-five of those reviews belong to tours that do both sites on the same day.",
+          "figures": [
+            "75"
+          ],
+          "topics": [
+            "operators",
+            "crowds"
+          ],
+          "scale": "Our corpus holds 21,308 items about the Colosseum, 8,903 of them reviews with a star rating."
+        },
+        {
+          "fact": "All come from one booking platform and 65 are five-star, so they are not a sample of how the day goes wrong.",
+          "figures": [
+            "65"
+          ],
+          "topics": [
+            "operators"
+          ],
+          "scale": "Our corpus holds 21,308 items about the Colosseum, 8,903 of them reviews with a star rating."
+        },
+        {
+          "fact": "Fifteen of the 75 mention how much walking there is, the heat, the length of the day or the pace, and 13 of those 15 are five-star: a long day is described, not complained about.",
+          "figures": [
+            "15",
+            "75",
+            "13"
+          ],
+          "topics": [
+            "operators",
+            "weather"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Six mention heat, all written between June and August.",
+          "figures": [
+            "Six"
+          ],
+          "topics": [
+            "weather"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Seven travelers lost one of the two visits: four on combined tours and three, from two other review sites, who held separate bookings or a full-day tour.",
+          "figures": [
+            "Seven",
+            "four",
+            "three"
+          ],
+          "topics": [
+            "operators",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Five lost the Vatican part and two the Colosseum.",
+          "figures": [
+            "Five",
+            "two"
+          ],
+          "topics": [
+            "operators",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Seven accounts from 2022 to 2024 are an anecdote, not a pattern.",
+          "figures": [
+            "Seven",
+            "2022",
+            "2024"
+          ],
+          "topics": [
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Ten say which site their combined tour did first: six the Vatican, four the Colosseum.",
+          "figures": [
+            "Ten",
+            "six",
+            "four"
+          ],
+          "topics": [
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Outside the tours, 23 forum posts and answers let us tell which day each visit fell on.",
+          "figures": [
+            "23"
+          ],
+          "topics": [
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Twenty put the two sites on separate days.",
+          "figures": [
+            "Twenty"
+          ],
+          "topics": [
+            "forum-palatine"
+          ],
+          "scale": "Outside the tours, 23 forum posts and answers let us tell which day each visit fell on."
+        },
+        {
+          "fact": "Three did both in one day, and those three date from 2013, 2018 and 2020.",
+          "figures": [
+            "Three",
+            "2013",
+            "2018",
+            "2020"
+          ],
+          "topics": [
+            "forum-palatine"
           ],
           "scale": null
         }
@@ -17787,88 +18271,137 @@
       "candidatos": []
     },
     "why-was-the-colosseum-important-why-is-it-famous": {
-      "hash": "90aa4c2b3eb285bcee1ced2799ce045c63d40db4e78fe4bd7d4b7461aad8d96e",
+      "hash": "344b247396386be03ac5d5acdd1818fc483616e235b0de0294455faf02d25b7f",
       "candidatos": [
         {
-          "fact": "and displayed the emperor's power and Rome's social order to some 50,000 people",
+          "fact": "The Encyclopaedia Britannica says that lake was drained and the amphitheater begun on the grounds of the Golden House, between 70 and 72 CE, under Vespasian.",
+          "figures": [
+            "70",
+            "72"
+          ],
+          "topics": [
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Britannica says the building was paid for with the spoils from the sack of Jerusalem in 70 CE.",
+          "figures": [
+            "70"
+          ],
+          "topics": [
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Britannica gives it some 50,000 seats.",
           "figures": [
             "50,000"
           ],
           "topics": [
+            "crowds",
+            "arena-floor"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The park says spectators entered through 76 arches with carved numbers and followed paths marked on the inner arches.",
+          "figures": [
+            "76"
+          ],
+          "topics": [
+            "logistics",
+            "arena-floor"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "UNESCO's World Heritage Centre, read December 5, 2026, lists the Historic Centre of Rome with the dates 1980 and 1990.",
+          "figures": [
+            "1980",
+            "1990"
+          ],
+          "topics": [
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The campaign's own site, read December 5, 2026, gives the official declaration as Lisbon, July 7, 2007, and says the seven were chosen by hundreds of millions of votes.",
+          "figures": [
+            "July 7, 2007"
+          ],
+          "topics": [
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The park dates the abolition of the gladiatorial games to 438, and Platner and Ashby put the last recorded animal hunts in 523.",
+          "figures": [
+            "438",
+            "523"
+          ],
+          "topics": [
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The Community of Sant'Egidio, which runs the campaign, announced its November 30, 2025 event at the Colosseum, with a projection on the monument, on the day when more than 2,000 cities light their own.",
+          "figures": [
+            "November 30, 2025",
+            "2,000"
+          ],
+          "topics": [
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Platner and Ashby describe the north side of the outer wall as standing, from the arch numbered XXIII to the one numbered LIV, together with practically the whole skeleton of walls that carried the seating.",
+          "figures": [
+            "XXIII",
+            "LIV"
+          ],
+          "topics": [
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "It is one of the New 7 Wonders, declared in Lisbon on July 7, 2007 after a popular vote.",
+          "figures": [
+            "July 7, 2007"
+          ],
+          "topics": [
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The Holy See's site carries Pope Benedict XVI's address at the Colosseum of April 6, 2012, and records that Pope Leo XIV presided over it on April 3, 2026.",
+          "figures": [
+            "April 6, 2012",
+            "April 3, 2026"
+          ],
+          "topics": [
             "forum-palatine",
-            "crowds"
+            "night-tours"
           ],
           "scale": null
         },
         {
-          "fact": "and one of the New 7 Wonders chosen by a 2007 popular vote",
+          "fact": "Platner and Ashby, writing in 1929, estimate 45,000 seats and room for about 5,000 standing where Britannica gives some 50,000 seats.",
           "figures": [
-            "2007"
+            "45,000",
+            "5,000",
+            "50,000"
           ],
           "topics": [
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "After the Great Fire of 64, Nero had taken over much of the area for his palace, the Domus Aurea, with an artificial lake in front of it",
-          "figures": [
-            "64"
-          ],
-          "topics": [
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "The winners were announced on 7 July 2007 after a popularity poll by web and telephone, and the poll was considered unscientific partly because participants could vote repeatedly",
-          "figures": [
-            "7 July 2007"
-          ],
-          "topics": [
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "UNESCO names the Colosseum among the monuments of antiquity that justify the World Heritage listing of Rome's historic centre, inscribed in 1980, and says the achievements of ancient Rome in architecture served as a universal model for later periods",
-          "figures": [
-            "1980"
-          ],
-          "topics": [
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "UNESCO distanced itself from the project in 2001 and again in 2007",
-          "figures": [
-            "2001",
-            "2007"
-          ],
-          "topics": [
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Because of the ruined interior, large events are impractical, and only a few hundred spectators fit in temporary seating",
-          "figures": [
-            "a few hundred"
-          ],
-          "topics": [
-            "arena-floor",
-            "crowds"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "The most recent case our source records is from 2012, so we cannot say how often this happens now",
-          "figures": [
-            "2012"
-          ],
-          "topics": [
-            "forum-palatine"
+            "crowds",
+            "arena-floor"
           ],
           "scale": null
         }
