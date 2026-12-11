@@ -81,13 +81,8 @@
   },
   {
     "slug": "colosseum-combo-tickets-inclusion-matrix",
-    "fact": "Twelve concern the underground and four the arena.",
-    "reason": "cifra \"12\" no encontrada"
-  },
-  {
-    "slug": "colosseum-combo-tickets-inclusion-matrix",
-    "fact": "Eight of the 16 learned it on site or within two days of the visit.",
-    "reason": "cifra \"8\" no esta en la frase"
+    "fact": "In our corpus, 32 travelers got less than they thought they had bought; for 16 of them, the operator removed the area.",
+    "reason": "voz editorial interna"
   },
   {
     "slug": "colosseum-context-effect-what-predicts-good-visit",
@@ -136,23 +131,48 @@
   },
   {
     "slug": "colosseum-free-audio-guide-rick-steves",
-    "fact": "Rick Steves publishes a free downloadable audio guide covering the Colosseum and the Roman Forum, available in his app, with a map.",
-    "reason": "sin cifra"
+    "fact": "Two travelers in our corpus put numbers on it, about 30 minutes for the Colosseum and 45 minutes for the Forum.",
+    "reason": "voz editorial interna"
   },
   {
     "slug": "colosseum-free-audio-guide-rick-steves",
-    "fact": "It works offline once downloaded.",
-    "reason": "sin cifra"
+    "fact": "In our corpus, 164 reviews, posts and comments name Rick Steves.",
+    "reason": "voz editorial interna"
   },
   {
     "slug": "colosseum-free-audio-guide-rick-steves",
-    "fact": "The first and second levels are on the standard entry, and that is where most of the interpretive material sits.",
-    "reason": "sin cifra"
+    "fact": "Sixty concern the Colosseum, the Roman Forum or the Palatine.",
+    "reason": "cifra \"60\" no encontrada"
   },
   {
-    "slug": "colosseum-free-entry-days-2026-who-qualifies",
-    "fact": "Three said 20 to 40 minutes.",
-    "reason": "cifra \"20-40\" no encontrada"
+    "slug": "colosseum-free-audio-guide-rick-steves",
+    "fact": "Nineteen of the 24 used it without complaint, and 15 of those praise it outright.",
+    "reason": "cifra \"19\" no esta en la frase"
+  },
+  {
+    "slug": "colosseum-free-audio-guide-rick-steves",
+    "fact": "Ten used it for the Colosseum and 14 for the Roman Forum.",
+    "reason": "cifra \"10\" no esta en la frase"
+  },
+  {
+    "slug": "colosseum-free-audio-guide-rick-steves",
+    "fact": "Seventeen accounts carry a date: four from 2019 and 13 from 2023 or later.",
+    "reason": "cifra \"17\" no esta en la frase"
+  },
+  {
+    "slug": "colosseum-free-audio-guide-rick-steves",
+    "fact": "In our corpus, 24 travelers used the Rick Steves tour at the Colosseum or the Forum.",
+    "reason": "voz editorial interna"
+  },
+  {
+    "slug": "colosseum-free-audio-guide-rick-steves",
+    "fact": "Six say it was enough or better than a guided tour, and four say a guide is worth it or would have helped.",
+    "reason": "cifra \"6\" no esta en la frase"
+  },
+  {
+    "slug": "colosseum-free-audio-guide-rick-steves",
+    "fact": "The traveler counts come from our corpus of 21,308 items, 8,903 of them reviews with a rating.",
+    "reason": "voz editorial interna"
   },
   {
     "slug": "colosseum-from-civitavecchia-cruise-port-train-times",
@@ -330,6 +350,16 @@
     "reason": "escala no textual"
   },
   {
+    "slug": "colosseum-tickets-not-available-online-official-site-messages",
+    "fact": "One reviewer in the corpus did exactly that in October 2024: the official site was not working, they clicked a sponsored result believing it was the right one, and paid €30 a ticket for standard tickets that cost €18.",
+    "reason": "voz editorial interna"
+  },
+  {
+    "slug": "colosseum-tickets-sold-out-what-to-do-next",
+    "fact": "The park's page for the standard ticket answers yes to buying at the ticket office, and it names the ticket offices in Piazza del Colosseo, near the Temple of Venus and Rome, and in Largo della Salara Vecchia (read November 14, 2026)",
+    "reason": "sin cifra"
+  },
+  {
     "slug": "colosseum-timed-entry-window-late-arrival",
     "fact": "Holders of Underground, Attic and Only Arena tickets get no tolerance for delay.",
     "reason": "sin cifra"
@@ -361,33 +391,13 @@
   },
   {
     "slug": "colosseum-tour-resellers-scam-honest-answer",
-    "fact": "We leave out the 581 reviews in the corpus that come from one marketplace's own listings: 566 of them are 5 stars.",
+    "fact": "All fifteen are about two of those websites and are dated 2024 or 2025, so they are not a current price list.",
+    "reason": "cifra \"15\" no encontrada"
+  },
+  {
+    "slug": "colosseum-tour-resellers-scam-honest-answer",
+    "fact": "Fifteen Trustpilot reviews in our corpus, dated 2024 and 2025, report exactly that: €30 charged for the €18 ticket, or a €12 fee on top, on two websites that are not the park's.",
     "reason": "voz editorial interna"
-  },
-  {
-    "slug": "colosseum-tour-resellers-scam-honest-answer",
-    "fact": "Twenty of the 28 concern three websites that sell Colosseum tickets and are not the park's site.",
-    "reason": "cifra \"20\" no esta en la frase"
-  },
-  {
-    "slug": "colosseum-tour-resellers-scam-honest-answer",
-    "fact": "Twelve of the 28 say the money had not come back when they wrote, six report a full or partial refund, and ten do not say.",
-    "reason": "cifra \"12\" no esta en la frase"
-  },
-  {
-    "slug": "colosseum-tour-resellers-scam-honest-answer",
-    "fact": "We searched the 6,674 TripAdvisor reviews in our corpus for failures with a third-party seller at the Colosseum and read the 61 the search returned.",
-    "reason": "voz editorial interna"
-  },
-  {
-    "slug": "colosseum-tour-resellers-scam-honest-answer",
-    "fact": "Thirteen describe paying and not getting the ticket or tour, and three describe a time changed by the seller.",
-    "reason": "cifra \"13\" no esta en la frase"
-  },
-  {
-    "slug": "colosseum-tour-resellers-scam-honest-answer",
-    "fact": "Together with Trustpilot that makes 41 reviews of the first kind and eight of the second, dated 2019 to 2026, 29 of the 41 from 2024 onward.",
-    "reason": "cifra \"8\" no esta en la frase"
   },
   {
     "slug": "colosseum-tour-reviews-aggregated-5-star-1-star",
@@ -395,9 +405,19 @@
     "reason": "voz editorial interna"
   },
   {
+    "slug": "colosseum-tours-and-tickets-how-to-book-and-fix-common-problems",
+    "fact": "The one traveler count comes from our corpus of 21,308 items; we read 29 candidate items one by one in December 2026 and kept nine.",
+    "reason": "voz editorial interna"
+  },
+  {
     "slug": "colosseum-underground-accredited-operators",
     "fact": "In our corpus, 34 traveler accounts name a release hour or a rule and they do not agree: ten say 8:45 a.m. Rome time, ten say each time slot opens exactly 30 days ahead to the minute, and the rest name other times.",
     "reason": "voz editorial interna"
+  },
+  {
+    "slug": "colosseum-underground-accredited-operators",
+    "fact": "Fourteen first-hand accounts say the tickets were gone at once.",
+    "reason": "cifra \"14\" no esta en la frase"
   },
   {
     "slug": "colosseum-underground-spring-student-groups",
@@ -431,18 +451,13 @@
   },
   {
     "slug": "colosseum-underground-tickets-sold-out-supply-reality",
+    "fact": "Fourteen of the 34 carry no date, and eight name a ticketing website other than the park's official one, so some of them may describe an arrangement that no longer applies.",
+    "reason": "cifra \"14\" no esta en la frase"
+  },
+  {
+    "slug": "colosseum-underground-tickets-sold-out-supply-reality",
     "fact": "Twenty items mention tickets coming out seven days before the visit in connection with the underground: fourteen state it or plan around it, four ask whether it is true, and two have the two windows reversed.",
     "reason": "cifra \"20\" no esta en la frase"
-  },
-  {
-    "slug": "colosseum-underground-tickets-sold-out-supply-reality",
-    "fact": "The technical annex to the operator rules, read November 26, 2026, says that availability assigned to an operator and not used by the deadline, set at seven days before the visit, is released and returned to the system for sale on the park's other channels.",
-    "reason": "cifra \"7\" no esta en la frase"
-  },
-  {
-    "slug": "colosseum-underground-tickets-sold-out-supply-reality",
-    "fact": "Forty-one travelers give one of two reasons.",
-    "reason": "cifra \"41\" no esta en la frase"
   },
   {
     "slug": "colosseum-underground-tickets-sold-out-supply-reality",
@@ -456,13 +471,18 @@
   },
   {
     "slug": "colosseum-underground-tickets-sold-out-supply-reality",
-    "fact": "Twenty-one of the 55 travelers who could not get the ticket say what they bought in its place.",
-    "reason": "cifra \"21\" no esta en la frase"
+    "fact": "Twenty-eight of the 41 mention the underground; the rest are about Colosseum tickets in general.",
+    "reason": "cifra \"28\" no encontrada"
   },
   {
     "slug": "colosseum-underground-tickets-sold-out-supply-reality",
-    "fact": "Eighteen bought another of the park's own tickets: the standard entry, a ticket with the arena, or the attic.",
-    "reason": "cifra \"18\" no esta en la frase"
+    "fact": "Fourteen of the 41 mark the explanation as a guess in their own words: \"I think,\" \"I assume,\" \"I guess,\" \"probably.\"",
+    "reason": "cifra \"14\" no esta en la frase"
+  },
+  {
+    "slug": "colosseum-underground-tickets-sold-out-supply-reality",
+    "fact": "Twenty-one of the 55 travelers who could not get the ticket say what they bought in its place.",
+    "reason": "cifra \"21\" no esta en la frase"
   },
   {
     "slug": "colosseum-underground-tickets-sold-out-supply-reality",
@@ -473,16 +493,6 @@
     "slug": "colosseum-underground-tour-honest-guide",
     "fact": "It also requires holders of this ticket to be there 30 minutes before the time printed on it, with no tolerance for delay, and limits one buyer to 8 underground tickets a day.",
     "reason": "apertura no autonoma"
-  },
-  {
-    "slug": "colosseum-underground-tour-honest-guide",
-    "fact": "Of 82 reviewers in our corpus who went down, 53 praise it or call it worth the extra cost and 15 were disappointed, 11 of those in 2019 and 2020.",
-    "reason": "voz editorial interna"
-  },
-  {
-    "slug": "colosseum-underground-tour-honest-guide",
-    "fact": "In our corpus, 55 travelers report finding it sold out or unavailable, and 43 report buying it, 16 of them only after repeated attempts.",
-    "reason": "voz editorial interna"
   },
   {
     "slug": "colosseum-underground-tour-ticket",
@@ -531,6 +541,11 @@
   },
   {
     "slug": "forum-palatine-without-colosseum",
+    "fact": "The standard ticket still has to be bought for a Colosseum time slot.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "forum-palatine-without-colosseum",
     "fact": "Seventeen describe the Forum or the Palatine as calm, uncrowded or less crowded than the Colosseum.",
     "reason": "cifra \"17\" no esta en la frase"
   },
@@ -548,6 +563,11 @@
     "slug": "forum-palatine-without-colosseum",
     "fact": "Twelve of the calm accounts and twelve of the crowded ones are dated 2024 or later.",
     "reason": "cifra \"12\" no encontrada"
+  },
+  {
+    "slug": "forum-palatine-without-colosseum",
+    "fact": "Three reviews in our corpus mention the view of the Colosseum from the Forum or the Palatine.",
+    "reason": "voz editorial interna"
   },
   {
     "slug": "forum-palatine-without-colosseum",
@@ -581,18 +601,23 @@
   },
   {
     "slug": "forum-palatine-without-colosseum",
-    "fact": "The traveler counts come from our corpus of 21,308 items.",
+    "fact": "In our corpus, 17 first-hand accounts describe the Forum or the Palatine as calm or less crowded, three of them only at the 9:00 a.m. opening, and 17 describe crowds in the Forum.",
     "reason": "voz editorial interna"
   },
   {
     "slug": "forum-palatine-without-colosseum",
-    "fact": "The corpus includes 2,792 TripAdvisor reviews of three stars or fewer that were collected on purpose, and 566 five-star GetYourGuide reviews; where they change a figure, the text says so.",
+    "fact": "On a second visit, the accounts support it: 20 travelers who saw both say the Forum or the Palatine was the better part, against four who say the opposite.",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "getyourguide-viator-tour-guy-coopculture-comparison",
+    "fact": "In our corpus, 10 of 27 first-hand GetYourGuide accounts and 10 of 18 Viator accounts describe a booking that fell through, but most of the Viator failures come from a review sample weighted toward low ratings.",
     "reason": "voz editorial interna"
   },
   {
     "slug": "getyourguide-viator-tour-guy-coopculture-comparison",
-    "fact": "For the official ticket, the park's regulation provides a refund only if the site is forcibly closed by a calamity or by the public-safety authorities, and for a tour, the terms are set on each listing: about three in four of the GetYourGuide listings in our catalog flag free cancellation, and the rest do not.",
-    "reason": "frase no textual"
+    "fact": "Two of the 15 first-hand accounts in our corpus that name it describe booking on its own website.",
+    "reason": "voz editorial interna"
   },
   {
     "slug": "gladiators-beasts-and-executions-what-really-happened-in-the-colosseum-arena",
@@ -651,7 +676,7 @@
   },
   {
     "slug": "private-colosseum-tour",
-    "fact": "Walk through the same Gladiator's Gate once used by Rome's fighters. Standing on the arena, you'll see the Colosseum from their perspective, surrounded by the tiers of stone where up to 50,000 spectators once cheered.",
+    "fact": "up to 50,000 spectators once cheered",
     "reason": "cifra \"50,000\" sin unidad ni escala"
   },
   {
@@ -688,26 +713,6 @@
     "slug": "roman-forum-rushed-meeting-time-gap",
     "fact": "Another: 33 minutes early but misdirected through three lines.",
     "reason": "apertura no autonoma"
-  },
-  {
-    "slug": "skip-the-colosseum-roman-tour-line",
-    "fact": "Seven come from travelers who had paid in advance and still had to queue at a counter to turn a voucher into a ticket; five of those seven waited between 31 and 60 minutes",
-    "reason": "cifra \"7\" no esta en la frase"
-  },
-  {
-    "slug": "skip-the-colosseum-roman-tour-line",
-    "fact": "Half of them, 13, were 30 minutes or less, 12 were between 31 and 60 minutes, and one was longer",
-    "reason": "cifra \"31-60 minutes\" no encontrada"
-  },
-  {
-    "slug": "skip-the-colosseum-roman-tour-line",
-    "fact": "Forty-three of the 73 accounts date from 2019 or earlier and only 22 from 2023 to 2026",
-    "reason": "cifra \"43\" no encontrada"
-  },
-  {
-    "slug": "skip-the-colosseum-roman-tour-line",
-    "fact": "It says that when a ticket was bought through an agency or body that is not accredited, the park reserves the right to refuse entry, while leaving the visitor the option of buying a new valid ticket at the local ticket office",
-    "reason": "sin cifra"
   },
   {
     "slug": "skip-the-line-colosseum-do-you-really-need-it",
@@ -763,6 +768,41 @@
     "slug": "what-to-see-near-the-colosseum",
     "fact": "Closer in, the Colle Oppio park (the Oppian Hill) is a public garden, open from 7.00 to dusk",
     "reason": "cifra \"7.00\" sin unidad ni escala"
+  },
+  {
+    "slug": "why-a-guided-colosseum-tour-is-worth-it-1-817-reviews",
+    "fact": "Fifty of the 57 were writing about the Forum, so the case is strongest there.",
+    "reason": "cifra \"50\" no esta en la frase"
+  },
+  {
+    "slug": "why-a-guided-colosseum-tour-is-worth-it-1-817-reviews",
+    "fact": "Fifty of the 57 reviewers who went without a guide were writing about the Forum, where 27 missed one and 14 did fine.",
+    "reason": "cifra \"50\" no esta en la frase"
+  },
+  {
+    "slug": "why-a-guided-colosseum-tour-is-worth-it-1-817-reviews",
+    "fact": "On the Colosseum's own page only seven reviewers said they went alone: three missed a guide, two did not.",
+    "reason": "cifra \"7\" no esta en la frase"
+  },
+  {
+    "slug": "why-a-guided-colosseum-tour-is-worth-it-1-817-reviews",
+    "fact": "Twenty-five reviewers said they used an audio guide or an app: ten were positive, five neutral and ten negative.",
+    "reason": "cifra \"25\" no esta en la frase"
+  },
+  {
+    "slug": "why-a-guided-colosseum-tour-is-worth-it-1-817-reviews",
+    "fact": "Groups of nine or more, guide included, must use radio earpieces, and a leader without them may not explain the monument.",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
+    "slug": "why-a-guided-colosseum-tour-is-worth-it-1-817-reviews",
+    "fact": "The file has 1,817 rows.",
+    "reason": "cifra \"1,817\" sin unidad ni escala"
+  },
+  {
+    "slug": "why-a-guided-colosseum-tour-is-worth-it-1-817-reviews",
+    "fact": "Only 13 reviews carry one to three stars, and nine of those 13 belong to full-day tours that combine the Colosseum with the Vatican",
+    "reason": "cifra \"9\" no esta en la frase"
   },
   {
     "slug": "why-was-the-colosseum-important-why-is-it-famous",

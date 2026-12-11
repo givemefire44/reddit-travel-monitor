@@ -2714,7 +2714,7 @@
       ]
     },
     "colosseum-combo-tickets-inclusion-matrix": {
-      "hash": "9f25a80718f204921fafa6b902d38ed0af89df535784f960cb2513a186cd163b",
+      "hash": "e5309c09a833ce5dde33b35fbaffbb604b2669b55b753e9311c74169b9908643",
       "candidatos": [
         {
           "fact": "The standard ticket costs €18 and covers the first two levels.",
@@ -2741,14 +2741,25 @@
           "scale": null
         },
         {
-          "fact": "On the standard ticket, the park's page, read December 7, 2026, allows one entrance to the Forum and Palatine \"within 24 hours before or after the booking time at the Colosseum\".",
+          "fact": "In our corpus, 32 travelers got less than they thought they had bought; for 16 of them, the operator removed the area.",
           "figures": [
-            "24"
+            "32",
+            "16"
           ],
           "topics": [
             "tickets",
-            "forum-palatine",
-            "timing"
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The combined ticket is the standard product, at €18.",
+          "figures": [
+            "€18"
+          ],
+          "topics": [
+            "tickets",
+            "pricing"
           ],
           "scale": null
         },
@@ -2765,29 +2776,6 @@
           "scale": null
         },
         {
-          "fact": "Visitors under 18 are entitled to a free ticket under the same regulation.",
-          "figures": [
-            "18"
-          ],
-          "topics": [
-            "tickets",
-            "pricing",
-            "kids-families"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Its page describes entrance and exit from one side \"with visit only to the floor of the arena\", for 20 minutes.",
-          "figures": [
-            "20"
-          ],
-          "topics": [
-            "arena-floor",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
           "fact": "It costs the same €18 and covers a different part of the building, as the 24h ticket and the 24h Only Arena compared shows.",
           "figures": [
             "€18"
@@ -2800,14 +2788,26 @@
           "scale": null
         },
         {
+          "fact": "Its page describes entrance and exit from one side \"with visit only to the floor of the arena\", for 20 minutes.",
+          "figures": [
+            "20 minutes"
+          ],
+          "topics": [
+            "arena-floor",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
           "fact": "The underground is entered in accompanied groups of at most 25 people every 15 minutes, according to the same regulation.",
           "figures": [
             "25",
-            "15"
+            "15 minutes"
           ],
           "topics": [
             "underground",
-            "logistics"
+            "timing",
+            "crowds"
           ],
           "scale": null
         },
@@ -2815,20 +2815,21 @@
           "fact": "The attic ticket's page, in a notice dated from November 9, 2026, says groups of up to 25 are admitted every 30 minutes and that the panoramic lift is reserved for people with reduced mobility.",
           "figures": [
             "25",
-            "30"
+            "30 minutes",
+            "November 9, 2026"
           ],
           "topics": [
-            "tickets",
+            "timing",
             "accessibility",
-            "logistics"
+            "crowds"
           ],
           "scale": null
         },
         {
           "fact": "The park's opening times page says sales for the Colosseum open 30 days before the date of the visit; the Full Experience Arena page says 7 days, and adds the ticket offices on the day of the visit.",
           "figures": [
-            "30",
-            "7"
+            "30 days",
+            "7 days"
           ],
           "topics": [
             "tickets",
@@ -2870,16 +2871,16 @@
           ],
           "topics": [
             "tickets",
-            "timing",
-            "underground",
-            "arena-floor"
+            "timing"
           ],
           "scale": null
         },
         {
           "fact": "They do not say which season those times belong to, and the opening times page gives 3.30 pm as the last admission from October 25, 2026 to February 28, 2027.",
           "figures": [
-            "3.30 pm"
+            "3.30 pm",
+            "October 25, 2026",
+            "February 28, 2027"
           ],
           "topics": [
             "timing"
@@ -2893,8 +2894,8 @@
             "25"
           ],
           "topics": [
-            "tickets",
-            "logistics"
+            "crowds",
+            "tickets"
           ],
           "scale": null
         },
@@ -2907,13 +2908,12 @@
           "topics": [
             "pricing",
             "underground",
-            "guides",
             "operators"
           ],
           "scale": null
         },
         {
-          "fact": "The park sells guided options of its own: the official ticketing site, read December 5, 2026, lists the underground ticket with an educational tour at €32 and an educational tour of the Colosseum at €26.",
+          "fact": "The official ticketing site, read December 5, 2026, lists the underground ticket with an educational tour at €32 and an educational tour of the Colosseum at €26.",
           "figures": [
             "€32",
             "€26"
@@ -2921,8 +2921,7 @@
           "topics": [
             "pricing",
             "underground",
-            "guides",
-            "tickets"
+            "guides"
           ],
           "scale": null
         },
@@ -2931,7 +2930,8 @@
           "figures": [
             "€20",
             "€5",
-            "€22"
+            "€22",
+            "January 1, 2027"
           ],
           "topics": [
             "pricing",
@@ -2945,8 +2945,8 @@
             "€18"
           ],
           "topics": [
-            "pricing",
             "forum-palatine",
+            "pricing",
             "tickets"
           ],
           "scale": null
@@ -2974,10 +2974,21 @@
           "scale": null
         },
         {
+          "fact": "Two took Only Arena for a full visit; one wrote on Reddit in August 2024: \"We wrongly assumed we could walk around the entire arena and were strictly stopped\".",
+          "figures": [
+            "Two"
+          ],
+          "topics": [
+            "arena-floor",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
           "fact": "Twelve concern the underground and four the arena.",
           "figures": [
-            "12",
-            "4"
+            "Twelve",
+            "four"
           ],
           "topics": [
             "underground",
@@ -2989,13 +3000,13 @@
         {
           "fact": "Eight of the 16 learned it on site or within two days of the visit.",
           "figures": [
-            "8",
+            "Eight",
             "16",
-            "two"
+            "two days"
           ],
           "topics": [
             "operators",
-            "timing"
+            "logistics"
           ],
           "scale": null
         },
@@ -3012,15 +3023,26 @@
           "scale": null
         },
         {
+          "fact": "Ten of the 16 operator accounts come from Reddit threads and five from one-to-two-star reviews.",
+          "figures": [
+            "Ten",
+            "16",
+            "five"
+          ],
+          "topics": [
+            "operators"
+          ],
+          "scale": null
+        },
+        {
           "fact": "The Full Experience Underground and Arena ticket, €24, includes both.",
           "figures": [
             "€24"
           ],
           "topics": [
-            "tickets",
-            "pricing",
             "underground",
-            "arena-floor"
+            "arena-floor",
+            "pricing"
           ],
           "scale": null
         },
@@ -3031,9 +3053,9 @@
             "€18"
           ],
           "topics": [
-            "tickets",
+            "arena-floor",
             "pricing",
-            "arena-floor"
+            "tickets"
           ],
           "scale": null
         }
@@ -3727,64 +3749,230 @@
       ]
     },
     "colosseum-free-audio-guide-rick-steves": {
-      "hash": "2ee813341537e9cb00b2a595e3ad5e7750642ade30fec6484721f731c5071aca",
+      "hash": "f43331d35df8c61f1b6e130178e40f4bfb73ec322990a05c3559c4c04df5e481",
       "candidatos": [
         {
-          "fact": "Rick Steves publishes a free downloadable audio guide covering the Colosseum and the Roman Forum, available in his app, with a map.",
-          "figures": [],
-          "topics": [
-            "guides",
-            "logistics"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "It works offline once downloaded.",
-          "figures": [],
-          "topics": [
-            "guides",
-            "logistics"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "\"18 euros, small queue, where I spent 3 + hours looking at things and listening to Rick Steves audio guide (downloadable on his app) Brilliant! Compared to £217 which was rushed and nothing looked at.\" — TripAdvisor, 2 stars, September 2025",
+          "fact": "The park's standard ticket page, read December 7, 2026, lists what the €18 ticket includes: the first level of the Colosseum, the second level with its panoramic terraces, the Colosseum Museum, the Roman Forum and its museum, the Palatine and the exhibitions in progress.",
           "figures": [
-            "18 euros",
-            "3",
-            "£217"
+            "€18"
           ],
           "topics": [
-            "guides",
             "pricing",
             "tickets"
           ],
           "scale": null
         },
         {
-          "fact": "The first and second levels are on the standard entry, and that is where most of the interpretive material sits.",
-          "figures": [],
+          "fact": "The underground and the attic are entered with their own Full Experience tickets, €24 each, as laid out in Colosseum ticket tiers.",
+          "figures": [
+            "€24"
+          ],
           "topics": [
-            "tickets",
-            "arena-floor"
+            "pricing",
+            "underground",
+            "tickets"
           ],
           "scale": null
         },
         {
-          "fact": "142 corpus items discuss the upper levels and the exhibits inside.",
+          "fact": "The app requires iOS 15 or Android 14, or later, and the support page says it does not run on Amazon devices.",
           "figures": [
-            "142"
+            "15",
+            "14"
           ],
           "topics": [
-            "arena-floor",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The audio tours are described as up to date as of March 2023, with later corrections added at the top of each tour's script inside the app.",
+          "figures": [
+            "March 2023"
+          ],
+          "topics": [
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Two travelers in our corpus put numbers on it, about 30 minutes for the Colosseum and 45 minutes for the Forum.",
+          "figures": [
+            "30 minutes",
+            "45 minutes"
+          ],
+          "topics": [
+            "timing",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "In our corpus, 164 reviews, posts and comments name Rick Steves.",
+          "figures": [
+            "164"
+          ],
+          "topics": [
+            "guides"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Sixty concern the Colosseum, the Roman Forum or the Palatine.",
+          "figures": [
+            "60"
+          ],
+          "topics": [
+            "guides",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Nineteen of the 24 used it without complaint, and 15 of those praise it outright.",
+          "figures": [
+            "19",
+            "24",
+            "15"
+          ],
+          "topics": [
+            "guides"
+          ],
+          "scale": "In our corpus, 24 travelers describe using the Rick Steves tour at the Colosseum or the Forum: 19 without complaint, 2 for whom it failed, and 3 who say a live guide adds more."
+        },
+        {
+          "fact": "Ten used it for the Colosseum and 14 for the Roman Forum.",
+          "figures": [
+            "10",
+            "14"
+          ],
+          "topics": [
+            "guides",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Seventeen accounts carry a date: four from 2019 and 13 from 2023 or later.",
+          "figures": [
+            "17",
+            "4",
+            "2019",
+            "13",
+            "2023"
+          ],
+          "topics": [
+            "guides"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "In our catalog, entry tickets sold with an audio guide app and no live guide are listed at $24–$28, and guided group tours of the Colosseum, Roman Forum and Palatine on the standard levels start at $38–$96, both at the price check of December 7, 2026.",
+          "figures": [
+            "$24–$28",
+            "$38–$96"
+          ],
+          "topics": [
+            "pricing",
+            "tickets",
+            "guides"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The official standard ticket is €18.",
+          "figures": [
+            "€18"
+          ],
+          "topics": [
+            "pricing",
             "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Its visitor regulation, read December 7, 2026, makes earphones with a radio system mandatory for groups of nine or more, guide included, so that the guide can keep a low voice.",
+          "figures": [
+            "nine"
+          ],
+          "topics": [
+            "guides",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The standard ticket page gives a different threshold in its questions section: \"From 10 people the guide must use the whisper.\"",
+          "figures": [
+            "10"
+          ],
+          "topics": [
+            "guides",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The regulation caps the stay in the Colosseum at 75 minutes for the standard ticket and 90 minutes for Full Experience tickets, and entry is at a booked time, as explained in what happens if you arrive outside your timed entry window.",
+          "figures": [
+            "75 minutes",
+            "90 minutes"
+          ],
+          "topics": [
+            "timing",
+            "logistics",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The standard ticket gives one entry there, at any moment within the 24 hours before or after the Colosseum slot.",
+          "figures": [
+            "24 hours"
+          ],
+          "topics": [
+            "timing",
+            "forum-palatine",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "In our corpus, 24 travelers used the Rick Steves tour at the Colosseum or the Forum.",
+          "figures": [
+            "24"
+          ],
+          "topics": [
+            "guides"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Six say it was enough or better than a guided tour, and four say a guide is worth it or would have helped.",
+          "figures": [
+            "6",
+            "4"
+          ],
+          "topics": [
+            "guides"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The traveler counts come from our corpus of 21,308 items, 8,903 of them reviews with a rating.",
+          "figures": [
+            "21,308",
+            "8,903"
+          ],
+          "topics": [
+            "guides"
           ],
           "scale": null
         }
       ]
     },
     "colosseum-free-entry-days-2026-who-qualifies": {
-      "hash": "37568c6d6929e5d0334c4553971c9ca1fbc2d121c502706e32a320e0683cbe1f",
+      "hash": "8ecfd479ea7550b3003e16b3f85230ad36a21c1e160c838ff028111f5f8e399c",
       "candidatos": [
         {
           "fact": "The Colosseum is free on the first Sunday of each month and on April 25, June 2 and November 4.",
@@ -3818,7 +4006,7 @@
           "fact": "The notice for Sunday, November 1 and Wednesday, November 4, 2026 set free opening from 8:30 am to 4:30 pm, with last admission at 3:30 pm, and said the tickets were valid on those two days only.",
           "figures": [
             "November 1",
-            "November 4",
+            "November 4, 2026",
             "8:30 am",
             "4:30 pm",
             "3:30 pm"
@@ -3836,19 +4024,20 @@
             "€18"
           ],
           "topics": [
-            "tickets",
-            "pricing"
+            "pricing",
+            "tickets"
           ],
           "scale": null
         },
         {
-          "fact": "Children under 12 can enter only with an adult who holds a ticket.",
+          "fact": "It is for European Union citizens from 18 until the day of their 25th birthday, on showing an identity document.",
           "figures": [
-            "12"
+            "18",
+            "25th"
           ],
           "topics": [
-            "tickets",
-            "kids-families"
+            "pricing",
+            "tickets"
           ],
           "scale": null
         },
@@ -3867,7 +4056,7 @@
         {
           "fact": "Three said 20 to 40 minutes.",
           "figures": [
-            "20-40"
+            "20 to 40"
           ],
           "topics": [
             "crowds",
@@ -3888,26 +4077,25 @@
           "scale": "Travelers who queued for the free ticket and gave a time are few in our corpus: five."
         },
         {
-          "fact": "The paid standard ticket costs €18 and fixes your entry time.",
-          "figures": [
-            "€18"
-          ],
-          "topics": [
-            "tickets",
-            "pricing"
-          ],
-          "scale": null
-        },
-        {
           "fact": "The Full Experience tickets cost €24 and are the only ones that open the arena, the underground or the attic.",
           "figures": [
             "€24"
           ],
           "topics": [
-            "tickets",
             "pricing",
-            "underground",
-            "arena-floor"
+            "arena-floor",
+            "underground"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The paid standard ticket costs €18 and fixes your entry time.",
+          "figures": [
+            "€18"
+          ],
+          "topics": [
+            "pricing",
+            "tickets"
           ],
           "scale": null
         },
@@ -3919,9 +4107,8 @@
             "$75"
           ],
           "topics": [
-            "tickets",
             "pricing",
-            "guides",
+            "operators",
             "arena-floor"
           ],
           "scale": null
@@ -3933,7 +4120,6 @@
             "$28"
           ],
           "topics": [
-            "tickets",
             "pricing",
             "guides"
           ],
@@ -3943,15 +4129,14 @@
           "fact": "On November 1 and 4, 2026, free opening ran from 8:30 am to 4:30 pm, with last admission at 3:30 pm.",
           "figures": [
             "November 1",
-            "4",
-            "2026",
+            "4, 2026",
             "8:30 am",
             "4:30 pm",
             "3:30 pm"
           ],
           "topics": [
-            "tickets",
-            "timing"
+            "timing",
+            "tickets"
           ],
           "scale": null
         },
@@ -3960,11 +4145,21 @@
           "figures": [
             "€2",
             "€18",
-            "25"
+            "25th"
           ],
           "topics": [
-            "tickets",
             "pricing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Children under 12 can enter only with an adult who holds a ticket.",
+          "figures": [
+            "12"
+          ],
+          "topics": [
+            "kids-families",
+            "tickets"
           ],
           "scale": null
         }
@@ -4324,7 +4519,7 @@
       ]
     },
     "colosseum-full-experience-vs-standard-ticket": {
-      "hash": "432f05742e170548e05128a58cf3230379e01b2f9cf3f511bf4a5fce03a711ae",
+      "hash": "99786a2555043d29aad2b1552f2212ebbfb7e0442e965e574687579d70160656",
       "candidatos": [
         {
           "fact": "The standard ticket costs €18 and covers the first and second levels of the Colosseum, the Roman Forum and the Palatine.",
@@ -4345,8 +4540,8 @@
           "topics": [
             "tickets",
             "pricing",
-            "arena-floor",
-            "underground"
+            "underground",
+            "arena-floor"
           ],
           "scale": null
         },
@@ -4374,18 +4569,6 @@
           "scale": null
         },
         {
-          "fact": "It is one entrance to the Colosseum at the booked time and one entrance to the Forum and Palatine \"within 24 hours before or after the booking time\".",
-          "figures": [
-            "24"
-          ],
-          "topics": [
-            "tickets",
-            "timing",
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
           "fact": "Each is valid for two consecutive days and adds the SUPER sites of the Forum and Palatine.",
           "figures": [
             "two"
@@ -4409,14 +4592,26 @@
           "scale": null
         },
         {
+          "fact": "No second day: the Forum has to fall within 24 hours of the Colosseum time.",
+          "figures": [
+            "24"
+          ],
+          "topics": [
+            "tickets",
+            "forum-palatine",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
           "fact": "No margin for a late arrival: you must be there 30 minutes before the time on the ticket.",
           "figures": [
             "30"
           ],
           "topics": [
             "tickets",
-            "timing",
-            "underground"
+            "underground",
+            "timing"
           ],
           "scale": null
         },
@@ -4426,8 +4621,8 @@
             "November 9, 2026"
           ],
           "topics": [
-            "accessibility",
-            "tickets"
+            "tickets",
+            "accessibility"
           ],
           "scale": null
         },
@@ -4438,7 +4633,8 @@
           ],
           "topics": [
             "tickets",
-            "pricing"
+            "pricing",
+            "underground"
           ],
           "scale": null
         },
@@ -4460,7 +4656,8 @@
           ],
           "topics": [
             "tickets",
-            "timing"
+            "timing",
+            "arena-floor"
           ],
           "scale": null
         },
@@ -4472,9 +4669,9 @@
             "15"
           ],
           "topics": [
-            "underground",
             "tickets",
-            "crowds"
+            "underground",
+            "logistics"
           ],
           "scale": null
         },
@@ -4486,7 +4683,7 @@
           ],
           "topics": [
             "tickets",
-            "crowds"
+            "logistics"
           ],
           "scale": null
         },
@@ -4497,8 +4694,8 @@
             "90"
           ],
           "topics": [
-            "timing",
-            "tickets"
+            "tickets",
+            "timing"
           ],
           "scale": null
         },
@@ -4520,6 +4717,7 @@
             "30"
           ],
           "topics": [
+            "tickets",
             "underground",
             "timing"
           ],
@@ -4539,45 +4737,45 @@
           "scale": null
         },
         {
-          "fact": "Group tours with a live guide on the standard levels run from $38 to $109, and most sit between $40 and $75; private ones start at $285.",
+          "fact": "Group tours with a live guide on the standard levels run from $38 to $96, and most sit between $40 and $75; private ones start at $281.",
           "figures": [
             "$38",
-            "$109",
+            "$96",
             "$40",
             "$75",
-            "$285"
+            "$281"
           ],
           "topics": [
-            "guides",
+            "tickets",
             "pricing",
+            "guides",
             "operators"
           ],
           "scale": null
         },
         {
-          "fact": "Tours with the arena floor included run from $65 to $142; on about half of the group tours the arena is an option chosen at checkout, and the listed price may not include it.",
+          "fact": "Tours with the arena floor included run from $64 to $142; on about half of the group tours the arena is an option chosen at checkout, and the listed price may not include it.",
           "figures": [
-            "$65",
+            "$64",
             "$142"
           ],
           "topics": [
-            "arena-floor",
             "pricing",
+            "arena-floor",
             "operators"
           ],
           "scale": null
         },
         {
-          "fact": "Small-group tours with the underground included run from $185 to $196, with a private one at $494; where the underground is an option chosen at checkout, listings start at $53.",
+          "fact": "The one small-group tour with the underground included is listed at $194, with a private one at $487; where the underground is an option chosen at checkout, listings start at $53.",
           "figures": [
-            "$185",
-            "$196",
-            "$494",
+            "$194",
+            "$487",
             "$53"
           ],
           "topics": [
-            "underground",
             "pricing",
+            "underground",
             "operators"
           ],
           "scale": null
@@ -4593,7 +4791,9 @@
           ],
           "topics": [
             "operators",
-            "guides"
+            "guides",
+            "arena-floor",
+            "underground"
           ],
           "scale": "The rating is the one shown on each tour page."
         },
@@ -4609,24 +4809,35 @@
           "scale": null
         },
         {
-          "fact": "On a guided tour the same step, from the terraces to the underground, costs far more: group tours on the standard levels start at $38, and small-group tours with the underground included start at $185.",
+          "fact": "On a guided tour the same step, from the terraces to the underground, costs far more: group tours on the standard levels start at $38, and the one small-group tour with the underground included is listed at $194.",
           "figures": [
             "$38",
-            "$185"
+            "$194"
           ],
           "topics": [
-            "underground",
             "pricing",
+            "underground",
             "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "€24 on the park's official ticketing site, for each of its three versions.",
+          "figures": [
+            "€24"
+          ],
+          "topics": [
+            "tickets",
+            "pricing"
           ],
           "scale": null
         },
         {
           "fact": "The reduced price for EU citizens aged 18 to 24 is €2.",
           "figures": [
+            "€2",
             "18",
-            "24",
-            "€2"
+            "24"
           ],
           "topics": [
             "tickets",
@@ -4640,9 +4851,22 @@
             "€32"
           ],
           "topics": [
-            "underground",
+            "tickets",
             "pricing",
+            "underground",
             "guides"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "75 minutes with the standard ticket and 90 minutes with a Full Experience ticket, under the park's visitor regulation.",
+          "figures": [
+            "75",
+            "90"
+          ],
+          "topics": [
+            "tickets",
+            "timing"
           ],
           "scale": null
         }
@@ -5364,7 +5588,7 @@
       ]
     },
     "colosseum-official-website-sells-out-before-listed": {
-      "hash": "a58140e6a6028057505583b28cf1cc4cf1bb904ee0835418bb6ec28e04e65b61",
+      "hash": "051f9f0af707c9435f42337d3707ed9ce008a416f6a5ac4a21bc10a45c7e769a",
       "candidatos": [
         {
           "fact": "standard, underground and attic tickets open online 30 days before the visit; the Full Experience arena ticket opens 7 days before and is also sold at ticket offices on the day",
@@ -5374,8 +5598,9 @@
           ],
           "topics": [
             "tickets",
-            "timing",
-            "arena-floor"
+            "skip-the-line",
+            "arena-floor",
+            "timing"
           ],
           "scale": null
         },
@@ -5398,9 +5623,9 @@
           ],
           "topics": [
             "tickets",
-            "timing",
             "underground",
-            "arena-floor"
+            "arena-floor",
+            "timing"
           ],
           "scale": null
         },
@@ -5417,7 +5642,7 @@
           "scale": null
         },
         {
-          "fact": "a private buyer can purchase at most 8 named tickets per online transaction (art. 3.1); for the underground, the daily maximum a single user can buy, directly or through an intermediary, is 8 (art. 1 e); no buyer may complete more than three purchases a day on the authorized channels (art. 2); tour guides have dedicated time slots for the underground (art. 5.4); and resale by anyone the park has not authorized is forbidden (art. 9.8)",
+          "fact": "What the park's visitor regulation does set (read November 22, 2026): a private buyer can purchase at most 8 named tickets per online transaction (art. 3.1); for the underground, the daily maximum a single user can buy, directly or through an intermediary, is 8 (art. 1 e); no buyer may complete more than three purchases a day on the authorized channels (art. 2); tour guides have dedicated time slots for the underground (art. 5.4); and resale by anyone the park has not authorized is forbidden (art. 9.8).",
           "figures": [
             "8",
             "8",
@@ -5431,9 +5656,34 @@
           "scale": null
         },
         {
+          "fact": "Of 28 corpus items that matched the search, all of them read, 15 are first-hand accounts of the official site failing technically: not loading, returning an error, or blocking the buyer.",
+          "figures": [
+            "28",
+            "15"
+          ],
+          "topics": [
+            "tickets",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "At least six name CoopCulture rather than today's ticketing site, and only three are dated after May 2024, which is when the accounts place the change of site.",
+          "figures": [
+            "six",
+            "three"
+          ],
+          "topics": [
+            "tickets",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
           "fact": "The standard ticket costs €18 (free under 18; the park's free-admission page says children under 18 \"must book the entrance\" on the ticketing site, while the FAQ on its standard ticket page says free tickets \"cannot be booked but can be collected at the ticket offices\"; both read November 14, 2026), valid for single entry to the Colosseum plus Forum/Palatine within 24 hours.",
           "figures": [
             "€18",
+            "18",
             "24"
           ],
           "topics": [
@@ -5464,12 +5714,60 @@
           "topics": [
             "underground",
             "tickets",
-            "operators"
+            "crowds"
           ],
           "scale": null
         },
         {
           "fact": "Path 3 — Underground: The official ticket exists, at €24, purchasable online from 30 days before the visit (park page, read November 14, 2026); on November 23, 2026 its calendar showed every remaining November date as sold out.",
+          "figures": [
+            "€24",
+            "30"
+          ],
+          "topics": [
+            "underground",
+            "tickets",
+            "pricing",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "A price above the official €24 of the Full Experience tickets, plus operator-side logistics risk.",
+          "figures": [
+            "€24"
+          ],
+          "topics": [
+            "pricing",
+            "operators",
+            "underground"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Standard combo is available 30 days ahead and is easy to buy.",
+          "figures": [
+            "30"
+          ],
+          "topics": [
+            "tickets",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Arena Floor releases exactly 7 days before the visit date.",
+          "figures": [
+            "7"
+          ],
+          "topics": [
+            "arena-floor",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Underground: the official €24 ticket opens 30 days before the visit and goes fast (on November 23, 2026 every remaining November date showed sold out); an operator tour is the fallback.",
           "figures": [
             "€24",
             "30",
@@ -5478,19 +5776,8 @@
           "topics": [
             "underground",
             "pricing",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "The trade-off: A price above the official €24 of the Full Experience tickets, plus operator-side logistics risk.",
-          "figures": [
-            "€24"
-          ],
-          "topics": [
-            "pricing",
-            "operators",
-            "underground"
+            "timing",
+            "crowds"
           ],
           "scale": null
         }
@@ -7742,62 +8029,128 @@
       ]
     },
     "colosseum-tickets-not-available-online-official-site-messages": {
-      "hash": "c897237baa47e79c8aa8a7faf86269da4430de79415ab8a2db5ab11176e6ccef",
+      "hash": "1eba32996200c55984b77d1b182458d60e481cb4a9718b455c67a60b2c85ec3c",
       "candidatos": [
         {
-          "fact": "We opened the calendar of three tickets on the official ticketing site on October 10, 2026.",
+          "fact": "The page of the Full Experience ticket with the arena, read December 7, 2026, says it can be bought online starting from 7 days before the visit.",
           "figures": [
-            "October 10, 2026"
+            "7"
           ],
           "topics": [
             "tickets",
+            "arena-floor",
             "timing"
-          ]
-        },
-        {
-          "fact": "On October 10, 2026 its calendar was on sale through October 17 only, while the standard ticket was on sale through November 9.",
-          "figures": [
-            "October 10, 2026",
-            "October 17",
-            "November 9"
           ],
-          "topics": [
-            "tickets",
-            "timing",
-            "arena-floor"
-          ]
+          "scale": null
         },
         {
-          "fact": "Inside the 30-day window of the two tickets we checked, two dates were grey with the same label: November 1, the first Sunday of the month, and November 4.",
-          "figures": [
-            "30-day",
-            "November 1",
-            "November 4"
-          ],
-          "topics": [
-            "tickets",
-            "timing"
-          ]
-        },
-        {
-          "fact": "The standard ticket and the underground ticket were on sale about 30 days ahead when we looked.",
+          "fact": "The underground ticket page gives the same 30 days, and the attic ticket page says tickets can be booked 30 days before the visit.",
           "figures": [
             "30"
           ],
           "topics": [
             "tickets",
+            "underground",
             "timing"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "The tickets were sold by CoopCulture until 2024; accounts from that period are given as such.",
+          "fact": "The opening-times page gives the closing days as December 25, 2026 and January 1, 2027, and December 25 was closed on all five calendars.",
           "figures": [
-            "2024"
+            "December 25, 2026",
+            "January 1, 2027"
           ],
           "topics": [
             "tickets",
-            "operators"
-          ]
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The park's regulation says the ticket office closes 75 minutes before the park does.",
+          "figures": [
+            "75"
+          ],
+          "topics": [
+            "tickets",
+            "timing",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "the opening-times page lists a helpdesk address for assistance with booking and says the service \"responds to emails within 48/72 hours\"",
+          "figures": [
+            "48/72"
+          ],
+          "topics": [
+            "tickets",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "One reviewer in the corpus did exactly that in October 2024: the official site was not working, they clicked a sponsored result believing it was the right one, and paid €30 a ticket for standard tickets that cost €18.",
+          "figures": [
+            "€30",
+            "€18"
+          ],
+          "topics": [
+            "tickets",
+            "pricing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Because that ticket goes on sale later than the others. Its page, read December 7, 2026, says it can be bought online starting from 7 days before the visit, against 30 days for the standard ticket.",
+          "figures": [
+            "7",
+            "30"
+          ],
+          "topics": [
+            "tickets",
+            "arena-floor",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Check how far ahead that ticket is sold: 30 days for the standard, underground and attic tickets, 7 for the Full Experience arena ticket.",
+          "figures": [
+            "30",
+            "7"
+          ],
+          "topics": [
+            "tickets",
+            "underground",
+            "arena-floor",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "One watched the same slot turn to sold out 45 minutes later.",
+          "figures": [
+            "45"
+          ],
+          "topics": [
+            "tickets",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "How long a block lasts is reported twice and the two do not match: an hour in one, a few hours in the other.",
+          "figures": [
+            "an hour",
+            "a few hours"
+          ],
+          "topics": [
+            "tickets",
+            "logistics"
+          ],
+          "scale": null
         }
       ]
     },
@@ -8014,13 +8367,13 @@
       ]
     },
     "colosseum-tickets-sold-out-what-to-do-next": {
-      "hash": "9ad2f0d9fb1e8bc7d1120983475b72efd37b636ad4a0f4d3ac59eade0f01035b",
+      "hash": "3ac9d129ba6425274b17bf66b563798d97bd6e471525626d056aabdd7c8b9b15",
       "candidatos": [
         {
           "fact": "Sales open 30 days before the visit, and 7 days before for the Full Experience ticket with the arena (park pages, read November 14, 2026)",
           "figures": [
-            "30 days",
-            "7 days"
+            "30",
+            "7"
           ],
           "topics": [
             "tickets",
@@ -8048,12 +8401,13 @@
           "figures": [
             "€18",
             "€18",
-            "20 minutes",
-            "€24"
+            "20",
+            "€24",
+            "€18"
           ],
           "topics": [
-            "pricing",
             "tickets",
+            "pricing",
             "arena-floor",
             "underground"
           ],
@@ -8072,52 +8426,58 @@
           "scale": null
         },
         {
-          "fact": "Guided group tours of the Colosseum, Roman Forum and Palatine on the standard levels are listed at $38–$109; on about half of them the arena floor is an option chosen at checkout",
+          "fact": "Guided group tours of the Colosseum, Roman Forum and Palatine on the standard levels are listed at $38–$96; on about half of them the arena floor is an option chosen at checkout",
           "figures": [
-            "$38–$109"
+            "$38–$96"
           ],
           "topics": [
             "pricing",
-            "guides",
-            "operators"
+            "tickets",
+            "guides"
           ],
           "scale": null
         },
         {
-          "fact": "Tours with the arena floor included are listed at $65–$142",
+          "fact": "Tours with the arena floor included are listed at $64–$142",
           "figures": [
-            "$65–$142"
+            "$64–$142"
           ],
           "topics": [
             "pricing",
-            "arena-floor",
-            "operators"
+            "arena-floor"
           ],
           "scale": null
         },
         {
-          "fact": "Small-group tours with the underground included are listed at $185–$196; where the underground is an option chosen at checkout, listings start at $53–$109",
+          "fact": "The one small-group tour with the underground included is listed at $194; where the underground is an option chosen at checkout, listings start at $53–$86",
           "figures": [
-            "$185–$196",
-            "$53–$109"
+            "$194",
+            "$53–$86"
           ],
           "topics": [
             "pricing",
-            "underground",
-            "operators"
+            "underground"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The park's page for the standard ticket answers yes to buying at the ticket office, and it names the ticket offices in Piazza del Colosseo, near the Temple of Venus and Rome, and in Largo della Salara Vecchia (read November 14, 2026)",
+          "figures": [],
+          "topics": [
+            "tickets",
+            "logistics"
           ],
           "scale": null
         },
         {
           "fact": "the regulation says it closes 75 minutes before the park does, 15 minutes before last admission (article 1, read November 22, 2026)",
           "figures": [
-            "75 minutes",
-            "15 minutes"
+            "75",
+            "15"
           ],
           "topics": [
             "timing",
-            "tickets",
-            "logistics"
+            "tickets"
           ],
           "scale": null
         },
@@ -8147,11 +8507,11 @@
         {
           "fact": "The park's page for the Forum Pass SUPER says the ticket does not allow access to the Colosseum, does not require a time reservation and, if bought online, can be used within 30 days of purchase; once validated, it is valid only for that day (read November 22, 2026)",
           "figures": [
-            "30 days"
+            "30"
           ],
           "topics": [
-            "forum-palatine",
-            "tickets"
+            "tickets",
+            "forum-palatine"
           ],
           "scale": null
         },
@@ -8921,7 +9281,7 @@
       ]
     },
     "colosseum-tour-resellers-scam-honest-answer": {
-      "hash": "015c7889a6dbc1af87d34fb5e744f981cb05473d720013c9c8eb91ae8e43d825",
+      "hash": "37af233d5a70300c55e7c2b324120647197acbd535d2a32e351f479d4b31f7fd",
       "candidatos": [
         {
           "fact": "The standard ticket costs €18, goes on sale 30 days before the visit and can also be bought at the ticket office, according to the park's pages on that ticket and on opening times and tickets (read November 26, 2026).",
@@ -8930,8 +9290,8 @@
             "30 days"
           ],
           "topics": [
-            "pricing",
-            "tickets"
+            "tickets",
+            "pricing"
           ],
           "scale": null
         },
@@ -8967,8 +9327,20 @@
           ],
           "topics": [
             "pricing",
-            "tickets",
-            "operators"
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "All fifteen are about two of those websites and are dated 2024 or 2025, so they are not a current price list.",
+          "figures": [
+            "15",
+            "2024",
+            "2025"
+          ],
+          "topics": [
+            "pricing",
+            "tickets"
           ],
           "scale": null
         },
@@ -8991,90 +9363,36 @@
           ],
           "topics": [
             "tickets",
-            "operators",
-            "logistics"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "We leave out the 581 reviews in the corpus that come from one marketplace's own listings: 566 of them are 5 stars.",
-          "figures": [
-            "581",
-            "566",
-            "5"
-          ],
-          "topics": [
-            "operators",
-            "tickets"
-          ],
-          "scale": "Our corpus holds 21,308 items, 8,903 of them reviews with a star rating."
-        },
-        {
-          "fact": "Twenty of the 28 concern three websites that sell Colosseum tickets and are not the park's site.",
-          "figures": [
-            "20",
-            "28",
-            "3"
-          ],
-          "topics": [
-            "tickets",
             "operators"
           ],
-          "scale": "Twenty-eight describe paying and not getting the ticket or the tour: the seller cancelled, the tickets never arrived, or the guide did not come."
+          "scale": null
         },
         {
-          "fact": "Twelve of the 28 say the money had not come back when they wrote, six report a full or partial refund, and ten do not say.",
+          "fact": "Fifteen Trustpilot reviews in our corpus, dated 2024 and 2025, report exactly that: €30 charged for the €18 ticket, or a €12 fee on top, on two websites that are not the park's.",
           "figures": [
-            "12",
-            "28",
-            "6",
-            "10"
+            "15",
+            "2024",
+            "2025",
+            "€30",
+            "€18",
+            "€12"
           ],
           "topics": [
-            "operators",
-            "tickets"
-          ],
-          "scale": "Twenty-eight describe paying and not getting the ticket or the tour: the seller cancelled, the tickets never arrived, or the guide did not come."
-        },
-        {
-          "fact": "We searched the 6,674 TripAdvisor reviews in our corpus for failures with a third-party seller at the Colosseum and read the 61 the search returned.",
-          "figures": [
-            "6,674",
-            "61"
-          ],
-          "topics": [
-            "operators",
+            "pricing",
             "tickets"
           ],
           "scale": null
         },
         {
-          "fact": "Thirteen describe paying and not getting the ticket or tour, and three describe a time changed by the seller.",
+          "fact": "The park's page gives €18 for the standard ticket (read November 26, 2026).",
           "figures": [
-            "13",
-            "3"
+            "€18"
           ],
           "topics": [
-            "operators",
-            "tickets",
-            "timing"
-          ],
-          "scale": "We searched the 6,674 TripAdvisor reviews in our corpus for failures with a third-party seller at the Colosseum and read the 61 the search returned."
-        },
-        {
-          "fact": "Together with Trustpilot that makes 41 reviews of the first kind and eight of the second, dated 2019 to 2026, 29 of the 41 from 2024 onward.",
-          "figures": [
-            "41",
-            "8",
-            "2019",
-            "2026",
-            "29"
-          ],
-          "topics": [
-            "operators",
+            "pricing",
             "tickets"
           ],
-          "scale": "Twenty-eight describe paying and not getting the ticket or the tour: the seller cancelled, the tickets never arrived, or the guide did not come."
+          "scale": null
         }
       ]
     },
@@ -9272,49 +9590,162 @@
       ]
     },
     "colosseum-tours-and-tickets-how-to-book-and-fix-common-problems": {
-      "hash": "adcee2739f475cdde30912978261fc7c93dc445c0a2bebaa3a0030dd9d7bd585",
+      "hash": "bd722fa4a7d6db43b6b8aa5c8e9bc351a09fa850a30781a27dfabc374b53ba77",
       "candidatos": [
         {
-          "fact": "For standard Colosseum tickets, sales usually open about 30 days before the visit date, and in busy months the most popular time slots can sell out quickly.",
+          "fact": "The standard ticket costs €18, goes on sale 30 days before the visit, with a fixed entry time and your name.",
           "figures": [
-            "30"
+            "€18",
+            "30 days"
+          ],
+          "topics": [
+            "tickets",
+            "pricing",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "a name can be changed once, up to seven days before; arriving past the margin your ticket allows costs you the Colosseum entry; a refund is due only if the site is forced to close",
+          "figures": [
+            "seven days"
+          ],
+          "topics": [
+            "tickets",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The ticket office's listing for individual visitors, read December 5, 2026, has five tickets that enter the Colosseum: the 24h ticket and the 24H Only Arena at €18, and three separate Full Experience tickets at €24, one for the arena, one for the underground with the arena, and one for the attic.",
+          "figures": [
+            "€18",
+            "€24"
+          ],
+          "topics": [
+            "tickets",
+            "pricing",
+            "underground"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The park's visitor regulation, read December 7, 2026, allows a private buyer up to 8 named tickets in one online transaction, a guide included if there is one, and no more than three completed purchases a day.",
+          "figures": [
+            "8",
+            "three"
+          ],
+          "topics": [
+            "tickets",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Its opening-times page says ticket sales, \"with compulsory reservation of the time slot for entry to the Colosseum, open 30 days before the date of the visit.\"",
+          "figures": [
+            "30 days"
           ],
           "topics": [
             "tickets",
             "timing"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "As a rule of thumb, once your travel dates are fixed, it’s smart to book 3–4 weeks in advance, especially between May and September and around holidays.",
+          "fact": "The page for the Full Experience Arena ticket sets a shorter one: \"Purchasable online starting from 7 DAYS before the date of the visit.\"",
           "figures": [
-            "3–4"
+            "7"
           ],
           "topics": [
             "tickets",
             "timing"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "On the day of your visit, plan to arrive at the Colosseum 15 to 30 minutes before your scheduled entry time.",
+          "fact": "The opening-times page says that, for visits from May 9, 2026, the name may be changed by midnight on the seventh day before the visit, in three cases: an obvious clerical error, a ticket type assigned to the wrong person within the same transaction, or serious and documented reasons that prevent the visit.",
           "figures": [
-            "15 to 30 minutes"
+            "May 9, 2026",
+            "seventh"
           ],
           "topics": [
+            "tickets",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "For help with a booking the park gives a helpdesk e-mail address that \"responds to emails within 48/72 hours, in order of receipt and priority\", and a separate call centre number for problems with same-day admissions.",
+          "figures": [
+            "48/72 hours"
+          ],
+          "topics": [
+            "tickets",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "In this site's catalog, guided group tours of the Colosseum, Roman Forum and Palatine on the standard levels start at $38–$96 at the price check of December 7, 2026, against €18 for the official ticket.",
+          "figures": [
+            "$38–$96",
+            "€18"
+          ],
+          "topics": [
+            "tickets",
+            "pricing",
+            "guides"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "the operator regulation says every ticket must carry the visitor's first and last name, supplied by 23:59 on the third day before the visit",
+          "figures": [
+            "23:59",
+            "third day"
+          ],
+          "topics": [
+            "tickets",
+            "operators",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "In this site's catalog, read December 9, 2026, about seven in ten active tour listings carry a free-cancellation flag and the rest do not.",
+          "figures": [
+            "seven in ten"
+          ],
+          "topics": [
+            "tickets",
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The regulation gives holders of the 24h ticket and the Full Experience Arena ticket until 15 minutes after the printed time.",
+          "figures": [
+            "15 minutes"
+          ],
+          "topics": [
+            "tickets",
             "timing",
             "logistics"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "If you’re using a 24-hour ticket or a Full Experience option, you can usually visit the Roman Forum and Palatine Hill within 24 hours of your first entry, either before or after your Colosseum time — just plan the order in a way that makes sense for your day.",
+          "fact": "The one traveler count comes from our corpus of 21,308 items; we read 29 candidate items one by one in December 2026 and kept nine.",
           "figures": [
-            "24-hour",
-            "24 hours"
+            "21,308",
+            "29",
+            "nine"
           ],
           "topics": [
-            "tickets",
-            "forum-palatine",
-            "timing"
-          ]
+            "tickets"
+          ],
+          "scale": null
         }
       ]
     },
@@ -9435,7 +9866,7 @@
       ]
     },
     "colosseum-underground-accredited-operators": {
-      "hash": "bb28e2625ee080c91d14507d43477c5362b2748bf493e798d50c0c5af4e094fe",
+      "hash": "a6c287701e0cf2e94935d4e3e9b22792f8c332103ca5dcb5e46ef8cea3d2d3f8",
       "candidatos": [
         {
           "fact": "The official ticketing site shows three doors to the underground: the €24 public ticket, the park's €32 educational tour and slots reserved for tourist guides.",
@@ -9444,9 +9875,9 @@
             "€32"
           ],
           "topics": [
-            "underground",
             "tickets",
-            "pricing"
+            "pricing",
+            "underground"
           ],
           "scale": null
         },
@@ -9524,9 +9955,8 @@
         {
           "fact": "Four days later the same section rejected a second case, brought by eleven operators (ruling no. 17136/2025).",
           "figures": [
-            "Four",
-            "eleven",
-            "17136/2025"
+            "17136/2025",
+            "eleven"
           ],
           "topics": [
             "operators"
@@ -9542,8 +9972,8 @@
           ],
           "topics": [
             "operators",
-            "tickets",
-            "pricing"
+            "pricing",
+            "tickets"
           ],
           "scale": null
         },
@@ -9553,8 +9983,8 @@
             "23:59"
           ],
           "topics": [
-            "operators",
             "tickets",
+            "operators",
             "logistics"
           ],
           "scale": null
@@ -9579,16 +10009,16 @@
           ],
           "topics": [
             "underground",
-            "pricing",
-            "tickets"
+            "tickets",
+            "pricing"
           ],
           "scale": null
         },
         {
-          "fact": "In the catalog on this site, the small-group guided tours with the underground included are listed at $185–$196, and on a second group, at $60–$109, the underground is an option chosen at checkout, so the listed price may not include it.",
+          "fact": "In the catalog on this site, the one small-group guided tour with the underground included is listed at $194, and on a second group, at $53–$86, the underground is an option chosen at checkout, so the listed price may not include it.",
           "figures": [
-            "$185–$196",
-            "$60–$109"
+            "$194",
+            "$53–$86"
           ],
           "topics": [
             "underground",
@@ -9611,16 +10041,25 @@
           "scale": null
         },
         {
-          "fact": "In our corpus, 34 traveler accounts name a release hour or a rule and they do not agree: ten say 8:45 a.m. Rome time, ten say each time slot opens exactly 30 days ahead to the minute, and the rest name other times.",
+          "fact": "The park's page gives the day sales open, 30 days before the visit, and no hour.",
           "figures": [
-            "34",
-            "ten",
-            "8:45 a.m.",
-            "ten",
             "30"
           ],
           "topics": [
-            "underground",
+            "tickets",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "In our corpus, 34 traveler accounts name a release hour or a rule and they do not agree: ten say 8:45 a.m. Rome time, ten say each time slot opens exactly 30 days ahead to the minute, and the rest name other times.",
+          "figures": [
+            "34",
+            "10",
+            "8:45 a.m.",
+            "30"
+          ],
+          "topics": [
             "tickets",
             "timing"
           ],
@@ -9629,52 +10068,40 @@
         {
           "fact": "Fourteen first-hand accounts say the tickets were gone at once.",
           "figures": [
-            "Fourteen"
+            "14"
           ],
           "topics": [
-            "underground",
             "tickets",
-            "crowds"
+            "timing"
           ],
           "scale": null
         },
         {
-          "fact": "Forty-one travelers blame bots or tour companies, 14 of them as a guess of their own; that is what travelers report, not a documented fact about today's ticketing site.",
+          "fact": "The Full Experience ticket with the arena costs €24, the same as the underground ticket, and does not go below the arena.",
           "figures": [
-            "Forty-one",
-            "14"
+            "€24"
           ],
           "topics": [
-            "underground",
-            "tickets"
+            "pricing",
+            "tickets",
+            "arena-floor"
           ],
           "scale": null
         }
       ]
     },
     "colosseum-underground-spring-student-groups": {
-      "hash": "5dbdcf0507258ea88b01617c5f62bb01d2724b50abfc4878681ccea8ef56d6b6",
+      "hash": "78bc0721515f0deb7a58be378694af5a558162ece802b4c4a8bfb27af971d13a",
       "candidatos": [
         {
           "fact": "the underground is entered in accompanied groups of at most 25 every 15 minutes, a rule that names no season",
           "figures": [
             "25",
-            "15"
+            "15 minutes"
           ],
           "topics": [
             "underground",
             "crowds"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "schools may buy tickets online for groups of up to 30 people, not counting a tourist guide",
-          "figures": [
-            "30"
-          ],
-          "topics": [
-            "kids-families",
-            "tickets"
           ],
           "scale": null
         },
@@ -9684,8 +10111,31 @@
             "2023"
           ],
           "topics": [
-            "kids-families",
-            "underground"
+            "underground",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "schools may buy tickets online for groups of up to 30 people, not counting a tourist guide",
+          "figures": [
+            "30"
+          ],
+          "topics": [
+            "tickets",
+            "kids-families"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The same regulation says it is entered in accompanied groups of at most 25 people every 15 minutes",
+          "figures": [
+            "25",
+            "15 minutes"
+          ],
+          "topics": [
+            "underground",
+            "crowds"
           ],
           "scale": null
         },
@@ -9693,13 +10143,13 @@
           "fact": "a teacher who brought a class of 24 from a European Union country in May 2024 booked on the park's site exactly 30 days ahead and entered free of charge at 11:45 a.m. on a Saturday",
           "figures": [
             "24",
-            "30",
+            "30 days",
             "11:45 a.m."
           ],
           "topics": [
             "kids-families",
             "tickets",
-            "timing"
+            "pricing"
           ],
           "scale": null
         },
@@ -9725,8 +10175,7 @@
             "September 30"
           ],
           "topics": [
-            "timing",
-            "tickets"
+            "timing"
           ],
           "scale": null
         },
@@ -9756,11 +10205,11 @@
         {
           "fact": "the park sets the stay at 90 minutes for the whole building",
           "figures": [
-            "90"
+            "90 minutes"
           ],
           "topics": [
-            "underground",
-            "timing"
+            "timing",
+            "logistics"
           ],
           "scale": null
         },
@@ -9769,11 +10218,11 @@
           "figures": [
             "€24",
             "€32",
-            "30"
+            "30 days"
           ],
           "topics": [
-            "pricing",
             "tickets",
+            "pricing",
             "underground"
           ],
           "scale": null
@@ -9781,27 +10230,26 @@
         {
           "fact": "The regulation requires holders of this ticket to be there 30 minutes before the time printed on it, with no tolerance for delay",
           "figures": [
-            "30"
+            "30 minutes"
           ],
           "topics": [
             "underground",
             "timing",
-            "tickets"
+            "logistics"
           ],
           "scale": null
         },
         {
-          "fact": "small-group guided tours with the underground included in the listed tour start between $185 and $196, and guided tours where the underground is an option chosen at checkout start between $60 and $109, a listed price that may not include it",
+          "fact": "In the catalog on this site, the one small-group guided tour with the underground included in the listed tour is listed at $194, and guided tours where the underground is an option chosen at checkout start between $53 and $86, a listed price that may not include it",
           "figures": [
-            "$185",
-            "$196",
-            "$60",
-            "$109"
+            "$194",
+            "$53",
+            "$86"
           ],
           "topics": [
+            "tickets",
             "pricing",
-            "guides",
-            "underground"
+            "guides"
           ],
           "scale": null
         },
@@ -9812,6 +10260,7 @@
           ],
           "topics": [
             "underground",
+            "crowds",
             "guides"
           ],
           "scale": null
@@ -9823,8 +10272,18 @@
           ],
           "topics": [
             "tickets",
-            "underground",
-            "timing"
+            "underground"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The Colosseum opens at 8:30 a.m., but we have not been able to read the list of time slots the park offers for the underground",
+          "figures": [
+            "8:30 a.m."
+          ],
+          "topics": [
+            "timing",
+            "underground"
           ],
           "scale": null
         }
@@ -9908,7 +10367,7 @@
       ]
     },
     "colosseum-underground-tickets-sold-out-supply-reality": {
-      "hash": "1c3074f8a0e925647362d7fa7f31bf98d8652a3c2bfc57690ab5d2fea2e1b634",
+      "hash": "127c80e702719cbf77f22859b605cf08fa155f7dc8ef1865f584856996bcb5de",
       "candidatos": [
         {
           "fact": "The underground takes 25 people every 15 minutes, in a monument the park's regulation caps at 3,200 at once, and the €24 ticket goes on sale 30 days ahead.",
@@ -9922,7 +10381,8 @@
           "topics": [
             "underground",
             "tickets",
-            "pricing"
+            "pricing",
+            "timing"
           ],
           "scale": null
         },
@@ -9933,8 +10393,8 @@
             "300"
           ],
           "topics": [
-            "underground",
             "arena-floor",
+            "underground",
             "crowds"
           ],
           "scale": null
@@ -9947,6 +10407,17 @@
           ],
           "topics": [
             "underground",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "As plain arithmetic, that is no more than 100 people an hour if every slot runs.",
+          "figures": [
+            "100"
+          ],
+          "topics": [
+            "underground",
             "crowds"
           ],
           "scale": null
@@ -9954,12 +10425,12 @@
         {
           "fact": "For the underground, the daily maximum is 8 tickets for individual buyers or buyers going through an intermediary, and for the guides' underground slots it is 8 in total, guide included.",
           "figures": [
+            "8",
             "8"
           ],
           "topics": [
             "underground",
-            "tickets",
-            "logistics"
+            "tickets"
           ],
           "scale": null
         },
@@ -9971,6 +10442,17 @@
           "topics": [
             "underground",
             "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "A name can be changed once, no later than the seventh day before the visit.",
+          "figures": [
+            "seventh"
+          ],
+          "topics": [
+            "tickets",
+            "logistics"
           ],
           "scale": null
         },
@@ -9994,7 +10476,6 @@
           ],
           "topics": [
             "operators",
-            "tickets",
             "pricing"
           ],
           "scale": null
@@ -10053,8 +10534,7 @@
           ],
           "topics": [
             "underground",
-            "tickets",
-            "logistics"
+            "tickets"
           ],
           "scale": null
         },
@@ -10063,6 +10543,17 @@
           "figures": [
             "43",
             "16"
+          ],
+          "topics": [
+            "underground",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Eleven of the travelers who succeeded describe the same turn: the ticket showed as sold out or unavailable, and later it appeared and they bought it.",
+          "figures": [
+            "Eleven"
           ],
           "topics": [
             "underground",
@@ -10088,8 +10579,8 @@
           ],
           "topics": [
             "underground",
-            "tickets",
-            "timing"
+            "timing",
+            "tickets"
           ],
           "scale": null
         },
@@ -10100,7 +10591,6 @@
           ],
           "topics": [
             "underground",
-            "tickets",
             "timing"
           ],
           "scale": "Thirty-four items in our corpus give an hour or a rule for the underground release, and they do not agree."
@@ -10112,7 +10602,6 @@
           ],
           "topics": [
             "underground",
-            "tickets",
             "timing"
           ],
           "scale": null
@@ -10128,19 +10617,44 @@
           ],
           "topics": [
             "underground",
-            "tickets",
             "timing"
           ],
-          "scale": "Thirty-four items in our corpus give an hour or a rule for the underground release, and they do not agree."
+          "scale": null
+        },
+        {
+          "fact": "Fourteen of the 34 carry no date, and eight name a ticketing website other than the park's official one, so some of them may describe an arrangement that no longer applies.",
+          "figures": [
+            "14",
+            "34",
+            "8"
+          ],
+          "topics": [
+            "underground",
+            "timing"
+          ],
+          "scale": null
         },
         {
           "fact": "Twenty items mention tickets coming out seven days before the visit in connection with the underground: fourteen state it or plan around it, four ask whether it is true, and two have the two windows reversed.",
           "figures": [
             "20",
-            "7",
+            "seven days",
             "14",
             "4",
             "2"
+          ],
+          "topics": [
+            "underground",
+            "timing",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "On the park's pages, read November 26, 2026, seven days is the window of a different ticket, the Full Experience with the arena, and the underground ticket's page gives only 30 days.",
+          "figures": [
+            "seven days",
+            "30 days"
           ],
           "topics": [
             "underground",
@@ -10152,7 +10666,7 @@
         {
           "fact": "The technical annex to the operator rules, read November 26, 2026, says that availability assigned to an operator and not used by the deadline, set at seven days before the visit, is released and returned to the system for sale on the park's other channels.",
           "figures": [
-            "7"
+            "seven days"
           ],
           "topics": [
             "operators",
@@ -10167,15 +10681,15 @@
             "21,308"
           ],
           "topics": [
-            "tickets",
-            "underground"
+            "underground",
+            "tickets"
           ],
           "scale": null
         },
         {
           "fact": "Forty-one travelers give one of two reasons.",
           "figures": [
-            "41"
+            "Forty-one"
           ],
           "topics": [
             "underground",
@@ -10207,6 +10721,44 @@
           "scale": "We searched the whole corpus of 21,308 items for explanations of why official Colosseum tickets run out, and read every passage the searches returned."
         },
         {
+          "fact": "Twenty-eight of the 41 mention the underground; the rest are about Colosseum tickets in general.",
+          "figures": [
+            "28",
+            "41"
+          ],
+          "topics": [
+            "underground",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Seventeen are dated 2024 or later, ten are older, and fourteen carry no date.",
+          "figures": [
+            "Seventeen",
+            "2024",
+            "ten",
+            "fourteen"
+          ],
+          "topics": [
+            "underground",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Fourteen of the 41 mark the explanation as a guess in their own words: \"I think,\" \"I assume,\" \"I guess,\" \"probably.\"",
+          "figures": [
+            "14",
+            "41"
+          ],
+          "topics": [
+            "underground",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
           "fact": "Twenty-one of the 55 travelers who could not get the ticket say what they bought in its place.",
           "figures": [
             "21",
@@ -10221,13 +10773,35 @@
         {
           "fact": "Eighteen bought another of the park's own tickets: the standard entry, a ticket with the arena, or the attic.",
           "figures": [
-            "18"
+            "Eighteen"
           ],
           "topics": [
             "underground",
             "tickets"
           ],
-          "scale": "Twenty-one of the 55 travelers who could not get the ticket say what they bought in its place."
+          "scale": null
+        },
+        {
+          "fact": "Three bought a tour from an operator.",
+          "figures": [
+            "Three"
+          ],
+          "topics": [
+            "underground",
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Eight accounts describe a different way through: the travelers did get in on the official site by taking the park's educational tour of the underground, or a tour in a language they did not speak, because that was what was on sale.",
+          "figures": [
+            "Eight"
+          ],
+          "topics": [
+            "underground",
+            "tickets"
+          ],
+          "scale": null
         },
         {
           "fact": "Another park ticket keeps the price at €18 to €24 and gives up the walk below the arena.",
@@ -10236,21 +10810,20 @@
             "€24"
           ],
           "topics": [
-            "underground",
             "pricing",
+            "underground",
             "tickets"
           ],
           "scale": null
         },
         {
-          "fact": "A small-group tour with the underground included is listed at $185–$196, and it goes down to the same underground.",
+          "fact": "A small-group tour with the underground included is listed at $194, and it goes down to the same underground.",
           "figures": [
-            "$185",
-            "$196"
+            "$194"
           ],
           "topics": [
-            "underground",
             "pricing",
+            "underground",
             "operators"
           ],
           "scale": null
@@ -10258,14 +10831,15 @@
       ]
     },
     "colosseum-underground-tour-honest-guide": {
-      "hash": "a4377c01fc70ddb318290355884544a9305156050552c552d98be6e3bf1a717f",
+      "hash": "8a41d92f73c974b14e183c5cb7cf417a4fa068f592af189899e52fe9ca5c9611",
       "candidatos": [
         {
           "fact": "The park sells its own ticket for €24, or €32 with its educational tour, on sale 30 days ahead, with entry in accompanied groups of up to 25.",
           "figures": [
             "€24",
             "€32",
-            "30 days"
+            "30 days",
+            "25"
           ],
           "topics": [
             "tickets",
@@ -10282,7 +10856,8 @@
           ],
           "topics": [
             "tickets",
-            "pricing"
+            "pricing",
+            "underground"
           ],
           "scale": null
         },
@@ -10320,7 +10895,7 @@
           "topics": [
             "underground",
             "logistics",
-            "timing"
+            "tickets"
           ],
           "scale": null
         },
@@ -10356,25 +10931,23 @@
           "scale": null
         },
         {
-          "fact": "The tours whose pages state that the underground is included start between $185 and $196 and run about three hours with the Roman Forum and Palatine.",
+          "fact": "The one small-group tour whose page states that the underground is included is listed at $194 and runs about three hours with the Roman Forum and Palatine.",
           "figures": [
-            "$185",
-            "$196",
+            "$194",
             "three hours"
           ],
           "topics": [
             "pricing",
             "underground",
-            "operators",
-            "forum-palatine"
+            "forum-palatine",
+            "operators"
           ],
           "scale": null
         },
         {
           "fact": "Some state a maximum of six or seven people in the title; the park's limit for an underground group is 25, guide included.",
           "figures": [
-            "six",
-            "seven",
+            "six or seven",
             "25"
           ],
           "topics": [
@@ -10385,39 +10958,9 @@
           "scale": null
         },
         {
-          "fact": "The official ticketing site lists a mandatory arrival 30 minutes before the visit time, and the regulation allows no tolerance for delay on this ticket.",
+          "fact": "Fifty-one first-hand accounts say the writer tried to buy the official underground ticket and could not: it showed as sold out, never appeared as available, or was gone before it reached the cart.",
           "figures": [
-            "30 minutes"
-          ],
-          "topics": [
-            "underground",
-            "timing",
-            "logistics"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Of 82 reviewers in our corpus who went down, 53 praise it or call it worth the extra cost and 15 were disappointed, 11 of those in 2019 and 2020.",
-          "figures": [
-            "82",
-            "53",
-            "15",
-            "11",
-            "2019",
-            "2020"
-          ],
-          "topics": [
-            "underground",
-            "crowds"
-          ],
-          "scale": "In our review corpus, 82 reviewers describe going down: 53 praise it or call it worth the cost and 15 were disappointed, 11 of those in 2019 and 2020."
-        },
-        {
-          "fact": "In our corpus, 55 travelers report finding it sold out or unavailable, and 43 report buying it, 16 of them only after repeated attempts.",
-          "figures": [
-            "55",
-            "43",
-            "16"
+            "Fifty-one"
           ],
           "topics": [
             "tickets",
@@ -10426,47 +10969,44 @@
           "scale": null
         },
         {
-          "fact": "The park's own figure is the 90 minutes for the entire Colosseum.",
+          "fact": "Four reviews say the same, for 55 in total.",
           "figures": [
-            "90 minutes"
+            "55"
           ],
           "topics": [
-            "underground",
-            "timing"
+            "tickets",
+            "underground"
           ],
-          "scale": null
+          "scale": "In our review corpus, 82 reviewers describe going down: 53 praise it or call it worth the cost and 15 were disappointed, 11 of those in 2019 and 2020."
         },
         {
-          "fact": "We found eleven accounts in the whole corpus that give a figure for it, and they run from 10 minutes to an hour across 2019 to 2026.",
+          "fact": "On November 23, 2026, the official ticketing calendar for this ticket showed every remaining date in November as sold out.",
           "figures": [
-            "eleven",
-            "10 minutes",
-            "2019",
-            "2026"
+            "November 23, 2026"
           ],
           "topics": [
-            "underground",
-            "timing"
+            "tickets",
+            "underground"
           ],
           "scale": null
         },
         {
           "fact": "One, holding the official ticket in 2024, arrived 15 minutes before the booked time, was not told the visit left as a group, and missed it.",
           "figures": [
-            "2024",
-            "15 minutes"
+            "15 minutes",
+            "2024"
           ],
           "topics": [
             "underground",
-            "timing",
-            "logistics"
+            "logistics",
+            "timing"
           ],
           "scale": null
         }
       ]
     },
     "colosseum-underground-tour-ticket": {
-      "hash": "e8721fc97dc789abb49ed85cc5c9b4cfc0eca4c38c7b1b20c442fbad82e41d67",
+      "hash": "db0548187905e292bf43a564b7841b48a3ff305f46734da483181a9733300552",
       "candidatos": [
         {
           "fact": "The park sells its own ticket, Full Experience Underground and Arena, for €24, or €32 with the park's educational tour.",
@@ -10490,21 +11030,21 @@
           ],
           "topics": [
             "tickets",
-            "timing",
-            "underground"
+            "underground",
+            "timing"
           ],
           "scale": null
         },
         {
-          "fact": "In our tour catalog, small-group tours that include the underground are listed at $185–$196; where it is an option at checkout, listings start at $53–$109.",
+          "fact": "In our tour catalog, the one small-group tour that includes the underground is listed at $194; where it is an option at checkout, listings start at $53–$86.",
           "figures": [
-            "$185–$196",
-            "$53–$109"
+            "$194",
+            "$53–$86"
           ],
           "topics": [
             "pricing",
-            "underground",
-            "operators"
+            "tickets",
+            "underground"
           ],
           "scale": null
         },
@@ -10514,11 +11054,21 @@
             "€24"
           ],
           "topics": [
-            "tickets",
             "pricing",
             "underground",
-            "arena-floor",
-            "forum-palatine"
+            "arena-floor"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The park's own page for the ticket adds a second fare: €32 for the same entry with the park's educational tour.",
+          "figures": [
+            "€32"
+          ],
+          "topics": [
+            "pricing",
+            "underground",
+            "guides"
           ],
           "scale": null
         },
@@ -10530,7 +11080,6 @@
           ],
           "topics": [
             "underground",
-            "crowds",
             "logistics"
           ],
           "scale": null
@@ -10543,8 +11092,7 @@
           "topics": [
             "tickets",
             "pricing",
-            "arena-floor",
-            "underground"
+            "arena-floor"
           ],
           "scale": null
         },
@@ -10556,8 +11104,7 @@
           "topics": [
             "tickets",
             "pricing",
-            "arena-floor",
-            "underground"
+            "arena-floor"
           ],
           "scale": null
         },
@@ -10569,8 +11116,8 @@
             "25"
           ],
           "topics": [
-            "tickets",
-            "pricing"
+            "pricing",
+            "tickets"
           ],
           "scale": null
         },
@@ -10635,7 +11182,7 @@
         {
           "fact": "And that name can be changed only once, no later than midnight on the seventh day before the visit, in the cases the regulation lists.",
           "figures": [
-            "seventh"
+            "seventh day"
           ],
           "topics": [
             "tickets",
@@ -10677,13 +11224,22 @@
         {
           "fact": "Platner and Ashby's Topographical Dictionary of Ancient Rome gives the height of these substructures as 5.50 to 6.08 meters, about 18 to 20 feet, and records in them \"traces of dens for wild beasts, elevators, and mechanical appliances of various sorts.\"",
           "figures": [
-            "5.50",
-            "6.08",
-            "18",
-            "20"
+            "5.50 to 6.08 meters",
+            "18 to 20 feet"
           ],
           "topics": [
             "underground"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Prices are in US dollars, set by each operator, and were last checked against the operators' listings on December 7, 2026.",
+          "figures": [
+            "December 7, 2026"
+          ],
+          "topics": [
+            "pricing",
+            "operators"
           ],
           "scale": null
         },
@@ -10696,8 +11252,20 @@
           ],
           "topics": [
             "underground",
-            "crowds",
-            "operators"
+            "operators",
+            "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Yes. The park sells the Full Experience Underground and Arena ticket for €24 on its official ticketing site.",
+          "figures": [
+            "€24"
+          ],
+          "topics": [
+            "tickets",
+            "pricing",
+            "underground"
           ],
           "scale": null
         },
@@ -10709,7 +11277,6 @@
           ],
           "topics": [
             "underground",
-            "crowds",
             "logistics"
           ],
           "scale": null
@@ -10724,11 +11291,49 @@
             "underground"
           ],
           "scale": null
+        },
+        {
+          "fact": "€24 on the official ticketing site, or €32 with the park's educational tour.",
+          "figures": [
+            "€24",
+            "€32"
+          ],
+          "topics": [
+            "pricing",
+            "tickets",
+            "underground"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The reduced ticket is €2 for European Union citizens from 18 until the day they turn 25, and visitors under 18 enter free.",
+          "figures": [
+            "€2",
+            "18",
+            "25"
+          ],
+          "topics": [
+            "pricing",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The regulation asks holders of this ticket to arrive 30 minutes before the printed time and allows no tolerance for delay.",
+          "figures": [
+            "30 minutes"
+          ],
+          "topics": [
+            "timing",
+            "tickets",
+            "underground"
+          ],
+          "scale": null
         }
       ]
     },
     "colosseum-underground-vs-arena-floor": {
-      "hash": "4b5b7a95e05825e9a57b3f1a56c0af6fd25faf5b407cdab050839c0471206210",
+      "hash": "0a29dee3b3f0a40928afdbab6ef6c5d7cf037407137caf5f37af677a028c20d6",
       "candidatos": [
         {
           "fact": "The underground ticket already includes the arena, and it costs the same €24 as the arena ticket.",
@@ -10787,7 +11392,7 @@
           ],
           "topics": [
             "arena-floor",
-            "timing"
+            "tickets"
           ],
           "scale": null
         },
@@ -10917,55 +11522,65 @@
           "scale": null
         },
         {
-          "fact": "Tours with the arena floor included run from $65 to $142.",
+          "fact": "Stay with the standard ticket (€18) if the view from the first and second levels is enough.",
           "figures": [
-            "$65",
+            "€18"
+          ],
+          "topics": [
+            "tickets",
+            "pricing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Tours with the arena floor included run from $64 to $142.",
+          "figures": [
+            "$64",
             "$142"
           ],
           "topics": [
             "arena-floor",
-            "pricing",
-            "operators"
+            "operators",
+            "pricing"
           ],
           "scale": null
         },
         {
-          "fact": "On about half of the group tours, listed from $38 to $109, the arena is an option chosen at checkout, so the price shown may not be the price with the arena.",
+          "fact": "On about half of the group tours, listed from $38 to $96, the arena is an option chosen at checkout, so the price shown may not be the price with the arena.",
           "figures": [
             "$38",
-            "$109"
+            "$96"
           ],
           "topics": [
             "arena-floor",
-            "pricing",
-            "operators"
+            "operators",
+            "pricing"
           ],
           "scale": null
         },
         {
-          "fact": "Small-group tours with the underground included run from $185 to $196, with a private one at $494.",
+          "fact": "The one small-group tour with the underground included is listed at $194, with a private one at $487.",
           "figures": [
-            "$185",
-            "$196",
-            "$494"
+            "$194",
+            "$487"
           ],
           "topics": [
             "underground",
-            "pricing",
-            "operators"
+            "operators",
+            "pricing"
           ],
           "scale": null
         },
         {
-          "fact": "Cheaper listings, from $53 to $109, offer the underground as an option chosen at checkout: the price shown may not include it, so check which version you are booking.",
+          "fact": "Cheaper listings, from $53 to $86, offer the underground as an option chosen at checkout: the price shown may not include it, so check which version you are booking.",
           "figures": [
             "$53",
-            "$109"
+            "$86"
           ],
           "topics": [
             "underground",
-            "pricing",
-            "operators"
+            "operators",
+            "pricing"
           ],
           "scale": null
         },
@@ -10993,14 +11608,15 @@
           "scale": "The rating is the one shown on each tour page."
         },
         {
-          "fact": "The cheapest tour with the arena included is $65 and the cheapest with the underground included is $185.",
+          "fact": "The cheapest tour with the arena included is $64 and the cheapest with the underground included is $194.",
           "figures": [
-            "$65",
-            "$185"
+            "$64",
+            "$194"
           ],
           "topics": [
             "arena-floor",
             "underground",
+            "operators",
             "pricing"
           ],
           "scale": null
@@ -11013,7 +11629,8 @@
           ],
           "topics": [
             "underground",
-            "pricing"
+            "pricing",
+            "guides"
           ],
           "scale": null
         },
@@ -11030,7 +11647,7 @@
           "scale": null
         },
         {
-          "fact": "They go on sale online 30 days before the visit date, and visitors enter in accompanied groups of at most 25 people every 15 minutes.",
+          "fact": "Yes. They go on sale online 30 days before the visit date, and visitors enter in accompanied groups of at most 25 people every 15 minutes.",
           "figures": [
             "30 days",
             "25",
@@ -11039,7 +11656,31 @@
           "topics": [
             "underground",
             "tickets",
-            "crowds"
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The version with an educational tour costs €32.",
+          "figures": [
+            "€32"
+          ],
+          "topics": [
+            "underground",
+            "pricing",
+            "guides"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The regulation gives underground tickets no tolerance for delay and requires arrival 30 minutes before the printed time.",
+          "figures": [
+            "30 minutes"
+          ],
+          "topics": [
+            "underground",
+            "timing",
+            "logistics"
           ],
           "scale": null
         }
@@ -12368,7 +13009,7 @@
       ]
     },
     "forum-palatine-without-colosseum": {
-      "hash": "30cc63b3ecf2353c03bd8fc89732269faa11d0d9e26ddc8b900acbf9ad06a994",
+      "hash": "cfee22635cda73413c5d83e3cc53ac3fb4a03bbcfdcd3595328726b3b099ba5c",
       "candidatos": [
         {
           "fact": "It costs €18, the same as the standard ticket that includes the Colosseum.",
@@ -12376,6 +13017,7 @@
             "€18"
           ],
           "topics": [
+            "tickets",
             "pricing",
             "forum-palatine"
           ],
@@ -12385,12 +13027,13 @@
           "fact": "The full price is €18, and EU citizens aged 18 to 25 pay €2.",
           "figures": [
             "€18",
-            "€2",
-            "18 to 25"
+            "18",
+            "25",
+            "€2"
           ],
           "topics": [
-            "pricing",
             "tickets",
+            "pricing",
             "forum-palatine"
           ],
           "scale": null
@@ -12408,15 +13051,60 @@
           "scale": null
         },
         {
-          "fact": "In our catalog, guided group tours of the Colosseum, Forum and Palatine on the standard levels run from $38 to $109.",
+          "fact": "The standard ticket still has to be bought for a Colosseum time slot.",
+          "figures": [],
+          "topics": [
+            "tickets",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "And its listing on the ticketing site does not include the SUPER sites, which cost a €4 supplement.",
           "figures": [
-            "$38",
-            "$109"
+            "€4"
+          ],
+          "topics": [
+            "tickets",
+            "pricing",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "At the park's prices, no. The Forum Pass SUPER is €18 and the standard ticket with the Colosseum is €18.",
+          "figures": [
+            "€18",
+            "€18"
           ],
           "topics": [
             "pricing",
-            "operators",
-            "guides"
+            "tickets",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "In our catalog, guided group tours of the Colosseum, Forum and Palatine on the standard levels run from $38 to $96.",
+          "figures": [
+            "$38",
+            "$96"
+          ],
+          "topics": [
+            "pricing",
+            "guides",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Against those, an €18 pass is the cheaper day, and it is a day without a guide.",
+          "figures": [
+            "€18"
+          ],
+          "topics": [
+            "pricing",
+            "forum-palatine"
           ],
           "scale": null
         },
@@ -12468,16 +13156,18 @@
         {
           "fact": "Twelve of the calm accounts and twelve of the crowded ones are dated 2024 or later.",
           "figures": [
-            "12"
+            "12",
+            "12",
+            "2024"
           ],
           "topics": [
             "crowds",
             "forum-palatine"
           ],
-          "scale": "We read 162 items that mention the Forum or the Palatine next to a word about crowds, calm or lines, and counted only what travelers say in the first person about their own visit."
+          "scale": null
         },
         {
-          "fact": "Among its monuments are the Arch of Septimius Severus, built in 203 CE, and the column raised in 608 CE for the Byzantine emperor Phocas, the last monument built there.",
+          "fact": "The Arch of Septimius Severus, built in 203 CE, and the column raised in 608 CE for the Byzantine emperor Phocas, the last monument built there.",
           "figures": [
             "203 CE",
             "608 CE"
@@ -12494,6 +13184,16 @@
           ],
           "topics": [
             "timing",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Three reviews in our corpus mention the view of the Colosseum from the Forum or the Palatine.",
+          "figures": [
+            "3"
+          ],
+          "topics": [
             "forum-palatine"
           ],
           "scale": null
@@ -12519,8 +13219,7 @@
             "20"
           ],
           "topics": [
-            "forum-palatine",
-            "crowds"
+            "forum-palatine"
           ],
           "scale": null
         },
@@ -12540,8 +13239,7 @@
             "20"
           ],
           "topics": [
-            "forum-palatine",
-            "arena-floor"
+            "forum-palatine"
           ],
           "scale": null
         },
@@ -12584,13 +13282,14 @@
           "scale": null
         },
         {
-          "fact": "With prices last checked November 26, 2026, it lists a Forum-only entry pass with an audio guide app, from $24: no live guide and no Colosseum, with the SUPER sites among its inclusions.",
+          "fact": "With prices last checked December 7, 2026, it lists a Forum-only entry pass with an audio guide app, from $24: no live guide and no Colosseum, with the SUPER sites among its inclusions.",
           "figures": [
             "$24"
           ],
           "topics": [
             "pricing",
             "tickets",
+            "guides",
             "forum-palatine"
           ],
           "scale": null
@@ -12608,9 +13307,73 @@
           "scale": null
         },
         {
-          "fact": "The traveler counts come from our corpus of 21,308 items.",
+          "fact": "On your own, the visit costs €18 and goes at your pace.",
           "figures": [
-            "21,308"
+            "€18"
+          ],
+          "topics": [
+            "pricing",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "With the park's educational tour it costs €26 and runs at a booked time.",
+          "figures": [
+            "€26"
+          ],
+          "topics": [
+            "pricing",
+            "guides",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "No. The Forum Pass SUPER costs €18, the same as the standard ticket that includes the Colosseum.",
+          "figures": [
+            "€18"
+          ],
+          "topics": [
+            "tickets",
+            "pricing",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "It is cheaper only than a guided tour: guided group tours of the three sites in our catalog run from $38 to $96.",
+          "figures": [
+            "$38",
+            "$96"
+          ],
+          "topics": [
+            "pricing",
+            "guides",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "In our corpus, 17 first-hand accounts describe the Forum or the Palatine as calm or less crowded, three of them only at the 9:00 a.m. opening, and 17 describe crowds in the Forum.",
+          "figures": [
+            "17",
+            "3",
+            "9:00 a.m.",
+            "17"
+          ],
+          "topics": [
+            "crowds",
+            "timing",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "On a second visit, the accounts support it: 20 travelers who saw both say the Forum or the Palatine was the better part, against four who say the opposite.",
+          "figures": [
+            "20",
+            "4"
           ],
           "topics": [
             "forum-palatine"
@@ -12618,10 +13381,9 @@
           "scale": null
         },
         {
-          "fact": "The corpus includes 2,792 TripAdvisor reviews of three stars or fewer that were collected on purpose, and 566 five-star GetYourGuide reviews; where they change a figure, the text says so.",
+          "fact": "On a first visit, be careful with that count: half of those 20 are low-rated reviews collected on purpose.",
           "figures": [
-            "2,792",
-            "566"
+            "20"
           ],
           "topics": [
             "forum-palatine"
@@ -12783,7 +13545,7 @@
       ]
     },
     "getyourguide-viator-tour-guy-coopculture-comparison": {
-      "hash": "ffa995da4703a856a8e2e6e0eaaedfd8bb3c2e8a39d8840cb4bf7fc0222edb9e",
+      "hash": "259ff9a62c04da4a33eb8ea6064a600fb53283f2c85496db3e63028fc9917db6",
       "candidatos": [
         {
           "fact": "The park announced a new ticket-office operator on November 9, 2023, and today sells its own tickets on its official ticketing site, from €18.",
@@ -12799,28 +13561,14 @@
           "scale": null
         },
         {
-          "fact": "In that release the park announced that it had signed a service contract with a new ticket-office operator, a consortium led by CNS, for 48 months, with activities planned to start on February 1, 2024.",
-          "figures": [
-            "48 months",
-            "February 1, 2024"
-          ],
-          "topics": [
-            "tickets",
-            "operators"
-          ],
-          "scale": null
-        },
-        {
           "fact": "The standard 24-hour ticket for the Colosseum, Roman Forum and Palatine costs €18, with sales opening 30 days before the visit and a ticket office on site, according to the park's opening-times-and-tickets page and its page for that ticket, both read November 26, 2026.",
           "figures": [
-            "24-hour",
             "€18",
             "30 days"
           ],
           "topics": [
             "tickets",
-            "pricing",
-            "forum-palatine"
+            "pricing"
           ],
           "scale": null
         },
@@ -12832,8 +13580,8 @@
           "topics": [
             "tickets",
             "pricing",
-            "arena-floor",
-            "underground"
+            "underground",
+            "arena-floor"
           ],
           "scale": null
         },
@@ -12866,8 +13614,8 @@
           ],
           "topics": [
             "tickets",
-            "pricing",
-            "operators"
+            "operators",
+            "pricing"
           ],
           "scale": null
         },
@@ -12877,35 +13625,47 @@
             "three in four"
           ],
           "topics": [
-            "tickets",
-            "operators"
+            "operators",
+            "pricing"
           ],
           "scale": null
         },
         {
-          "fact": "On more than half of the group tours, the arena floor is an option chosen at checkout, and on the tours listed from $60 to $109 that offer the underground it is an option too, so the listed price may not include either.",
+          "fact": "On more than half of the group tours, the arena floor is an option chosen at checkout, and on the tours listed from $53 to $86 that offer the underground it is an option too, so the listed price may not include either.",
           "figures": [
-            "$60 to $109"
+            "$53",
+            "$86"
           ],
           "topics": [
-            "pricing",
             "arena-floor",
-            "underground"
+            "underground",
+            "pricing"
           ],
           "scale": null
         },
         {
-          "fact": "A guided group tour starts at $38 to $109 and adds a guide and a booking someone else made, under whatever cancellation terms that one listing carries.",
+          "fact": "A guided group tour starts at $38 to $96 and adds a guide and a booking someone else made, under whatever cancellation terms that one listing carries.",
           "figures": [
             "$38",
-            "$109"
+            "$96"
           ],
           "topics": [
             "pricing",
-            "tickets",
-            "guides"
+            "operators",
+            "tickets"
           ],
           "scale": null
+        },
+        {
+          "fact": "In 34 of the 60 the visit ran as booked.",
+          "figures": [
+            "34",
+            "60"
+          ],
+          "topics": [
+            "operators"
+          ],
+          "scale": "Sixty passages are first-hand accounts of a Colosseum visit booked with the named seller that say how it ended."
         },
         {
           "fact": "By seller, that is 10 failed and 17 completed for GetYourGuide, 10 and 8 for Viator, and 6 and 9 for The Tour Guy.",
@@ -12918,10 +13678,9 @@
             "9"
           ],
           "topics": [
-            "operators",
-            "tickets"
+            "operators"
           ],
-          "scale": "In 34 of the 60 the visit ran as booked. In 26 the booking fell through: the tour was cancelled or changed, the guide or the ticket never appeared, the ticket was not accepted at the gate, or a refund was refused."
+          "scale": "Sixty passages are first-hand accounts of a Colosseum visit booked with the named seller that say how it ended."
         },
         {
           "fact": "On Reddit, where nobody selects posts by rating, 13 of 34 accounts are failures.",
@@ -12967,7 +13726,7 @@
           ],
           "topics": [
             "operators",
-            "timing"
+            "logistics"
           ],
           "scale": null
         },
@@ -12986,27 +13745,39 @@
           "scale": null
         },
         {
-          "fact": "For the official ticket, the park's regulation provides a refund only if the site is forcibly closed by a calamity or by the public-safety authorities, and for a tour, the terms are set on each listing: about three in four of the GetYourGuide listings in our catalog flag free cancellation, and the rest do not.",
+          "fact": "In our corpus, 10 of 27 first-hand GetYourGuide accounts and 10 of 18 Viator accounts describe a booking that fell through, but most of the Viator failures come from a review sample weighted toward low ratings.",
           "figures": [
-            "three in four"
+            "10",
+            "27",
+            "10",
+            "18"
           ],
           "topics": [
-            "tickets",
             "operators"
           ],
           "scale": null
         },
         {
-          "fact": "A tour price covers the ticket plus a guide and the operator's booking. The official standard ticket costs €18; guided group tours of the same levels start at $38 to $109 in our catalog.",
+          "fact": "Two of the 15 first-hand accounts in our corpus that name it describe booking on its own website.",
+          "figures": [
+            "Two",
+            "15"
+          ],
+          "topics": [
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The official standard ticket costs €18; guided group tours of the same levels start at $38 to $96 in our catalog.",
           "figures": [
             "€18",
             "$38",
-            "$109"
+            "$96"
           ],
           "topics": [
             "pricing",
-            "tickets",
-            "guides"
+            "tickets"
           ],
           "scale": null
         },
@@ -13016,8 +13787,8 @@
             "€2"
           ],
           "topics": [
-            "pricing",
-            "operators"
+            "operators",
+            "pricing"
           ],
           "scale": null
         }
@@ -13815,312 +14586,24 @@
       ]
     },
     "how-long-do-you-need-at-the-colosseum": {
-      "hash": "9a297e117efd1b88627621009f967b78098ec9fc4ec02ac561a0e8ba9a77ad04",
+      "hash": "4a2db28a1d2a04f7d7b107b88671c71128e63f49354e5d06a395d3e21d6d2132",
       "candidatos": [
         {
-          "fact": "A standard Colosseum visit takes 1 to 1.5 hours inside, or about 2 hours door-to-door with security.",
+          "fact": "The park's visitor regulation, read December 7, 2026, says the stay inside the monument must not exceed 75 minutes for 24h tickets and 90 minutes for Full Experience tickets.",
           "figures": [
-            "1 to 1.5 hours",
-            "2 hours"
+            "75 minutes",
+            "90 minutes"
           ],
           "topics": [
             "timing",
-            "logistics"
+            "tickets"
           ],
           "scale": null
         },
         {
-          "fact": "Adding underground and arena floor access extends the Colosseum portion to 2.5 to 3 hours.",
+          "fact": "The regulation ties the limit to the cap on visitor numbers, which its appendix puts at 3,200 people inside at once.",
           "figures": [
-            "2.5 to 3 hours"
-          ],
-          "topics": [
-            "timing",
-            "underground",
-            "arena-floor"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "The full Colosseum + Roman Forum + Palatine Hill circuit takes 3.5 to 5 hours depending on pace.",
-          "figures": [
-            "3.5 to 5 hours"
-          ],
-          "topics": [
-            "timing",
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Arrive 15 to 30 minutes before your timed slot for security.",
-          "figures": [
-            "15 to 30 minutes"
-          ],
-          "topics": [
-            "timing",
-            "logistics"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "A realistic door-to-door block for a standard Colosseum visit is approximately 2 hours.",
-          "figures": [
-            "2 hours"
-          ],
-          "topics": [
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "A standard guided tour that covers only the Colosseum (no Forum or Palatine) typically runs 1.5 to 2 hours on site, including the guide's introduction outside, the visit, and wrap-up.",
-          "figures": [
-            "1.5 to 2 hours"
-          ],
-          "topics": [
-            "timing",
-            "guides"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "If the tour combines the Colosseum with the Roman Forum and Palatine Hill — which most do — the total extends to 2.5 to 3.5 hours.",
-          "figures": [
-            "2.5 to 3.5 hours"
-          ],
-          "topics": [
-            "timing",
-            "guides",
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Arena floor access adds approximately 15 to 30 minutes on top of a standard visit — the walk through the Gladiator's Gate, time on the reconstructed stage, and the 360-degree view from fighting level.",
-          "figures": [
-            "15 to 30 minutes"
-          ],
-          "topics": [
-            "arena-floor",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Underground access adds approximately 30 to 45 minutes — guided time in the hypogeum tunnels, animal cages, and elevator shaft areas.",
-          "figures": [
-            "30 to 45 minutes"
-          ],
-          "topics": [
-            "underground",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Most Full Experience and underground tour products include both arena and underground plus the standard levels, which means the Colosseum portion alone takes 2.5 to 3 hours from entry to exit.",
-          "figures": [
-            "2.5 to 3 hours"
-          ],
-          "topics": [
-            "underground",
-            "arena-floor",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Walking the main route at a reasonable pace — stopping to read signs, take photos, and actually understand what you are looking at — takes 45 minutes to 1.5 hours depending on interest level.",
-          "figures": [
-            "45 minutes to 1.5 hours"
-          ],
-          "topics": [
-            "forum-palatine",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "The ruins, the Palatine Museum, and the sweeping views of the Forum below add another 45 minutes to 1 hour.",
-          "figures": [
-            "45 minutes to 1 hour"
-          ],
-          "topics": [
-            "forum-palatine",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "A quick visit (Colosseum standard + Forum walk-through + Palatine overview): 3 to 3.5 hours.",
-          "figures": [
-            "3 to 3.5 hours"
-          ],
-          "topics": [
-            "timing",
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "A thorough visit (Colosseum with underground + Forum with stops + Palatine with museum): 4.5 to 5.5 hours.",
-          "figures": [
-            "4.5 to 5.5 hours"
-          ],
-          "topics": [
-            "timing",
-            "forum-palatine",
-            "underground"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "A deep-dive day (Full Experience + detailed Forum + Palatine Museum + lunch break): 5 to 6+ hours.",
-          "figures": [
-            "5 to 6+ hours"
-          ],
-          "topics": [
-            "timing",
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Most visitors fall in the middle range: 3.5 to 4.5 hours for the complete Colosseum + Forum + Palatine circuit at a normal pace.",
-          "figures": [
-            "3.5 to 4.5 hours"
-          ],
-          "topics": [
-            "timing",
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "If you want underground or arena access at the Colosseum plus a thorough Forum and Palatine visit, your total easily reaches 5 to 6 hours.",
-          "figures": [
-            "5 to 6 hours"
-          ],
-          "topics": [
-            "timing",
-            "underground",
-            "arena-floor",
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "You are visiting with a guided tour that covers all three sites in depth (typically 3 to 3.5 hours) and want free time after to revisit or photograph.",
-          "figures": [
-            "3 to 3.5 hours"
-          ],
-          "topics": [
-            "guides",
-            "timing",
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Book the earliest Colosseum slot (8:30 or 9:00 a.m.), spend the morning on the Colosseum and Forum, take a proper lunch break in the Monti neighborhood (2-minute walk from the Forum exit — better food, lower prices than the tourist restaurants at the Colosseum), then return to Palatine Hill in the early afternoon when the crowds have thinned and the light is warm.",
-          "figures": [
-            "8:30",
-            "9:00",
-            "2-minute"
-          ],
-          "topics": [
-            "timing",
-            "logistics",
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "If your schedule allows only one full day in Rome, a combined Colosseum + Vatican day is possible but demanding — budget 8 to 9 hours total.",
-          "figures": [
-            "8 to 9 hours"
-          ],
-          "topics": [
-            "timing",
-            "logistics"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Quick visitor (\"I want to see it and move on\"): Book a 10:00 slot, block 9:40–12:00.",
-          "figures": [
-            "10:00",
-            "9:40–12:00"
-          ],
-          "topics": [
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Curious first-timer (\"I want to understand what I'm seeing\"): Book a 9:00 guided tour (Colosseum + Forum + Palatine), block 8:45–12:30.",
-          "figures": [
-            "9:00",
-            "8:45–12:30"
-          ],
-          "topics": [
-            "timing",
-            "guides",
-            "forum-palatine"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "History and archaeology fan (\"I want the full experience\"): Book the earliest underground/Full Experience slot, block 8:30–14:00.",
-          "figures": [
-            "8:30–14:00"
-          ],
-          "topics": [
-            "timing",
-            "underground"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "With children under 7, plan 1.5 to 2 hours total (Colosseum only, skip Forum).",
-          "figures": [
-            "7",
-            "1.5 to 2 hours"
-          ],
-          "topics": [
-            "kids-families",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "With ages 8–12, plan 2.5 to 3 hours (Colosseum + short Forum).",
-          "figures": [
-            "8–12",
-            "2.5 to 3 hours"
-          ],
-          "topics": [
-            "kids-families",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Security screening is airport-style and takes 5 to 15 minutes depending on the queue and time of day.",
-          "figures": [
-            "5 to 15 minutes"
-          ],
-          "topics": [
-            "timing",
-            "logistics"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "In peak season (April–October) and on weekends, lean toward 30 minutes early.",
-          "figures": [
-            "30 minutes"
+            "3,200"
           ],
           "topics": [
             "timing",
@@ -14129,14 +14612,202 @@
           "scale": null
         },
         {
-          "fact": "Schedule timed entries at least 4 hours apart to allow for each visit, transfer (20–40 minutes), and lunch.",
+          "fact": "Holders of the standard ticket and the Full Experience Arena ticket must arrive within the 15 minutes before the printed time and no later than 15 minutes after it.",
           "figures": [
-            "4 hours",
-            "20–40 minutes"
+            "15 minutes",
+            "15 minutes"
+          ],
+          "topics": [
+            "timing",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The underground ticket asks for 30 minutes before, with no tolerance for delay.",
+          "figures": [
+            "30 minutes"
+          ],
+          "topics": [
+            "timing",
+            "underground"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The Only Arena and Attic tickets ask for 15 minutes before, also with no tolerance.",
+          "figures": [
+            "15 minutes"
+          ],
+          "topics": [
+            "timing",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Until February 28, 2027, the Colosseum closes at 4:30 pm and last admission is at 3:30 pm, according to the park's opening-times page, read December 7, 2026.",
+          "figures": [
+            "February 28, 2027",
+            "4:30 pm",
+            "3:30 pm"
           ],
           "topics": [
             "timing",
             "logistics"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "A visitor admitted at 3:30 pm has one hour before closing, less than the 75 minutes of the ticket.",
+          "figures": [
+            "3:30 pm",
+            "75 minutes"
+          ],
+          "topics": [
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The underground is entered in accompanied groups of at most 25 people every 15 minutes, under the regulation.",
+          "figures": [
+            "25",
+            "15 minutes"
+          ],
+          "topics": [
+            "underground",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The Only Arena ticket page, read December 7, 2026, says: \"The visit on the floor of the Colosseum Arena lasts 20 minutes.\"",
+          "figures": [
+            "20 minutes"
+          ],
+          "topics": [
+            "arena-floor",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The attic runs on a group timetable: its ticket page, read December 7, 2026, says groups of up to 25 people are admitted every 30 minutes, and asks visitors to be at the meeting point 30 minutes after the time on the ticket.",
+          "figures": [
+            "25",
+            "30 minutes",
+            "30 minutes"
+          ],
+          "topics": [
+            "timing",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The official ticket office, read December 5, 2026, gives 90 minutes in the Colosseum and a 30-minute educational tour of the passage, next to the exit, one hour after the entry time.",
+          "figures": [
+            "90 minutes",
+            "30-minute",
+            "one hour"
+          ],
+          "topics": [
+            "timing",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The standard ticket gives one entry at the time you choose, within the 24 hours before or after the booked Colosseum time.",
+          "figures": [
+            "24 hours"
+          ],
+          "topics": [
+            "tickets",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The Full Experience tickets are valid for two consecutive days: one entry the day before, the same day or the day after the Colosseum visit.",
+          "figures": [
+            "two"
+          ],
+          "topics": [
+            "tickets",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The area opens at 9:00 am, according to the opening-times page, and the regulation puts last entry one hour before closing.",
+          "figures": [
+            "9:00 am",
+            "one hour"
+          ],
+          "topics": [
+            "timing",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "In our catalog, read December 9, 2026, guided group tours of the Colosseum, Roman Forum and Palatine on the standard levels list from 1 to 3.5 hours.",
+          "figures": [
+            "1 to 3.5 hours"
+          ],
+          "topics": [
+            "guides",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Half give a single figure, between 2 and 3 hours, and 2.5 hours is the one listed most often.",
+          "figures": [
+            "2",
+            "3 hours",
+            "2.5 hours"
+          ],
+          "topics": [
+            "guides",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Seven report about an hour, three about an hour and a half, one about two hours and four less than an hour.",
+          "figures": [
+            "Seven",
+            "three",
+            "one",
+            "four"
+          ],
+          "topics": [
+            "timing"
+          ],
+          "scale": "Fifteen of the reviews we read say how long the writer was inside the Colosseum."
+        },
+        {
+          "fact": "Nobody reports more than two hours inside.",
+          "figures": [
+            "two hours"
+          ],
+          "topics": [
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The €6 between the standard ticket and a Full Experience ticket buys one special area and 15 more minutes.",
+          "figures": [
+            "€6",
+            "15"
+          ],
+          "topics": [
+            "pricing",
+            "tickets"
           ],
           "scale": null
         }
@@ -14773,23 +15444,34 @@
       ]
     },
     "private-colosseum-tour": {
-      "hash": "b5ee48c17d22b9d930a47315d8ebaaf66880425d67bd91f76ca4ce9a6cc2656d",
+      "hash": "4083c53ada9a5b8ea0ada529231641300c7440c1cd0981642f02bf89c0352aef",
       "candidatos": [
         {
-          "fact": "Inside the Colosseum the park's regulation allows 75 minutes with a 24h ticket and 90 with a Full Experience ticket.",
+          "fact": "In our tour catalog, private Colosseum tours start at $281–$497 (checked December 7, 2026)",
           "figures": [
-            "75 minutes",
-            "90"
+            "$281–$497",
+            "December 7, 2026"
           ],
           "topics": [
-            "tickets",
-            "timing",
-            "logistics"
+            "pricing",
+            "tickets"
           ],
           "scale": null
         },
         {
-          "fact": "Walk through the same Gladiator's Gate once used by Rome's fighters. Standing on the arena, you'll see the Colosseum from their perspective, surrounded by the tiers of stone where up to 50,000 spectators once cheered.",
+          "fact": "Inside the Colosseum the park's regulation allows 75 minutes with a 24h ticket and 90 with a Full Experience ticket",
+          "figures": [
+            "75",
+            "90"
+          ],
+          "topics": [
+            "timing",
+            "tickets"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "up to 50,000 spectators once cheered",
           "figures": [
             "50,000"
           ],
@@ -14799,9 +15481,10 @@
           "scale": null
         },
         {
-          "fact": "Most private tours last 2.5 to 3 hours, covering the Colosseum, Roman Forum, and Palatine Hill.",
+          "fact": "Most private tours last 2.5 to 3 hours, covering the Colosseum, Roman Forum, and Palatine Hill",
           "figures": [
-            "2.5 to 3 hours"
+            "2.5",
+            "3"
           ],
           "topics": [
             "timing",
@@ -14810,24 +15493,26 @@
           "scale": null
         },
         {
-          "fact": "Private Colosseum tours in our catalog start between $285 and $500.",
+          "fact": "On the operators' own listings, read on November 24, 2026, three of the four private tours read show the price per person, quoted for one adult, and one shows it per group",
           "figures": [
-            "$285",
-            "$500"
+            "November 24, 2026",
+            "three",
+            "four",
+            "one"
           ],
           "topics": [
-            "pricing"
+            "pricing",
+            "operators"
           ],
           "scale": null
         },
         {
-          "fact": "Most private Colosseum tours last between 2.5 and 3 hours, covering the Colosseum, Roman Forum, and Palatine Hill.",
+          "fact": "Combine your tour with a sunset aperitivo in Monti (just 10 minutes away) to end the day like a Roman",
           "figures": [
-            "2.5 and 3 hours"
+            "10"
           ],
           "topics": [
-            "timing",
-            "forum-palatine"
+            "logistics"
           ],
           "scale": null
         }
@@ -15942,10 +16627,10 @@
       "candidatos": []
     },
     "skip-the-colosseum-roman-tour-line": {
-      "hash": "d4ae6382770bc5f801dd95383bd29951e5fb462d85602784de416990fc7337c3",
+      "hash": "99b85c1cd475fb27772a53649029e9d482b2ab98bcd24bb00eea459e56a744a0",
       "candidatos": [
         {
-          "fact": "The official standard ticket costs €18 and goes on sale 30 days ahead; tickets with the arena, underground or attic cost €24",
+          "fact": "The official standard ticket costs €18 and goes on sale 30 days ahead; tickets with the arena, underground or attic cost €24.",
           "figures": [
             "€18",
             "30 days",
@@ -15953,40 +16638,37 @@
           ],
           "topics": [
             "tickets",
-            "pricing",
-            "timing"
+            "pricing"
           ],
           "scale": null
         },
         {
-          "fact": "In our tour catalog, entry with an audio app runs $24–$28 and guided group tours $38–$109",
+          "fact": "In our tour catalog, entry with an audio app runs $24–$28 and guided group tours $38–$96.",
           "figures": [
             "$24–$28",
-            "$38–$109"
+            "$38–$96"
           ],
           "topics": [
             "tickets",
             "pricing",
-            "guides",
-            "operators"
+            "guides"
           ],
           "scale": null
         },
         {
-          "fact": "The regulation adds three limits on that counter: it closes 75 minutes before the park closes, it issues at most 8 tickets per transaction, and staff check that the number of tickets matches the people present",
+          "fact": "The regulation adds three limits on that counter: it closes 75 minutes before the park closes, it issues at most 8 tickets per transaction, and staff check that the number of tickets matches the people present.",
           "figures": [
             "75 minutes",
             "8"
           ],
           "topics": [
             "tickets",
-            "logistics",
-            "timing"
+            "logistics"
           ],
           "scale": null
         },
         {
-          "fact": "Hand luggage may not exceed 30 x 40 x 15 cm, and the park has no cloakroom",
+          "fact": "Hand luggage may not exceed 30 x 40 x 15 cm, and the park has no cloakroom.",
           "figures": [
             "30 x 40 x 15 cm"
           ],
@@ -15997,7 +16679,7 @@
           "scale": null
         },
         {
-          "fact": "The regulation sets a €2 ticket for European Union citizens from 18 until the day they turn 25, and free entry for visitors under 18, with no residence condition for the under-18 rule",
+          "fact": "The regulation sets a €2 ticket for European Union citizens from 18 until the day they turn 25, and free entry for visitors under 18, with no residence condition for the under-18 rule.",
           "figures": [
             "€2",
             "18",
@@ -16011,7 +16693,7 @@
           "scale": null
         },
         {
-          "fact": "The standard 24h ticket covers the first and second levels, and the regulation says in so many words that it excludes the arena floor",
+          "fact": "The standard 24h ticket covers the first and second levels, and the regulation says in so many words that it excludes the arena floor.",
           "figures": [
             "24h"
           ],
@@ -16022,7 +16704,7 @@
           "scale": null
         },
         {
-          "fact": "It does not include the underground, the attic or the SUPER sites on the Palatine and in the Forum; a €4 supplement adds those sites",
+          "fact": "It does not include the underground, the attic or the SUPER sites on the Palatine and in the Forum; a €4 supplement adds those sites.",
           "figures": [
             "€4"
           ],
@@ -16034,7 +16716,7 @@
           "scale": null
         },
         {
-          "fact": "Time inside the Colosseum is capped at 75 minutes",
+          "fact": "Time inside the Colosseum is capped at 75 minutes.",
           "figures": [
             "75 minutes"
           ],
@@ -16045,7 +16727,7 @@
           "scale": null
         },
         {
-          "fact": "The 24H Only Arena ticket is the reverse: the arena floor and nothing else inside the monument, for 20 minutes, entering and leaving on the Stern spur side",
+          "fact": "The 24H Only Arena ticket is the reverse: the arena floor and nothing else inside the monument, for 20 minutes, entering and leaving on the Stern spur side.",
           "figures": [
             "20 minutes"
           ],
@@ -16057,7 +16739,7 @@
           "scale": null
         },
         {
-          "fact": "The Full Experience Arena ticket adds the arena to the regular route and allows 90 minutes",
+          "fact": "The Full Experience Arena ticket adds the arena to the regular route and allows 90 minutes.",
           "figures": [
             "90 minutes"
           ],
@@ -16069,35 +16751,35 @@
           "scale": null
         },
         {
-          "fact": "The regulation says the underground is entered in accompanied groups of up to 25 people every 15 minutes, requires arrival 30 minutes before the printed time, and allows no delay",
+          "fact": "The regulation says the underground is entered in accompanied groups of up to 25 people every 15 minutes, requires arrival 30 minutes before the printed time, and allows no delay.",
           "figures": [
             "25",
             "15 minutes",
             "30 minutes"
           ],
           "topics": [
-            "tickets",
             "underground",
-            "timing"
+            "timing",
+            "logistics"
           ],
           "scale": null
         },
         {
-          "fact": "Since November 9, 2026 the park's page says groups of up to 25 are admitted every 30 minutes and that the panoramic lift is reserved for people with reduced mobility who have documented difficulty climbing stairs",
+          "fact": "Since November 9, 2026 the park's page says groups of up to 25 are admitted every 30 minutes and that the panoramic lift is reserved for people with reduced mobility who have documented difficulty climbing stairs.",
           "figures": [
             "November 9, 2026",
             "25",
             "30 minutes"
           ],
           "topics": [
-            "tickets",
             "accessibility",
-            "timing"
+            "timing",
+            "logistics"
           ],
           "scale": null
         },
         {
-          "fact": "The standard ticket goes on sale 30 days before the visit date",
+          "fact": "The standard ticket goes on sale 30 days before the visit date.",
           "figures": [
             "30 days"
           ],
@@ -16108,54 +16790,54 @@
           "scale": null
         },
         {
-          "fact": "The Full Experience Arena ticket is different: its page says it can be bought online starting 7 days before the visit and at ticket offices on the day of the visit",
+          "fact": "The Full Experience Arena ticket is different: its page says it can be bought online starting 7 days before the visit and at ticket offices on the day of the visit.",
           "figures": [
             "7 days"
           ],
           "topics": [
             "tickets",
-            "arena-floor",
-            "timing"
+            "timing",
+            "arena-floor"
           ],
           "scale": null
         },
         {
-          "fact": "The regulation also limits how much one buyer can take: 8 named tickets per online transaction, and for the underground a daily maximum of 8 tickets per buyer",
+          "fact": "The regulation also limits how much one buyer can take: 8 named tickets per online transaction, and for the underground a daily maximum of 8 tickets per buyer.",
           "figures": [
             "8"
           ],
           "topics": [
             "tickets",
-            "underground"
+            "underground",
+            "logistics"
           ],
           "scale": null
         },
         {
-          "fact": "Parties of more than 8 people, accompanied by a guide and holding tickets for the same booked time, must use the entrance reserved for groups and must carry radios",
+          "fact": "Parties of more than 8 people, accompanied by a guide and holding tickets for the same booked time, must use the entrance reserved for groups and must carry radios.",
           "figures": [
             "8"
           ],
           "topics": [
             "guides",
-            "operators",
-            "logistics"
+            "logistics",
+            "operators"
           ],
           "scale": null
         },
         {
-          "fact": "From 9 people, guide included, earpieces are compulsory",
+          "fact": "From 9 people, guide included, earpieces are compulsory.",
           "figures": [
             "9"
           ],
           "topics": [
             "guides",
-            "operators",
             "logistics"
           ],
           "scale": null
         },
         {
-          "fact": "Of 21,308 traveler reviews, posts and comments collected for this site, 419 use \"skip the line\" or a close variant together with the Colosseum",
+          "fact": "Of 21,308 traveler reviews, posts and comments collected for this site, 419 use \"skip the line\" or a close variant together with the Colosseum.",
           "figures": [
             "21,308",
             "419"
@@ -16167,7 +16849,7 @@
           "scale": null
         },
         {
-          "fact": "Of those, 160 are questions rather than accounts of a visit, and 38 mention the security check",
+          "fact": "Of those, 160 are questions rather than accounts of a visit, and 38 mention the security check.",
           "figures": [
             "160",
             "38"
@@ -16176,66 +16858,55 @@
             "skip-the-line",
             "crowds"
           ],
-          "scale": "Of 21,308 traveler reviews, posts and comments collected for this site, 419 use \"skip the line\" or a close variant together with the Colosseum"
+          "scale": "Of 21,308 traveler reviews, posts and comments collected for this site, 419 use \"skip the line\" or a close variant together with the Colosseum."
         },
         {
-          "fact": "In our dataset, 4,252 items are tagged as being about queues or skip-the-line",
+          "fact": "In our dataset, 4,252 items are tagged as being about queues or skip-the-line.",
           "figures": [
             "4,252"
           ],
           "topics": [
-            "skip-the-line",
-            "crowds"
+            "crowds",
+            "skip-the-line"
           ],
           "scale": null
         },
         {
-          "fact": "Of those, 216 mention the Colosseum and put a length of time next to a word for waiting",
+          "fact": "Of those, 216 mention the Colosseum and put a length of time next to a word for waiting.",
           "figures": [
             "216"
           ],
           "topics": [
-            "skip-the-line",
-            "crowds"
+            "crowds",
+            "timing"
           ],
-          "scale": "In our dataset, 4,252 items are tagged as being about queues or skip-the-line"
+          "scale": "In our dataset, 4,252 items are tagged as being about queues or skip-the-line."
         },
         {
-          "fact": "In 73 of them the writer describes their own wait to get into the Colosseum and says how long it was",
+          "fact": "In 73 of them the writer describes their own wait to get into the Colosseum and says how long it was.",
           "figures": [
             "73"
           ],
           "topics": [
-            "skip-the-line",
-            "crowds"
+            "crowds",
+            "timing"
           ],
-          "scale": "In our dataset, 4,252 items are tagged as being about queues or skip-the-line"
+          "scale": "In our dataset, 4,252 items are tagged as being about queues or skip-the-line."
         },
         {
-          "fact": "Some describe two separate waits, which gives 80 waits in all",
-          "figures": [
-            "80"
-          ],
-          "topics": [
-            "skip-the-line",
-            "crowds"
-          ],
-          "scale": "In our dataset, 4,252 items are tagged as being about queues or skip-the-line"
-        },
-        {
-          "fact": "At the ticket office, 26 waits",
+          "fact": "At the ticket office, 26 waits.",
           "figures": [
             "26"
           ],
           "topics": [
-            "skip-the-line",
+            "tickets",
             "crowds",
-            "tickets"
+            "timing"
           ],
-          "scale": "In our dataset, 4,252 items are tagged as being about queues or skip-the-line"
+          "scale": "In 73 of them the writer describes their own wait to get into the Colosseum and says how long it was."
         },
         {
-          "fact": "Fifteen come from travelers who arrived with no ticket: 13 of those 15 waited more than 30 minutes and 8 waited more than an hour",
+          "fact": "Fifteen come from travelers who arrived with no ticket: 13 of those 15 waited more than 30 minutes and 8 waited more than an hour.",
           "figures": [
             "15",
             "13",
@@ -16243,108 +16914,110 @@
             "8"
           ],
           "topics": [
-            "skip-the-line",
+            "tickets",
             "crowds",
-            "tickets"
+            "timing"
           ],
           "scale": null
         },
         {
-          "fact": "Seven come from travelers who had paid in advance and still had to queue at a counter to turn a voucher into a ticket; five of those seven waited between 31 and 60 minutes",
+          "fact": "Seven come from travelers who had paid in advance and still had to queue at a counter to turn a voucher into a ticket; five of those seven waited between 31 and 60 minutes.",
           "figures": [
-            "7",
-            "5",
-            "31-60 minutes"
+            "Seven",
+            "five",
+            "31",
+            "60 minutes"
           ],
           "topics": [
-            "skip-the-line",
+            "tickets",
             "crowds",
-            "tickets"
+            "timing"
           ],
           "scale": null
         },
         {
-          "fact": "At the security check or the entry line, ticket in hand, 26 waits",
+          "fact": "At the security check or the entry line, ticket in hand, 26 waits.",
           "figures": [
             "26"
           ],
           "topics": [
-            "skip-the-line",
-            "crowds"
+            "crowds",
+            "timing"
           ],
-          "scale": "In our dataset, 4,252 items are tagged as being about queues or skip-the-line"
+          "scale": "In 73 of them the writer describes their own wait to get into the Colosseum and says how long it was."
         },
         {
-          "fact": "Half of them, 13, were 30 minutes or less, 12 were between 31 and 60 minutes, and one was longer",
+          "fact": "Half of them, 13, were 30 minutes or less, 12 were between 31 and 60 minutes, and one was longer.",
           "figures": [
             "13",
             "30 minutes",
             "12",
-            "31-60 minutes"
+            "31",
+            "60 minutes"
           ],
           "topics": [
-            "skip-the-line",
-            "crowds"
+            "crowds",
+            "timing"
           ],
-          "scale": null
+          "scale": "At the security check or the entry line, ticket in hand, 26 waits."
         },
         {
-          "fact": "Split by what the traveler held: of 9 waits with an advance ticket and no guide, 6 were 30 minutes or less",
+          "fact": "Split by what the traveler held: of 9 waits with an advance ticket and no guide, 6 were 30 minutes or less.",
           "figures": [
             "9",
             "6",
             "30 minutes"
           ],
           "topics": [
-            "skip-the-line",
+            "tickets",
             "crowds",
-            "tickets"
+            "timing"
           ],
           "scale": null
         },
         {
-          "fact": "Of 14 waits on a guided tour, 10 were longer than 30 minutes",
+          "fact": "Of 14 waits on a guided tour, 10 were longer than 30 minutes.",
           "figures": [
             "14",
             "10",
             "30 minutes"
           ],
           "topics": [
-            "skip-the-line",
+            "guides",
             "crowds",
-            "guides"
+            "timing"
           ],
           "scale": null
         },
         {
-          "fact": "At a meeting point, waiting for a guide or an operator before joining any line, 13 waits",
+          "fact": "At a meeting point, waiting for a guide or an operator before joining any line, 13 waits.",
           "figures": [
             "13"
           ],
           "topics": [
-            "skip-the-line",
-            "crowds",
-            "guides"
+            "guides",
+            "operators",
+            "timing"
           ],
-          "scale": "In our dataset, 4,252 items are tagged as being about queues or skip-the-line"
+          "scale": "In 73 of them the writer describes their own wait to get into the Colosseum and says how long it was."
         },
         {
-          "fact": "All were 15 minutes or more and 5 were longer than 30",
+          "fact": "All were 15 minutes or more and 5 were longer than 30.",
           "figures": [
             "15 minutes",
             "5",
             "30"
           ],
           "topics": [
-            "skip-the-line",
+            "timing",
             "crowds"
           ],
-          "scale": null
+          "scale": "At a meeting point, waiting for a guide or an operator before joining any line, 13 waits."
         },
         {
-          "fact": "Forty-three of the 73 accounts date from 2019 or earlier and only 22 from 2023 to 2026",
+          "fact": "Forty-three of the 73 accounts date from 2019 or earlier and only 22 from 2023 to 2026.",
           "figures": [
-            "43",
+            "Forty-three",
             "73",
             "2019",
             "22",
@@ -16352,38 +17025,28 @@
             "2026"
           ],
           "topics": [
-            "skip-the-line",
-            "crowds"
+            "crowds",
+            "timing"
           ],
           "scale": null
         },
         {
-          "fact": "In that recent group the pattern holds in a smaller sample: 9 ticket-office waits, 4 of them over an hour, and 6 security waits, 4 of them 30 minutes or less and none over an hour",
+          "fact": "In that recent group the pattern holds in a smaller sample: 9 ticket-office waits, 4 of them over an hour, and 6 security waits, 4 of them 30 minutes or less and none over an hour.",
           "figures": [
             "9",
             "4",
             "6",
-            "4",
             "30 minutes"
           ],
           "topics": [
-            "skip-the-line",
-            "crowds",
-            "tickets"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "It says that when a ticket was bought through an agency or body that is not accredited, the park reserves the right to refuse entry, while leaving the visitor the option of buying a new valid ticket at the local ticket office",
-          "figures": [],
-          "topics": [
             "tickets",
-            "operators"
+            "crowds",
+            "timing"
           ],
           "scale": null
         },
         {
-          "fact": "the name can be changed once, by e-mail, no later than midnight on the seventh day before the visit, and only in the cases the regulation lists",
+          "fact": "The name can be changed once, by e-mail, no later than midnight on the seventh day before the visit, and only in the cases the regulation lists.",
           "figures": [
             "midnight",
             "seventh day"
@@ -16395,20 +17058,20 @@
           "scale": null
         },
         {
-          "fact": "About three in four of those listings offer free cancellation (77% at the November 23, 2026 price check); the catalog records that it exists, not the deadline, which each listing states",
+          "fact": "About three in four of those listings offer free cancellation (77% at the November 23, 2026 price check); the catalog records that it exists, not the deadline, which each listing states.",
           "figures": [
             "77%",
             "November 23, 2026"
           ],
           "topics": [
             "tickets",
-            "pricing",
-            "operators"
+            "operators",
+            "pricing"
           ],
           "scale": null
         },
         {
-          "fact": "The Roma Pass reduced ticket costs €11.50",
+          "fact": "The Roma Pass reduced ticket costs €11.50.",
           "figures": [
             "€11.50"
           ],
@@ -16419,18 +17082,18 @@
           "scale": null
         },
         {
-          "fact": "Children under 12 enter only with an adult who holds a valid ticket",
+          "fact": "Children under 12 enter only with an adult who holds a valid ticket.",
           "figures": [
             "12"
           ],
           "topics": [
-            "tickets",
-            "kids-families"
+            "kids-families",
+            "tickets"
           ],
           "scale": null
         },
         {
-          "fact": "Standard and Full Experience Arena tickets allow up to 15 minutes after the printed time",
+          "fact": "Standard and Full Experience Arena tickets allow up to 15 minutes after the printed time.",
           "figures": [
             "15 minutes"
           ],
@@ -18064,205 +18727,287 @@
       ]
     },
     "why-a-guided-colosseum-tour-is-worth-it-1-817-reviews": {
-      "hash": "b60c4dad751a254b149626e57c0d5186fd4cec793bfa7c32e20fc3b0e5d0227d",
+      "hash": "d5db43070a48f5a41b202a367fc784ce79e0417f459a247f2226d71142472def",
       "candidatos": [
         {
-          "fact": "The Colosseum scores 96.6% five stars, but the guide turns a good visit into an extraordinary one.",
+          "fact": "Of 173 who went with a live guide, 147 credited the guide and 7 complained.",
           "figures": [
-            "96.6%"
+            "173",
+            "147",
+            "7"
           ],
           "topics": [
-            "guides"
-          ]
-        },
-        {
-          "fact": "\"Guide\" appears in 67% of all 5-star reviews — nearly seven out of ten.",
-          "figures": [
-            "67%"
-          ],
-          "topics": [
-            "guides"
-          ]
-        },
-        {
-          "fact": "Only 39 reviews — 2.1% — rated their experience at 1 to 3 stars.",
-          "figures": [
-            "39",
-            "2.1%",
-            "1 to 3"
-          ],
-          "topics": [
-            "operators"
-          ]
-        },
-        {
-          "fact": "Underground tours: 4.97/5, 558 reviews, 0% negative.",
-          "figures": [
-            "4.97/5",
-            "558",
-            "0%"
-          ],
-          "topics": [
-            "underground"
-          ]
-        },
-        {
-          "fact": "Arena tours: 4.93/5, 416 reviews, 1.4% negative.",
-          "figures": [
-            "4.93/5",
-            "416",
-            "1.4%"
-          ],
-          "topics": [
-            "arena-floor"
-          ]
-        },
-        {
-          "fact": "Colosseum + Vatican combos: 4.76/5, 332 reviews, 2.7% negative.",
-          "figures": [
-            "4.76/5",
-            "332",
-            "2.7%"
-          ],
-          "topics": [
-            "operators",
-            "logistics"
-          ]
-        },
-        {
-          "fact": "Colosseum + Forum guided tours: 5.00/5, 451 reviews, 0% negative.",
-          "figures": [
-            "5.00/5",
-            "451",
-            "0%"
-          ],
-          "topics": [
+            "guides",
             "forum-palatine"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "Underground tours average $141 per person.",
+          "fact": "Fifty of the 57 were writing about the Forum, so the case is strongest there.",
           "figures": [
-            "$141"
+            "50",
+            "57"
           ],
           "topics": [
-            "underground",
-            "pricing"
-          ]
-        },
-        {
-          "fact": "Arena tours average $75.",
-          "figures": [
-            "$75"
-          ],
-          "topics": [
-            "arena-floor",
-            "pricing"
-          ]
-        },
-        {
-          "fact": "Rome Vatican Full Day Tour with Hotel Pickup hits 30% negative reviews (18 of 60).",
-          "figures": [
-            "30%",
-            "18",
-            "60"
-          ],
-          "topics": [
-            "operators",
-            "logistics"
-          ]
-        },
-        {
-          "fact": "The pattern is consistent: tours that cram the Colosseum, Forum, Palatine Hill, Vatican Museums, Sistine Chapel, and sometimes St. Peter's Basilica into a single 7-to-8-hour day at $400+ consistently generate frustration.",
-          "figures": [
-            "7-to-8-hour",
-            "$400+"
-          ],
-          "topics": [
-            "logistics",
             "forum-palatine",
-            "operators"
-          ]
-        },
-        {
-          "fact": "Top complaints: feeling overcharged (23% mention \"money\"), tours starting late (23% mention \"late\"), audio guide apps failing (15% mention \"app\").",
-          "figures": [
-            "23%",
-            "23%",
-            "15%"
-          ],
-          "topics": [
-            "operators",
-            "logistics"
-          ]
-        },
-        {
-          "fact": "In Rome's timed-slot system, a 20-minute delay can cascade into a missed visit entirely.",
-          "figures": [
-            "20-minute"
-          ],
-          "topics": [
-            "timing",
-            "logistics",
-            "tickets"
-          ]
-        },
-        {
-          "fact": "The €25–€50 premium over a self-guided ticket is the most impactful upgrade in Rome tourism.",
-          "figures": [
-            "€25–€50"
-          ],
-          "topics": [
-            "guides",
-            "pricing"
-          ]
-        },
-        {
-          "fact": "Guided tours average 4.92/5 across 1,512 reviews.",
-          "figures": [
-            "4.92/5",
-            "1,512"
-          ],
-          "topics": [
-            "guides",
-            "operators"
-          ]
-        },
-        {
-          "fact": "A 4.9-star tour with 500 reviews is a far more reliable indicator than a 5.0-star tour with 15 reviews.",
-          "figures": [
-            "4.9-star",
-            "500",
-            "5.0-star",
-            "15"
-          ],
-          "topics": [
-            "operators",
             "guides"
-          ]
+          ],
+          "scale": null
         },
         {
-          "fact": "Six guides appear by name in multiple 5-star reviews with perfect scores: Luigi (15 mentions), Francesca (12), Maria (12), David (9), Amanda (9), and Mary (9).",
+          "fact": "Thirty of them, 53%, said they missed one or would book one next time.",
           "figures": [
-            "15",
-            "12",
-            "12",
-            "9",
-            "9",
+            "53%"
+          ],
+          "topics": [
+            "guides"
+          ],
+          "scale": "Fifty-seven reviewers said they went without a guide."
+        },
+        {
+          "fact": "Sixteen, 28%, said the visit was fine as it was.",
+          "figures": [
+            "28%"
+          ],
+          "topics": [
+            "guides"
+          ],
+          "scale": "Fifty-seven reviewers said they went without a guide."
+        },
+        {
+          "fact": "In 147 of those reviews, 85%, the writer credits the guide or the tour for the visit.",
+          "figures": [
+            "147",
+            "85%"
+          ],
+          "topics": [
+            "guides"
+          ],
+          "scale": "On the other side, 173 reviewers said they went with a live guide."
+        },
+        {
+          "fact": "Seven, 4%, complain about the guide.",
+          "figures": [
+            "4%"
+          ],
+          "topics": [
+            "guides"
+          ],
+          "scale": "On the other side, 173 reviewers said they went with a live guide."
+        },
+        {
+          "fact": "Of the 30 reviewers who said they missed a guide, 20 still gave four or five stars.",
+          "figures": [
+            "30",
+            "20"
+          ],
+          "topics": [
+            "guides"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Fifty of the 57 reviewers who went without a guide were writing about the Forum, where 27 missed one and 14 did fine.",
+          "figures": [
+            "50",
+            "57",
+            "27",
+            "14"
+          ],
+          "topics": [
+            "forum-palatine",
+            "guides"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "On the Colosseum's own page only seven reviewers said they went alone: three missed a guide, two did not.",
+          "figures": [
+            "7",
+            "3",
+            "2"
+          ],
+          "topics": [
+            "guides"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "In 42 Forum reviews the writer says the explanations on site are scarce or hard to follow.",
+          "figures": [
+            "42"
+          ],
+          "topics": [
+            "forum-palatine",
+            "guides"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "In 26 the writer says the signs are good or enough.",
+          "figures": [
+            "26"
+          ],
+          "topics": [
+            "forum-palatine",
+            "guides"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The €18 standard ticket admits one timed entry to the Colosseum and one entry to the Roman Forum and Palatine area, and the group tours in our catalog's standard range cover all three.",
+          "figures": [
+            "€18"
+          ],
+          "topics": [
+            "tickets",
+            "pricing",
+            "forum-palatine"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The official ticket office, read December 5, 2026, lists a Colosseum educational tour at €26, a Roman Forum educational tour at €26, and the underground and arena ticket with an educational tour at €32.",
+          "figures": [
+            "€26",
+            "€26",
+            "€32"
+          ],
+          "topics": [
+            "pricing",
+            "guides",
+            "underground",
+            "arena-floor"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Twenty-five reviewers said they used an audio guide or an app: ten were positive, five neutral and ten negative.",
+          "figures": [
+            "25",
+            "10",
+            "5",
+            "10"
+          ],
+          "topics": [
+            "guides"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "On our catalog, a guided group tour of the Colosseum, Roman Forum and Palatine on the standard levels runs $38–$96 at the price check of December 7, 2026.",
+          "figures": [
+            "$38–$96"
+          ],
+          "topics": [
+            "pricing",
+            "guides",
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Groups of nine or more, guide included, must use radio earpieces, and a leader without them may not explain the monument.",
+          "figures": [
             "9"
           ],
           "topics": [
-            "guides"
-          ]
+            "guides",
+            "logistics"
+          ],
+          "scale": null
         },
         {
-          "fact": "A guide with 12 to 15 named 5-star mentions has proven their excellence across hundreds of visitors.",
+          "fact": "The underground is entered only in accompanied groups of at most 25, every 15 minutes.",
           "figures": [
-            "12 to 15"
+            "25",
+            "15"
+          ],
+          "topics": [
+            "underground",
+            "logistics",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The time inside the Colosseum on a standard ticket is capped at 75 minutes.",
+          "figures": [
+            "75"
+          ],
+          "topics": [
+            "tickets",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Among reviewers who gave a recommendation without describing their own visit, 132 told others to take a guide and 10 said a guide is not needed.",
+          "figures": [
+            "132",
+            "10"
           ],
           "topics": [
             "guides"
-          ]
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The file has 1,817 rows.",
+          "figures": [
+            "1,817"
+          ],
+          "topics": [
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Each review was saved about three times, so the rows shrink to 603 distinct reviews once the copies are removed.",
+          "figures": [
+            "603"
+          ],
+          "topics": [
+            "operators"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Of those 603 reviews, 583 are five-star, which is 97%, and 502 were written by people who had just taken a guided tour.",
+          "figures": [
+            "603",
+            "583",
+            "97%",
+            "502"
+          ],
+          "topics": [
+            "operators",
+            "guides"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "The word \"guide\" appears in 393 of the 583, about two in three.",
+          "figures": [
+            "393",
+            "583"
+          ],
+          "topics": [
+            "guides"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Only 13 reviews carry one to three stars, and nine of those 13 belong to full-day tours that combine the Colosseum with the Vatican",
+          "figures": [
+            "13",
+            "9"
+          ],
+          "topics": [
+            "operators",
+            "guides"
+          ],
+          "scale": null
         }
       ]
     },
