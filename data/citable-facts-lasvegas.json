@@ -1,5 +1,5 @@
 {
-  "extractedAt": "2026-11-19T19:54:42.176Z",
+  "extractedAt": "2026-12-15T09:24:55.510Z",
   "corpusSize": null,
   "facts": [
     {
@@ -7412,27 +7412,111 @@
     },
     {
       "id": "shows-090",
-      "fact": "Sphere lists The Wizard of Oz at about 75 minutes, with doors 45 minutes before and no late seating.",
+      "fact": "Sphere says it \"runs approximately 75 minutes\" and is \"intended for guests aged 6+\".",
       "figures": [
         "75 minutes",
-        "45 minutes"
+        "6+"
       ],
       "topics": [
         "shows",
-        "tickets",
-        "timing"
+        "tickets"
       ],
       "sourceSlug": "sphere-las-vegas-seats-tickets-guide",
       "sourceUrl": "https://lasvegastour.com/sphere-las-vegas-seats-tickets-guide"
     },
     {
       "id": "shows-091",
-      "fact": "The 100 level is closest to the stage — great for concerts in the front rows, but be careful: from roughly row 24 back, the overhang of the 200 level above cuts off the top of the screen, which matters enormously in a venue built around a wraparound image.",
+      "fact": "The page listed the Eagles through January 23, 2027; Backstreet Boys from December 26, 2026 to January 2, 2027; Metallica from January 28 to March 13, 2027; John Mayer from April 8 to June 12, 2027; RUSH from May 21 to June 26, 2027; Carín León from September 15 to 18, 2027; and P!NK from September 29 to October 30, 2027, plus Oprah Winfrey's AHA on April 2, 3 and 4, 2027.",
       "figures": [
-        "24"
+        "January 23, 2027",
+        "December 26, 2026",
+        "January 2, 2027",
+        "January 28",
+        "March 13, 2027",
+        "April 8",
+        "June 12, 2027",
+        "May 21",
+        "June 26, 2027",
+        "September 15",
+        "18, 2027",
+        "September 29",
+        "October 30, 2027",
+        "April 2, 3 and 4, 2027"
       ],
       "topics": [
         "shows",
+        "booking"
+      ],
+      "sourceSlug": "sphere-las-vegas-seats-tickets-guide",
+      "sourceUrl": "https://lasvegastour.com/sphere-las-vegas-seats-tickets-guide"
+    },
+    {
+      "id": "tickets-015",
+      "fact": "Film tickets are limited to 8 per transaction and per purchaser.",
+      "figures": [
+        "8"
+      ],
+      "topics": [
+        "tickets",
+        "booking"
+      ],
+      "sourceSlug": "sphere-las-vegas-seats-tickets-guide",
+      "sourceUrl": "https://lasvegastour.com/sphere-las-vegas-seats-tickets-guide"
+    },
+    {
+      "id": "logistics-011",
+      "fact": "the small clutches, purses and fanny packs that are allowed can be no larger than approximately 6 by 6 by 2 inches",
+      "figures": [
+        "6 by 6 by 2"
+      ],
+      "topics": [
+        "logistics",
+        "tickets"
+      ],
+      "sourceSlug": "sphere-las-vegas-seats-tickets-guide",
+      "sourceUrl": "https://lasvegastour.com/sphere-las-vegas-seats-tickets-guide"
+    },
+    {
+      "id": "pricing-029",
+      "fact": "For the 8:00 pm film showing on November 22, 2026, every listing we loaded was \"Standard Admission\", with prices that \"include fees (before taxes)\".",
+      "figures": [
+        "8:00 pm",
+        "November 22, 2026"
+      ],
+      "topics": [
+        "pricing",
+        "tickets"
+      ],
+      "sourceSlug": "sphere-las-vegas-seats-tickets-guide",
+      "sourceUrl": "https://lasvegastour.com/sphere-las-vegas-seats-tickets-guide"
+    },
+    {
+      "id": "pricing-030",
+      "fact": "The 400 level ran from $104 to $199, the 200 level from $124 to $174 and the 300 level from $134 to $256.",
+      "figures": [
+        "$104",
+        "$199",
+        "$124",
+        "$174",
+        "$134",
+        "$256"
+      ],
+      "topics": [
+        "pricing",
+        "tickets"
+      ],
+      "sourceSlug": "sphere-las-vegas-seats-tickets-guide",
+      "sourceUrl": "https://lasvegastour.com/sphere-las-vegas-seats-tickets-guide"
+    },
+    {
+      "id": "pricing-031",
+      "fact": "Section 306 was the most expensive section on the list, at $224 to $256.",
+      "figures": [
+        "$224",
+        "$256"
+      ],
+      "topics": [
+        "pricing",
         "tickets"
       ],
       "sourceSlug": "sphere-las-vegas-seats-tickets-guide",
@@ -7440,9 +7524,62 @@
     },
     {
       "id": "shows-092",
-      "fact": "Avoid the back rows of the 100 level (roughly row 24+), where the overhang blocks the upper screen.",
+      "fact": "Three say where it starts, and they agree closely: row 19, row 20 and row 21 of the 100 level.",
       "figures": [
-        "24"
+        "19",
+        "20",
+        "21"
+      ],
+      "topics": [
+        "shows"
+      ],
+      "sourceSlug": "sphere-las-vegas-seats-tickets-guide",
+      "sourceUrl": "https://lasvegastour.com/sphere-las-vegas-seats-tickets-guide"
+    },
+    {
+      "id": "shows-093",
+      "fact": "A fourth sat in row 37 of section 110 and was moved by the venue.",
+      "figures": [
+        "37",
+        "110"
+      ],
+      "topics": [
+        "shows"
+      ],
+      "sourceSlug": "sphere-las-vegas-seats-tickets-guide",
+      "sourceUrl": "https://lasvegastour.com/sphere-las-vegas-seats-tickets-guide"
+    },
+    {
+      "id": "shows-094",
+      "fact": "Two, in rows 8 and 9, said they were too close and had to turn around to follow the screen.",
+      "figures": [
+        "8",
+        "9"
+      ],
+      "topics": [
+        "shows"
+      ],
+      "sourceSlug": "sphere-las-vegas-seats-tickets-guide",
+      "sourceUrl": "https://lasvegastour.com/sphere-las-vegas-seats-tickets-guide"
+    },
+    {
+      "id": "shows-095",
+      "fact": "For the film, doors open 45 minutes before the time on the ticket, and the film \"begins at the time listed on your ticket. Late seating is not permitted.\"",
+      "figures": [
+        "45 minutes"
+      ],
+      "topics": [
+        "shows",
+        "logistics"
+      ],
+      "sourceSlug": "sphere-las-vegas-seats-tickets-guide",
+      "sourceUrl": "https://lasvegastour.com/sphere-las-vegas-seats-tickets-guide"
+    },
+    {
+      "id": "shows-096",
+      "fact": "which opens on event days at least one hour before the film starts",
+      "figures": [
+        "one hour"
       ],
       "topics": [
         "shows",
@@ -7452,48 +7589,7 @@
       "sourceUrl": "https://lasvegastour.com/sphere-las-vegas-seats-tickets-guide"
     },
     {
-      "id": "shows-093",
-      "fact": "Its own parking fills up fast and runs pricey, so many visitors take a rideshare or park at a neighboring resort and walk over — budget 15 to 20 minutes for that walk.",
-      "figures": [
-        "15 to 20 minutes"
-      ],
-      "topics": [
-        "shows",
-        "getting-around",
-        "logistics"
-      ],
-      "sourceSlug": "sphere-las-vegas-seats-tickets-guide",
-      "sourceUrl": "https://lasvegastour.com/sphere-las-vegas-seats-tickets-guide"
-    },
-    {
-      "id": "shows-094",
-      "fact": "Arrive early — at least 30 to 45 minutes before showtime.",
-      "figures": [
-        "30 to 45 minutes"
-      ],
-      "topics": [
-        "shows",
-        "timing",
-        "logistics"
-      ],
-      "sourceSlug": "sphere-las-vegas-seats-tickets-guide",
-      "sourceUrl": "https://lasvegastour.com/sphere-las-vegas-seats-tickets-guide"
-    },
-    {
-      "id": "shows-095",
-      "fact": "Immersive films run without an intermission (Sphere lists The Wizard of Oz at about 75 minutes), so use the restroom before you go in; there's no graceful moment to slip out once it starts.",
-      "figures": [
-        "75 minutes"
-      ],
-      "topics": [
-        "shows",
-        "timing"
-      ],
-      "sourceSlug": "sphere-las-vegas-seats-tickets-guide",
-      "sourceUrl": "https://lasvegastour.com/sphere-las-vegas-seats-tickets-guide"
-    },
-    {
-      "id": "shows-096",
+      "id": "shows-097",
       "fact": "Tournament of Kings is the medieval dinner show at Excalibur on the Las Vegas Strip: knights on horseback in a 900-seat arena in the round, with a dinner you eat with your hands.",
       "figures": [
         "900"
@@ -7506,7 +7602,7 @@
       "sourceUrl": "https://lasvegastour.com/tournament-of-kings-las-vegas-medieval-dinner-show"
     },
     {
-      "id": "shows-097",
+      "id": "shows-098",
       "fact": "If anyone in your group has dietary needs, Excalibur says accommodations may be available on request, and that they have to be requested at least four hours before showtime through the Excalibur box office.",
       "figures": [
         "four hours"
@@ -7520,7 +7616,7 @@
       "sourceUrl": "https://lasvegastour.com/tournament-of-kings-las-vegas-medieval-dinner-show"
     },
     {
-      "id": "shows-098",
+      "id": "shows-099",
       "fact": "Excalibur listed performances Wednesday through Monday at 6:00 pm and 8:30 pm in October 2026, with no show on Tuesdays and some additional dark dates through the year.",
       "figures": [
         "6:00 pm",
@@ -7536,7 +7632,7 @@
       "sourceUrl": "https://lasvegastour.com/tournament-of-kings-las-vegas-medieval-dinner-show"
     },
     {
-      "id": "shows-099",
+      "id": "shows-100",
       "fact": "The 6:00 pm show ends early enough for children; the 8:30 pm show leaves the start of the evening free.",
       "figures": [
         "6:00 pm",
@@ -7821,7 +7917,7 @@
       "sourceUrl": "https://lasvegastour.com/what-to-bring-las-vegas-tour"
     },
     {
-      "id": "shows-100",
+      "id": "shows-101",
       "fact": "Inside the theaters it is the air conditioning, and 21 reviews across five shows say so.",
       "figures": [
         "21"
@@ -7861,7 +7957,7 @@
       "sourceUrl": "https://lasvegastour.com/what-to-bring-las-vegas-tour"
     },
     {
-      "id": "shows-101",
+      "id": "shows-102",
       "fact": "The show itself runs about 75 minutes, doors open 45 minutes before, and late seating is not permitted.",
       "figures": [
         "75 minutes",
@@ -7876,7 +7972,7 @@
       "sourceUrl": "https://lasvegastour.com/wizard-of-oz-at-sphere-how-long-tickets-seats"
     },
     {
-      "id": "shows-102",
+      "id": "shows-103",
       "fact": "It is for ages 6 and up.",
       "figures": [
         "6"
@@ -7889,7 +7985,7 @@
       "sourceUrl": "https://lasvegastour.com/wizard-of-oz-at-sphere-how-long-tickets-seats"
     },
     {
-      "id": "shows-103",
+      "id": "shows-104",
       "fact": "In October 2026 the two ticket listings on this site started at $106.45 and $124, and both said sales are final.",
       "figures": [
         "$106.45",
@@ -7904,7 +8000,7 @@
       "sourceUrl": "https://lasvegastour.com/wizard-of-oz-at-sphere-how-long-tickets-seats"
     },
     {
-      "id": "shows-104",
+      "id": "shows-105",
       "fact": "When we read its calendar on October 28, 2026, showtimes were on sale every month through May 2027, with fewer screenings listed for April and May than for the winter months.",
       "figures": [
         "October 28, 2026",
@@ -7919,7 +8015,7 @@
       "sourceUrl": "https://lasvegastour.com/wizard-of-oz-at-sphere-how-long-tickets-seats"
     },
     {
-      "id": "shows-105",
+      "id": "shows-106",
       "fact": "Sphere's own page says the film experience runs approximately 75 minutes, and that doors open 45 minutes before the time on your ticket.",
       "figures": [
         "75 minutes",
@@ -7933,7 +8029,7 @@
       "sourceUrl": "https://lasvegastour.com/wizard-of-oz-at-sphere-how-long-tickets-seats"
     },
     {
-      "id": "shows-106",
+      "id": "shows-107",
       "fact": "One of the listings on this site gives the duration as 2 hours: that is the visit, with the time inside before the show, not a longer film.",
       "figures": [
         "2 hours"
@@ -7946,7 +8042,7 @@
       "sourceUrl": "https://lasvegastour.com/wizard-of-oz-at-sphere-how-long-tickets-seats"
     },
     {
-      "id": "shows-107",
+      "id": "shows-108",
       "fact": "The two listings on this site, in October 2026, started at $124, with taxes and fees included according to the listing, and at $106.45, which assigns a seating tier at checkout.",
       "figures": [
         "$124",
@@ -7961,7 +8057,7 @@
       "sourceUrl": "https://lasvegastour.com/wizard-of-oz-at-sphere-how-long-tickets-seats"
     },
     {
-      "id": "shows-108",
+      "id": "shows-109",
       "fact": "Sphere sets two limits on its page: 8 tickets per transaction and per purchaser for each screening, and 25 tickets per purchaser in a calendar year.",
       "figures": [
         "8",
@@ -7976,7 +8072,7 @@
       "sourceUrl": "https://lasvegastour.com/wizard-of-oz-at-sphere-how-long-tickets-seats"
     },
     {
-      "id": "shows-109",
+      "id": "shows-110",
       "fact": "Sphere also offers alternative seating without haptics, and sensory rooms on levels 2 and 6, through its Accessibility Services department.",
       "figures": [
         "2",
