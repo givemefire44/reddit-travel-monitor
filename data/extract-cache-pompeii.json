@@ -1481,7 +1481,7 @@
       ]
     },
     "pompeii-tickets-explained-standard-plus-and-guided-options-compared": {
-      "hash": "817874609af0e8aafa667f845ebcadccaab972774d40b4d5ad92f199c51f5fda",
+      "hash": "dec2b787b74f44ddd47a381f0dfbfc1411577f6e1c5e67126dd3500e73688640",
       "candidatos": [
         {
           "fact": "Pompeii sells three ticket types in 2026: Express (€20) for the ancient city only, Pompeii Plus (€25) adding Villa dei Misteri and suburban villas, and Pompei e Altri Siti (€30) covering all sites for 3 days.",
@@ -1494,31 +1494,34 @@
           "topics": [
             "tickets",
             "pricing"
-          ]
-        },
-        {
-          "fact": "Book 2–4 weeks ahead for visits between mid-March and mid-October, when the daily 20,000-visitor cap and timed entry slots apply.",
-          "figures": [
-            "2–4",
-            "20,000"
           ],
-          "topics": [
-            "timing",
-            "tickets",
-            "crowds"
-          ]
+          "scale": null
         },
         {
-          "fact": "EU citizens aged 18–24 get a reduced €2 ticket, and under-18s enter free, as long as they show ID at the ticket office or when collecting online bookings",
+          "fact": "EU citizens 18–24 pay €2, under 18 free.",
           "figures": [
             "18–24",
             "€2",
             "18"
           ],
           "topics": [
-            "pricing",
-            "tickets"
-          ]
+            "tickets",
+            "pricing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Book 2–4 weeks ahead in peak season — the daily cap is 20,000 visitors.",
+          "figures": [
+            "2–4",
+            "20,000"
+          ],
+          "topics": [
+            "tickets",
+            "crowds",
+            "timing"
+          ],
+          "scale": null
         },
         {
           "fact": "The adult price is €20, with a reduced €2 ticket for EU citizens aged 18–24 and free entry for under-18s.",
@@ -1529,8 +1532,21 @@
             "18"
           ],
           "topics": [
+            "tickets",
             "pricing"
-          ]
+          ],
+          "scale": null
+        },
+        {
+          "fact": "This ticket is ideal if you have 2–4 hours and want a simple, focused visit.",
+          "figures": [
+            "2–4"
+          ],
+          "topics": [
+            "format-duration",
+            "timing"
+          ],
+          "scale": null
         },
         {
           "fact": "The Pompeii Plus ticket costs €25 for adults and is valid for one entry to each included site, while Pompei e Altri Siti at €30 adds Oplontis, Stabiae villas and the Stabia museum for 3 days.",
@@ -1540,9 +1556,22 @@
             "3"
           ],
           "topics": [
-            "pricing",
-            "tickets"
-          ]
+            "tickets",
+            "pricing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Yes for most visitors spending 3+ hours, because Villa dei Misteri contains some of the best-preserved Roman frescoes in the world and is a 15-minute walk from the main site.",
+          "figures": [
+            "3+",
+            "15-minute"
+          ],
+          "topics": [
+            "highlights",
+            "format-duration"
+          ],
+          "scale": null
         },
         {
           "fact": "Group guided tours usually last 2–3 hours and cover the main highlights with a licensed guide and headsets.",
@@ -1552,7 +1581,8 @@
           "topics": [
             "guides",
             "format-duration"
-          ]
+          ],
+          "scale": null
         },
         {
           "fact": "Prices typically range from €45–70 per person including entry.",
@@ -1560,9 +1590,10 @@
             "€45–70"
           ],
           "topics": [
-            "pricing",
-            "guides"
-          ]
+            "guides",
+            "pricing"
+          ],
+          "scale": null
         },
         {
           "fact": "Total cost is usually around €25–35, and you can explore at your own pace, stopping wherever you like.",
@@ -1572,18 +1603,8 @@
           "topics": [
             "pricing",
             "guides"
-          ]
-        },
-        {
-          "fact": "Pompeii offers free entry on the first Sunday of every month and keeps year-round free and reduced tickets for under-18s and EU visitors aged 18–25.",
-          "figures": [
-            "18",
-            "18–25"
           ],
-          "topics": [
-            "pricing",
-            "tickets"
-          ]
+          "scale": null
         },
         {
           "fact": "The park caps visitors (around 20,000 people), and lines can be long from early morning.",
@@ -1592,19 +1613,62 @@
           ],
           "topics": [
             "crowds",
-            "logistics"
-          ]
+            "tickets"
+          ],
+          "scale": null
         },
         {
-          "fact": "Children under 18 enter for free, while EU citizens aged 18–25 can buy a reduced €2 ticket with ID.",
+          "fact": "Children under 18 enter for free, while EU citizens aged 18–24 can buy a reduced €2 ticket with ID.",
           "figures": [
             "18",
-            "18–25",
+            "18–24",
             "€2"
           ],
           "topics": [
+            "tickets",
             "pricing"
-          ]
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Book 2–4 weeks ahead for visits between mid-March and mid-October, when the daily 20,000-visitor cap and timed entry slots apply.",
+          "figures": [
+            "2–4",
+            "20,000"
+          ],
+          "topics": [
+            "tickets",
+            "timing",
+            "crowds"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Morning slots (9:00–13:00, limited to 15,000 visitors) sell out faster than afternoon slots (13:00–17:30, limited to 5,000).",
+          "figures": [
+            "9:00–13:00",
+            "15,000",
+            "13:00–17:30",
+            "5,000"
+          ],
+          "topics": [
+            "tickets",
+            "timing",
+            "crowds"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "During high season, Pompeii limits entries to roughly 15,000 visitors in the morning and 5,000 in the afternoon.",
+          "figures": [
+            "15,000",
+            "5,000"
+          ],
+          "topics": [
+            "crowds",
+            "timing"
+          ],
+          "scale": null
         },
         {
           "fact": "Tickets usually become available about 4–6 weeks in advance.",
@@ -1612,18 +1676,10 @@
             "4–6"
           ],
           "topics": [
-            "timing",
-            "tickets"
-          ]
-        },
-        {
-          "fact": "For shoulder or low season, 1–2 weeks ahead is usually enough.",
-          "figures": [
-            "1–2"
-          ],
-          "topics": [
+            "tickets",
             "timing"
-          ]
+          ],
+          "scale": null
         }
       ]
     },

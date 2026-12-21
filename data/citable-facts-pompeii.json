@@ -1,5 +1,5 @@
 {
-  "extractedAt": "2026-10-24T23:09:46.174Z",
+  "extractedAt": "2026-12-21T20:46:07.472Z",
   "corpusSize": null,
   "facts": [
     {
@@ -1844,37 +1844,37 @@
       "sourceUrl": "https://pompeiitourguides.com/pompeii-tickets-explained-standard-plus-and-guided-options-compared"
     },
     {
-      "id": "timing-020",
-      "fact": "Book 2–4 weeks ahead for visits between mid-March and mid-October, when the daily 20,000-visitor cap and timed entry slots apply.",
-      "figures": [
-        "2–4",
-        "20,000"
-      ],
-      "topics": [
-        "timing",
-        "tickets",
-        "crowds"
-      ],
-      "sourceSlug": "pompeii-tickets-explained-standard-plus-and-guided-options-compared",
-      "sourceUrl": "https://pompeiitourguides.com/pompeii-tickets-explained-standard-plus-and-guided-options-compared"
-    },
-    {
-      "id": "pricing-025",
-      "fact": "EU citizens aged 18–24 get a reduced €2 ticket, and under-18s enter free, as long as they show ID at the ticket office or when collecting online bookings",
+      "id": "tickets-006",
+      "fact": "EU citizens 18–24 pay €2, under 18 free.",
       "figures": [
         "18–24",
         "€2",
         "18"
       ],
       "topics": [
-        "pricing",
-        "tickets"
+        "tickets",
+        "pricing"
       ],
       "sourceSlug": "pompeii-tickets-explained-standard-plus-and-guided-options-compared",
       "sourceUrl": "https://pompeiitourguides.com/pompeii-tickets-explained-standard-plus-and-guided-options-compared"
     },
     {
-      "id": "pricing-026",
+      "id": "tickets-007",
+      "fact": "Book 2–4 weeks ahead in peak season — the daily cap is 20,000 visitors.",
+      "figures": [
+        "2–4",
+        "20,000"
+      ],
+      "topics": [
+        "tickets",
+        "crowds",
+        "timing"
+      ],
+      "sourceSlug": "pompeii-tickets-explained-standard-plus-and-guided-options-compared",
+      "sourceUrl": "https://pompeiitourguides.com/pompeii-tickets-explained-standard-plus-and-guided-options-compared"
+    },
+    {
+      "id": "tickets-008",
       "fact": "The adult price is €20, with a reduced €2 ticket for EU citizens aged 18–24 and free entry for under-18s.",
       "figures": [
         "€20",
@@ -1883,13 +1883,14 @@
         "18"
       ],
       "topics": [
+        "tickets",
         "pricing"
       ],
       "sourceSlug": "pompeii-tickets-explained-standard-plus-and-guided-options-compared",
       "sourceUrl": "https://pompeiitourguides.com/pompeii-tickets-explained-standard-plus-and-guided-options-compared"
     },
     {
-      "id": "pricing-027",
+      "id": "tickets-009",
       "fact": "The Pompeii Plus ticket costs €25 for adults and is valid for one entry to each included site, while Pompei e Altri Siti at €30 adds Oplontis, Stabiae villas and the Stabia museum for 3 days.",
       "figures": [
         "€25",
@@ -1897,8 +1898,22 @@
         "3"
       ],
       "topics": [
-        "pricing",
-        "tickets"
+        "tickets",
+        "pricing"
+      ],
+      "sourceSlug": "pompeii-tickets-explained-standard-plus-and-guided-options-compared",
+      "sourceUrl": "https://pompeiitourguides.com/pompeii-tickets-explained-standard-plus-and-guided-options-compared"
+    },
+    {
+      "id": "highlights-004",
+      "fact": "Yes for most visitors spending 3+ hours, because Villa dei Misteri contains some of the best-preserved Roman frescoes in the world and is a 15-minute walk from the main site.",
+      "figures": [
+        "3+",
+        "15-minute"
+      ],
+      "topics": [
+        "highlights",
+        "format-duration"
       ],
       "sourceSlug": "pompeii-tickets-explained-standard-plus-and-guided-options-compared",
       "sourceUrl": "https://pompeiitourguides.com/pompeii-tickets-explained-standard-plus-and-guided-options-compared"
@@ -1917,20 +1932,20 @@
       "sourceUrl": "https://pompeiitourguides.com/pompeii-tickets-explained-standard-plus-and-guided-options-compared"
     },
     {
-      "id": "pricing-028",
+      "id": "guides-007",
       "fact": "Prices typically range from €45–70 per person including entry.",
       "figures": [
         "€45–70"
       ],
       "topics": [
-        "pricing",
-        "guides"
+        "guides",
+        "pricing"
       ],
       "sourceSlug": "pompeii-tickets-explained-standard-plus-and-guided-options-compared",
       "sourceUrl": "https://pompeiitourguides.com/pompeii-tickets-explained-standard-plus-and-guided-options-compared"
     },
     {
-      "id": "pricing-029",
+      "id": "pricing-025",
       "fact": "Total cost is usually around €25–35, and you can explore at your own pace, stopping wherever you like.",
       "figures": [
         "€25–35"
@@ -1943,20 +1958,6 @@
       "sourceUrl": "https://pompeiitourguides.com/pompeii-tickets-explained-standard-plus-and-guided-options-compared"
     },
     {
-      "id": "pricing-030",
-      "fact": "Pompeii offers free entry on the first Sunday of every month and keeps year-round free and reduced tickets for under-18s and EU visitors aged 18–25.",
-      "figures": [
-        "18",
-        "18–25"
-      ],
-      "topics": [
-        "pricing",
-        "tickets"
-      ],
-      "sourceSlug": "pompeii-tickets-explained-standard-plus-and-guided-options-compared",
-      "sourceUrl": "https://pompeiitourguides.com/pompeii-tickets-explained-standard-plus-and-guided-options-compared"
-    },
-    {
       "id": "crowds-003",
       "fact": "The park caps visitors (around 20,000 people), and lines can be long from early morning.",
       "figures": [
@@ -1964,45 +1965,49 @@
       ],
       "topics": [
         "crowds",
-        "logistics"
-      ],
-      "sourceSlug": "pompeii-tickets-explained-standard-plus-and-guided-options-compared",
-      "sourceUrl": "https://pompeiitourguides.com/pompeii-tickets-explained-standard-plus-and-guided-options-compared"
-    },
-    {
-      "id": "pricing-031",
-      "fact": "Children under 18 enter for free, while EU citizens aged 18–25 can buy a reduced €2 ticket with ID.",
-      "figures": [
-        "18",
-        "18–25",
-        "€2"
-      ],
-      "topics": [
-        "pricing"
-      ],
-      "sourceSlug": "pompeii-tickets-explained-standard-plus-and-guided-options-compared",
-      "sourceUrl": "https://pompeiitourguides.com/pompeii-tickets-explained-standard-plus-and-guided-options-compared"
-    },
-    {
-      "id": "timing-021",
-      "fact": "Tickets usually become available about 4–6 weeks in advance.",
-      "figures": [
-        "4–6"
-      ],
-      "topics": [
-        "timing",
         "tickets"
       ],
       "sourceSlug": "pompeii-tickets-explained-standard-plus-and-guided-options-compared",
       "sourceUrl": "https://pompeiitourguides.com/pompeii-tickets-explained-standard-plus-and-guided-options-compared"
     },
     {
-      "id": "timing-022",
-      "fact": "For shoulder or low season, 1–2 weeks ahead is usually enough.",
+      "id": "tickets-010",
+      "fact": "Children under 18 enter for free, while EU citizens aged 18–24 can buy a reduced €2 ticket with ID.",
       "figures": [
-        "1–2"
+        "18",
+        "18–24",
+        "€2"
       ],
       "topics": [
+        "tickets",
+        "pricing"
+      ],
+      "sourceSlug": "pompeii-tickets-explained-standard-plus-and-guided-options-compared",
+      "sourceUrl": "https://pompeiitourguides.com/pompeii-tickets-explained-standard-plus-and-guided-options-compared"
+    },
+    {
+      "id": "tickets-011",
+      "fact": "Book 2–4 weeks ahead for visits between mid-March and mid-October, when the daily 20,000-visitor cap and timed entry slots apply.",
+      "figures": [
+        "2–4",
+        "20,000"
+      ],
+      "topics": [
+        "tickets",
+        "timing",
+        "crowds"
+      ],
+      "sourceSlug": "pompeii-tickets-explained-standard-plus-and-guided-options-compared",
+      "sourceUrl": "https://pompeiitourguides.com/pompeii-tickets-explained-standard-plus-and-guided-options-compared"
+    },
+    {
+      "id": "tickets-012",
+      "fact": "Tickets usually become available about 4–6 weeks in advance.",
+      "figures": [
+        "4–6"
+      ],
+      "topics": [
+        "tickets",
         "timing"
       ],
       "sourceSlug": "pompeii-tickets-explained-standard-plus-and-guided-options-compared",
