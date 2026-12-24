@@ -1,87 +1,1007 @@
 [
   {
-    "slug": "best-areas-seoul-food-tour",
-    "fact": "Sprawling beneath the historic Great South Gate, it's Korea's largest traditional market, with over 10,000 stalls, and many operate around the clock.",
-    "reason": "cifra \"10,000\" sin unidad ni escala"
+    "slug": "asientos-bancas-mercado-gwangjang",
+    "fact": "When you seat and eat they expect you to order per person.",
+    "reason": "sin cifra"
   },
   {
-    "slug": "breakfast-seoul-markets-gwangjang-namdaemun-mangwon",
-    "fact": "Nineteen of the 40 are written in Japanese: nine of the eighteen at Gwangjang Market and ten of the sixteen at Namdaemun Market.",
-    "reason": "cifra \"18\" no esta en la frase"
+    "slug": "banos-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Veintiuna reseñas de ese mercado los mencionan: ocho dicen que están limpios y cuatro se quejan.",
+    "reason": "cifra \"21\" no esta en la frase"
   },
   {
-    "slug": "ganjang-gejang-marinated-crab-mangwon-market",
-    "fact": "Eight call it cheap: reviewers paid 18,000 to 28,000 won for a box in 2023 and 2024.",
-    "reason": "cifra \"18,000\" sin unidad ni escala"
+    "slug": "banos-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "El mercado de Mangwon tiene un baño público cerca del centro, y tres personas no encontraron papel o jabón allí.",
+    "reason": "cifra \"3\" no esta en la frase"
   },
   {
-    "slug": "ganjang-gejang-marinated-crab-mangwon-market",
-    "fact": "A reviewer writing in Chinese who paid 18,000 won for a box says it was far better value than a restaurant.",
-    "reason": "cifra \"18,000\" sin unidad ni escala"
+    "slug": "banos-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Treinta y siete reseñas mencionan los baños, y 21 de ellas son del mercado de Gwangjang.",
+    "reason": "cifra \"37\" no esta en la frase"
   },
   {
-    "slug": "ganjang-gejang-marinated-crab-mangwon-market",
-    "fact": "One reviewer bought a single small piece for 5,000 won and says it suits a first try.",
-    "reason": "cifra \"5,000\" sin unidad ni escala"
+    "slug": "banos-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Las nueve del mercado de Namdaemun y las siete del mercado de Mangwon son todas de 2024 o posteriores.",
+    "reason": "cifra \"9\" no esta en la frase"
   },
   {
-    "slug": "gwangjang-market-bindaetteok-mung-bean-pancake",
-    "fact": "Chinese-language reviews give 16 of the 55 verdicts and five of the eight negative ones.",
+    "slug": "banos-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Treinta y siete reseñas entre 3923 muestran lo que llamó la atención, no el estado promedio de las instalaciones.",
+    "reason": "cifra \"37\" no esta en la frase"
+  },
+  {
+    "slug": "banos-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Ocho reseñas del mercado de Gwangjang dicen que los baños están limpios y cuatro se quejan.",
     "reason": "cifra \"8\" no esta en la frase"
   },
   {
-    "slug": "gwangjang-market-bindaetteok-mung-bean-pancake",
-    "fact": "Three say one pancake is large, and three name what they paid: 5,000 won each, in April 2024, October 2025 and August 2026.",
+    "slug": "banos-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Cuatro de las nueve reseñas dicen dónde: en la mayoría de los edificios, en un sótano con aire acondicionado, en un mercado de flores.",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "banos-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Cuatro reseñas del mercado de Mangwon, todas escritas en chino, mencionan un baño público.",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "bindaetteok-mercado-gwangjang-panqueque-frijol-mungo",
+    "fact": "Nueve de los 55 veredictos son de personas que le dieron al mercado tres estrellas o menos, y cuatro de esas nueve dicen de todos modos que el panqueque estaba bueno.",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
+    "slug": "bindaetteok-mercado-gwangjang-panqueque-frijol-mungo",
+    "fact": "Dieciséis personas quedaron poco convencidas o decepcionadas, y sus motivos se repiten.",
+    "reason": "cifra \"16\" no esta en la frase"
+  },
+  {
+    "slug": "bindaetteok-mercado-gwangjang-panqueque-frijol-mungo",
+    "fact": "Las reseñas en chino aportan 16 de los 55 veredictos y cinco de los ocho negativos.",
+    "reason": "cifra \"8\" no esta en la frase"
+  },
+  {
+    "slug": "bindaetteok-mercado-gwangjang-panqueque-frijol-mungo",
+    "fact": "Diez describen el bindaetteok como crujiente, cuatro de ellas como crujiente por fuera y suave por dentro, y dos dicen que es mejor comerlo caliente.",
+    "reason": "cifra \"10\" no esta en la frase"
+  },
+  {
+    "slug": "bindaetteok-mercado-gwangjang-panqueque-frijol-mungo",
+    "fact": "Cuatro reseñas mencionan con qué se sirve: cebolla cruda en salsa de soya.",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "bindaetteok-mercado-gwangjang-panqueque-frijol-mungo",
+    "fact": "Ocho lo acompañan con una bebida.",
+    "reason": "cifra \"8\" no esta en la frase"
+  },
+  {
+    "slug": "bindaetteok-mercado-gwangjang-panqueque-frijol-mungo",
+    "fact": "Tres dicen que un panqueque es grande, y tres indican lo que pagaron: 5000 wones cada uno, en abril de 2024, octubre de 2025 y agosto de 2026.",
+    "reason": "cifra \"3\" no esta en la frase"
+  },
+  {
+    "slug": "bindaetteok-mercado-gwangjang-panqueque-frijol-mungo",
+    "fact": "the mung bean pancake was tasty (5,000 KRW for a huge piece)",
     "reason": "cifra \"5,000\" sin unidad ni escala"
   },
   {
-    "slug": "gwangjang-market-blankets-bedding",
-    "fact": "In June 2026 one puts Korean-made blankets at 50,000 to 70,000 won depending on pattern and thickness, with Chinese-made ones cheaper.",
-    "reason": "cifra \"50,000\" sin unidad ni escala"
+    "slug": "bindaetteok-mercado-gwangjang-panqueque-frijol-mungo",
+    "fact": "Seis nombran una versión o un acompañamiento con carne, cebollín o mariscos.",
+    "reason": "cifra \"6\" no esta en la frase"
   },
   {
-    "slug": "gwangjang-market-food-guide",
-    "fact": "for visitors, the draw is the food corridor: a dense, loud, exhilarating maze of more than 5,000 stalls where the sizzle of frying pancakes and the grinding of stone mills turning mung beans into batter fill the air.",
-    "reason": "cifra \"5,000\" sin unidad ni escala"
+    "slug": "bindaetteok-mercado-gwangjang-panqueque-frijol-mungo",
+    "fact": "Cinco dicen que el panqueque se vende por todos los pasillos de comida, y cuatro ubican los puestos en el centro del mercado de Gwangjang, donde se cruzan los pasillos principales.",
+    "reason": "cifra \"5\" no esta en la frase"
   },
   {
-    "slug": "is-mangwon-market-crowded-weekday-weekend",
-    "fact": "Sixty reviews of Mangwon Market say it is crowded, 43 of them written in Korean, and 16 point to the weekend.",
-    "reason": "cifra \"60\" no esta en la frase"
+    "slug": "bindaetteok-mercado-gwangjang-panqueque-frijol-mungo",
+    "fact": "Solo se nombra un puesto: Soonhee Bindaetteok (순희네 빈대떡), en tres reseñas, todas escritas en coreano o chino.",
+    "reason": "cifra \"3\" no esta en la frase"
   },
   {
-    "slug": "is-mangwon-market-crowded-weekday-weekend",
-    "fact": "Fifty-six reviews say it is not crowded or is calmer than other markets, and none of those is in Korean.",
-    "reason": "cifra \"56\" no encontrada"
+    "slug": "bindaetteok-mercado-gwangjang-panqueque-frijol-mungo",
+    "fact": "Cincuenta y siete están escritas en inglés, 39 en chino, 25 en coreano, 16 en japonés y 5 en otros idiomas.",
+    "reason": "cifra \"57\" no encontrada"
   },
   {
-    "slug": "is-mangwon-market-crowded-weekday-weekend",
-    "fact": "The catch is that many stalls do not open until about 11 a.m.",
-    "reason": "cifra \"11 a.m.\" no esta en la frase"
+    "slug": "cuando-ir-mercado-gwangjang",
+    "fact": "If you go early when they first open, you can avoid the huge crowds that accumulate later in the day.",
+    "reason": "sin cifra"
   },
   {
-    "slug": "is-mangwon-market-crowded-weekday-weekend",
-    "fact": "Three reviewers note that stalls open late, the best-known ones at about 11 a.m.",
-    "reason": "cifra \"11 a.m.\" no esta en la frase"
+    "slug": "cuando-ir-mercado-gwangjang",
+    "fact": "The clothing and dry goods vendors tend to close up earlier, but most of the food vendors stay open late",
+    "reason": "sin cifra"
   },
   {
-    "slug": "mangwon-market-hangang-park-mangnidan-gil-how-to-get-there",
-    "fact": "Two recommend a rice-cake shop at the entrance of the World Cup Market, one of them at 2,000 won a pack in December 2023.",
-    "reason": "cifra \"2,000\" sin unidad ni escala"
+    "slug": "cuando-ir-mercado-gwangjang",
+    "fact": "Place is crowded during weekends and lunch peak hours.",
+    "reason": "sin cifra"
   },
   {
-    "slug": "namdaemun-market-childrens-clothing",
-    "fact": "That reviewer bought nine children’s sleep sacks to give to friends and gives the arithmetic for a child’s hat: 15,000 won for one, 9,000 won each for more than three.",
+    "slug": "cuando-ir-mercado-gwangjang",
+    "fact": "it can be REALLY crowded during weekends",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "cuando-ir-mercado-gwangjang",
+    "fact": "Rember the vendors are closed on sundays, but the restaurants and street food sellers are open.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "cuando-ir-mercado-gwangjang",
+    "fact": "Quite a lot of stalls are closed on Sunday",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "desayuno-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Cuarenta de las 3923 reseñas de nuestras muestras de tres mercados cuentan que la persona desayunó en el mercado o lo recomiendan para eso: 18 en el mercado de Gwangjang, 16 en el mercado de Namdaemun y 6 en el mercado de Mangwon.",
+    "reason": "cifra \"40\" no esta en la frase"
+  },
+  {
+    "slug": "dona-trenzada-kkwabaegi-mercado-gwangjang",
+    "fact": "Dieciséis reseñas mencionan la fila y cuatro dicen que avanza rápido",
+    "reason": "cifra \"16\" no esta en la frase"
+  },
+  {
+    "slug": "dona-trenzada-kkwabaegi-mercado-gwangjang",
+    "fact": "En el mercado de Mangwon, 38 reseñas nombran el puesto de donas, dieciséis dicen qué tal sabían y a las dieciséis les gustaron",
+    "reason": "cifra \"16\" no esta en la frase"
+  },
+  {
+    "slug": "dona-trenzada-kkwabaegi-mercado-gwangjang",
+    "fact": "Solo una menciona una fila",
+    "reason": "cifra \"1\" no esta en la frase"
+  },
+  {
+    "slug": "dona-trenzada-kkwabaegi-mercado-gwangjang",
+    "fact": "the twizzled donuts (1,000 WON!) — reseña de TripAdvisor sobre el mercado de Gwangjang, 5 estrellas, enero de 2023",
+    "reason": "cifra \"1,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "donde-come-la-gente-local-mercados-seul",
+    "fact": "Las reseñas en coreano dan la nota más alta a Namdaemun (4.45) y la más baja a Gwangjang (3.78)",
+    "reason": "escala no textual"
+  },
+  {
+    "slug": "ganjang-gejang-cangrejo-marinado-mercado-mangwon",
+    "fact": "Veinticuatro reseñas del mercado de Mangwon nombran el ganjang gejang u otro cangrejo marinado, y ninguna baja de cuatro estrellas.",
+    "reason": "cifra \"24\" no esta en la frase"
+  },
+  {
+    "slug": "ganjang-gejang-cangrejo-marinado-mercado-mangwon",
+    "fact": "Diez dicen qué tal sabía y en las diez gustó.",
+    "reason": "cifra \"10\" no esta en la frase"
+  },
+  {
+    "slug": "ganjang-gejang-cangrejo-marinado-mercado-mangwon",
+    "fact": "Ocho lo llaman barato: se pagaron de 18,000 a 28,000 wones por una caja en 2023 y 2024.",
+    "reason": "cifra \"18,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "ganjang-gejang-cangrejo-marinado-mercado-mangwon",
+    "fact": "Veinticuatro de las 1089 reseñas del mercado de Mangwon nombran el cangrejo marinado: el 2.2%.",
+    "reason": "cifra \"24\" no esta en la frase"
+  },
+  {
+    "slug": "ganjang-gejang-cangrejo-marinado-mercado-mangwon",
+    "fact": "En el mercado de Gwangjang, la misma búsqueda encuentra cinco reseñas que nombran el cangrejo marinado, y tres de ellas se quejan del precio o del tamaño.",
+    "reason": "cifra \"5\" no esta en la frase"
+  },
+  {
+    "slug": "ganjang-gejang-cangrejo-marinado-mercado-mangwon",
+    "fact": "Siete reseñas describen el cangrejo marinado como comida para llevar.",
+    "reason": "cifra \"7\" no encontrada"
+  },
+  {
+    "slug": "ganjang-gejang-cangrejo-marinado-mercado-mangwon",
+    "fact": "Cuatro reseñas dicen dónde lo compraron o lo vieron, y no hay dos que den el mismo lugar.",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "ganjang-gejang-cangrejo-marinado-mercado-mangwon",
+    "fact": "Cuatro mencionan camarones marinados en soya que se venden al lado.",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "guias-de-rojo-mercado-namdaemun",
+    "fact": "Veintidós reseñas del mercado los mencionan, trece los describen vestidos de rojo y dos los llaman Red Angels.",
+    "reason": "cifra \"22\" no esta en la frase"
+  },
+  {
+    "slug": "guias-de-rojo-mercado-namdaemun",
+    "fact": "El mercado de Gwangjang también los tiene: once reseñas mencionan personal de información allí.",
+    "reason": "cifra \"11\" no esta en la frase"
+  },
+  {
+    "slug": "guias-de-rojo-mercado-namdaemun",
+    "fact": "Veintidós de las 1376 reseñas del mercado de Namdaemun los mencionan, y trece describen la ropa roja.",
+    "reason": "cifra \"22\" no esta en la frase"
+  },
+  {
+    "slug": "guias-de-rojo-mercado-namdaemun",
+    "fact": "Catorce de las 22 reseñas son de 2024 o posteriores, y la más antigua es de 2019, así que no se trata de un experimento reciente.",
+    "reason": "cifra \"14\" no esta en la frase"
+  },
+  {
+    "slug": "guias-de-rojo-mercado-namdaemun",
+    "fact": "Nueve reseñas nombran un idioma. El inglés aparece en siete, el japonés en dos y el chino en una.",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
+    "slug": "guias-de-rojo-mercado-namdaemun",
+    "fact": "Seis autores de reseñas recurrieron a los guías para encontrar una tienda o una sección, y cuatro para encontrar dónde comer.",
+    "reason": "cifra \"6\" no esta en la frase"
+  },
+  {
+    "slug": "guias-de-rojo-mercado-namdaemun",
+    "fact": "Cuatro mencionan un mapa.",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "guias-de-rojo-mercado-namdaemun",
+    "fact": "Once reseñas del mercado de Gwangjang mencionan personal de información, diez de ellas de 2024 o posteriores.",
+    "reason": "cifra \"11\" no esta en la frase"
+  },
+  {
+    "slug": "guias-de-rojo-mercado-namdaemun",
+    "fact": "Tres ubican el punto de información en el centro del mercado, donde se cruzan los pasillos principales, y cuatro dicen que el personal entrega mapas.",
+    "reason": "cifra \"3\" no esta en la frase"
+  },
+  {
+    "slug": "guias-de-rojo-mercado-namdaemun",
+    "fact": "Treinta y cuatro reseñas mencionan a los guías: 22, 11 y 1.",
+    "reason": "cifra \"34\" no encontrada"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "En Namdaemun, 26 hallaron tiendas cerradas al atardecer, de 5 a 9 p. m.",
+    "reason": "cifra \"9 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Veintiséis reseñas dicen que cierra al caer la tarde, o cuentan que al llegar encontraron las tiendas cerradas.",
+    "reason": "cifra \"26\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Trece de ellas dan una hora concreta, y esas horas van de las 5 p. m. a las 9 p. m.",
+    "reason": "cifra \"13\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Treinta reseñas de Namdaemun describen comida callejera o una cena allí al final de la tarde o en la noche.",
+    "reason": "cifra \"30\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Siete dicen que los carritos de comida se instalan al final de la tarde, cuando cierran las tiendas, y cinco describen un turno mayorista que vende hasta tarde en la noche.",
+    "reason": "cifra \"7\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Veintidós reseñas encontraron algo cerrado desde media tarde.",
+    "reason": "cifra \"22\" no encontrada"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Cuarenta reseñas describen los puestos de comida abiertos y con mucha gente al final de la tarde o en la noche, y nueve de ellas dan una hora concreta entre las 7 y las 11 p. m.",
+    "reason": "cifra \"40\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Cuatro visitantes que llegaron a las 8:30 p. m. o después encontraron cerrados muchos de los puestos de comida.",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Catorce reseñas lo describen al final de la tarde o en la noche, y tres lo encontraron cerrando.",
+    "reason": "cifra \"14\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Diez de ellas dicen que los puestos de comida preparada empiezan hacia las 11, y nueve de esas diez están escritas en chino.",
+    "reason": "cifra \"10\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Cinco reseñas sitúan la apertura hacia las 9 a. m., y una de ellas agrega que los puestos que venden a esa hora son sobre todo de frutas y verduras, carne, pescados y mariscos, y guarniciones.",
+    "reason": "cifra \"5\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Dos encontraron la mayoría de los puestos abiertos hacia las 10:30.",
+    "reason": "cifra \"2\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Nueve reseñas dicen que funciona desde primera hora de la mañana, y 16 cuentan que desayunaron allí.",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Siete visitantes que llegaron por la mañana encontraron tiendas aún sin abrir, y uno de ellos, que escribe en japonés, explica la división: a primera hora solo están abiertos los lugares que sirven comida.",
+    "reason": "cifra \"7\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Dieciocho reseñas describen un desayuno allí, y cinco sitúan la apertura hacia las 9 a. m.",
+    "reason": "cifra \"18\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Seis encontraron puestos aún sin abrir por la mañana.",
+    "reason": "cifra \"6\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Tres reseñas dicen que la multitud llega a partir de las 11, más o menos.",
+    "reason": "cifra \"3\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Diez reseñas de Gwangjang, doce de Namdaemun y ocho de Mangwon recomiendan ir temprano o cuentan que así lo encontraron tranquilo, y en los tres mercados otros visitantes fueron temprano y encontraron parte del mercado todavía cerrada.",
+    "reason": "cifra \"10\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Nueve reseñas dicen ambas cosas: las tiendas que venden mercancía estaban cerradas y los puestos de comida estaban abiertos.",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "En el mercado de Namdaemun, once reseñas dicen que el domingo es día de descanso o que gran parte del mercado está cerrada.",
+    "reason": "cifra \"11\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Ocho fueron un domingo y encontraron puestos callejeros o puestos de comida funcionando, y siete reseñas dicen ambas cosas.",
+    "reason": "cifra \"8\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Tres más dicen que parte del mercado cierra o tiene horario reducido los fines de semana, sin precisar el día.",
+    "reason": "cifra \"3\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Once visitantes cuentan que fueron un domingo y ninguno menciona un cierre.",
+    "reason": "cifra \"11\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Doce reseñas cuentan que fueron un feriado y encontraron puestos o tiendas cerrados: siete en el mercado de Gwangjang, tres en el de Namdaemun y dos en el de Mangwon.",
+    "reason": "cifra \"12\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Cuatro mencionan Chuseok, tres mencionan el día de Año Nuevo y dos mencionan el Año Nuevo Lunar.",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "En el mercado de Gwangjang, cinco reseñas de feriados dicen que los puestos de comida estaban abiertos de todos modos.",
+    "reason": "cifra \"5\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Veinticinco reseñas de Mangwon dicen que los fines de semana está repleto o aconsejan ir entre semana, lo que equivale al 2.3% de su muestra.",
+    "reason": "cifra \"25\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Dieciocho de las 25 reseñas de Mangwon están escritas en coreano, y cinco de ellas tratan del estacionamiento.",
+    "reason": "cifra \"18\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Nueve reseñas dicen que también había mucha gente entre semana, entre ellas las de un lunes y un jueves por la tarde.",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Once reseñas mencionan de dónde sacaron el horario y luego dicen que no se cumplió: Google Maps, una guía de viaje, internet, un letrero, la hora de cierre indicada.",
+    "reason": "cifra \"11\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Cinco son sobre el mercado de Gwangjang, cinco sobre el de Namdaemun y una sobre el de Mangwon.",
+    "reason": "cifra \"5\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "En el mercado de Namdaemun, a los autores de dos reseñas en japonés les habían dicho que el mercado funciona hasta las 11 p. m.; uno llegó después de las 8 y el otro después de las 9, y ambos encontraron casi todo cerrado.",
+    "reason": "cifra \"2\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Trece reseñas de Gwangjang y trece de Namdaemun dan una hora en la que encontraron algo cerrado.",
+    "reason": "cifra \"13\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Las cifras provienen del corpus de investigación de SeoulFoodTour. Este artículo usa las reseñas con calificación de los tres mercados de los que tenemos una muestra representativa, recopilada sin filtrar por calificación: 1458 del mercado de Gwangjang, 1376 del mercado de Namdaemun y 1089 del mercado de Mangwon, de Google Maps y TripAdvisor.",
+    "reason": "voz editorial interna"
+  },
+  {
+    "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
+    "fact": "En Namdaemun atrae el hotteok de verduras relleno de fideos de vidrio, que se vende cerca de la puerta 2; doce reseñas describen la fila.",
+    "reason": "cifra \"12\" no esta en la frase"
+  },
+  {
+    "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
+    "fact": "Veintinueve de las 93 reseñas nombran la versión de verduras, también llamada japchae hotteok: una masa frita rellena de fideos de vidrio y verduras.",
+    "reason": "cifra \"29\" no esta en la frase"
+  },
+  {
+    "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
+    "fact": "This stall had a 20-30minute line up at every time we walked past.",
     "reason": "apertura no autonoma"
   },
   {
-    "slug": "namdaemun-market-crowds-best-time",
-    "fact": "Sixty-six of 1,376 reviews say Namdaemun Market is crowded, packed or very busy: 4.8%.",
+    "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
+    "fact": "Cuarenta y una de las 43 opiniones sobre el sabor en el mercado de Namdaemun son buenas.",
+    "reason": "cifra \"41\" no encontrada"
+  },
+  {
+    "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
+    "fact": "En el mercado de Mangwon, trece reseñas nombran un mismo puesto: Hunhun Hotteok (훈훈호떡), que también aparece escrito como Hoon Hoon y Hun Hun.",
+    "reason": "cifra \"13\" no esta en la frase"
+  },
+  {
+    "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
+    "fact": "Ocho reseñas dicen que el hotteok popular está en el sótano.",
+    "reason": "cifra \"8\" no esta en la frase"
+  },
+  {
+    "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
+    "fact": "go early in the morning, no Queues at all — Reseña del mercado de Mangwon en Google Maps, 4 estrellas, noviembre de 2025",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
+    "fact": "Veintiséis de las 29 opiniones sobre el sabor son buenas.",
+    "reason": "cifra \"26\" no esta en la frase"
+  },
+  {
+    "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
+    "fact": "Nueve de las doce opiniones sobre el sabor son buenas y tres lo califican de común y corriente.",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
+    "slug": "mantas-ropa-de-cama-mercado-gwangjang",
+    "fact": "Veintitrés compraron y quedaron contentos",
+    "reason": "cifra \"23\" no esta en la frase"
+  },
+  {
+    "slug": "mantas-ropa-de-cama-mercado-gwangjang",
+    "fact": "En junio de 2026, una sitúa las mantas hechas en Corea entre 50,000 y 70,000 wones según el diseño y el grosor, y las hechas en China, más baratas",
+    "reason": "cifra \"50,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "mantas-ropa-de-cama-mercado-gwangjang",
+    "fact": "En junio de 2025, otra persona vio el mismo tipo de manta a 60,000, 65,000, 70,000 y 75,000 wones en distintas tiendas, y artículos en oferta a unos 45,000",
+    "reason": "cifra \"60,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "mantas-ropa-de-cama-mercado-gwangjang",
+    "fact": "Y a otra persona, que iba hacia la tienda que pedía 65,000 wones, la que pedía 70,000 le bajó el precio sin que lo pidiera",
+    "reason": "cifra \"65,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "mantas-ropa-de-cama-mercado-gwangjang",
+    "fact": "El número que más se repite, 166-2, aparece en cuatro reseñas",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "mantas-ropa-de-cama-mercado-gwangjang",
+    "fact": "Quince reseñas mencionan personal que habla chino o que es de Taiwán",
+    "reason": "cifra \"15\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Ocho lo califican de común y a una no le gustó",
+    "reason": "cifra \"8\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Cuatro de los ocho están escritos en japonés, y uno es de una persona coreana que fue porque la llevó una amistad que estaba de visita y que no entendió por qué era famoso",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Siete de los 42 veredictos vienen de reseñas de tres estrellas o menos, y tres de esos siete son buenos",
+    "reason": "cifra \"7\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Trece personas lo comieron junto con tteokbokki, la combinación que los puestos venden lado a lado",
+    "reason": "cifra \"13\" no encontrada"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Tres reseñas cuentan que un puesto esperaba una porción por persona, o más",
+    "reason": "cifra \"3\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Monyeo Gimbap (모녀김밥) es el nombre que dan las reseñas: aparece en cuatro, todas escritas en chino",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Cuarenta de las 124 están escritas en japonés, 33 en inglés, 32 en chino y 16 en coreano",
+    "reason": "cifra \"40\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Cincuenta de las 124 solo incluyen el gimbap en la lista de cosas que vende el mercado",
+    "reason": "cifra \"50\" no encontrada"
+  },
+  {
+    "slug": "mejores-zonas-tour-gastronomico-seul",
+    "fact": "Extendido al pie de la histórica Gran Puerta del Sur, es el mercado tradicional más grande de Corea, con más de 10,000 puestos, y muchos funcionan día y noche, sin parar.",
+    "reason": "cifra \"10,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "mercado-gwangjang-hanbok-telas-ropa-vintage",
+    "fact": "Compré hanbok para mis dos hijas por 120,000 wones.",
+    "reason": "cifra \"120,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "mercado-gwangjang-menus-en-ingles-y-precios",
+    "fact": "Catorce reseñas de Gwangjang mencionan menús en inglés, en japonés o con fotos, y doce cuentan que pidieron señalando",
+    "reason": "cifra \"14\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-gwangjang-menus-en-ingles-y-precios",
+    "fact": "En el mercado de Namdaemun, dos reseñas mencionan menús que se pueden leer",
+    "reason": "cifra \"2\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-gwangjang-menus-en-ingles-y-precios",
+    "fact": "Cinco dicen que estaba en inglés, cinco que estaba en japonés y cinco que tenía fotos",
+    "reason": "cifra \"5\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-gwangjang-menus-en-ingles-y-precios",
+    "fact": "Doce reseñas cuentan que pidieron señalando o con gestos",
+    "reason": "cifra \"12\" no encontrada"
+  },
+  {
+    "slug": "mercado-gwangjang-menus-en-ingles-y-precios",
+    "fact": "Tres dicen que los platos están expuestos en el mostrador y el cliente los señala, y dos dicen que señalaron fotos",
+    "reason": "cifra \"3\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-gwangjang-menus-en-ingles-y-precios",
+    "fact": "Cinco reseñas del mercado de Gwangjang elogian los precios a la vista o aconsejan a otros visitantes que los busquen",
+    "reason": "cifra \"5\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-gwangjang-menus-en-ingles-y-precios",
+    "fact": "En el mercado de Namdaemun aparece el mismo consejo, pero sobre las etiquetas de precio en las tiendas. Cinco reseñas las mencionan, a propósito de ropa y recuerdos",
+    "reason": "cifra \"5\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-gwangjang-menus-en-ingles-y-precios",
+    "fact": "Dos reseñas del mercado de Namdaemun mencionan menús que un visitante puede leer",
+    "reason": "cifra \"2\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-gwangjang-menus-en-ingles-y-precios",
+    "fact": "Tres reseñas del mercado de Namdaemun y dos del mercado de Gwangjang mencionan una aplicación de traducción",
+    "reason": "cifra \"3\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-gwangjang-menus-en-ingles-y-precios",
+    "fact": "Seis reseñas mencionan pedidos a través de una máquina, y las seis son de 2023 o posteriores. Tres son sobre el mercado de Mangwon, dos sobre el mercado de Gwangjang y una sobre el mercado de Namdaemun",
+    "reason": "cifra \"6\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-gwangjang-menus-en-ingles-y-precios",
+    "fact": "Cincuenta y cuatro reseñas dicen cómo pidió el visitante o qué información tenía por escrito: 37, 14 y 3",
+    "reason": "cifra \"54\" no encontrada"
+  },
+  {
+    "slug": "mercado-mangwon-hangang-mangnidan-gil-como-llegar",
+    "fact": "Un autobús desde la estación de Seúl que tardó unos 30 minutos",
+    "reason": "frase no textual"
+  },
+  {
+    "slug": "mercado-mangwon-mucha-gente-mejor-dia",
+    "fact": "Sesenta reseñas dicen que está lleno, 43 de ellas escritas en coreano, y 16 señalan el fin de semana.",
+    "reason": "cifra \"60\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-mangwon-mucha-gente-mejor-dia",
+    "fact": "Cincuenta y seis dicen que no está lleno o que es más tranquilo que otros mercados, y ninguna está en coreano.",
+    "reason": "cifra \"56\" no encontrada"
+  },
+  {
+    "slug": "mercado-mangwon-mucha-gente-mejor-dia",
+    "fact": "El inconveniente es que muchos puestos no abren hasta cerca de las 11 a. m.",
+    "reason": "cifra \"11 a. m.\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-mangwon-mucha-gente-mejor-dia",
+    "fact": "Quince reseñas dicen de forma explícita que en el mercado de Mangwon hay menos gente que en el de Gwangjang.",
+    "reason": "cifra \"15\" no encontrada"
+  },
+  {
+    "slug": "mercado-mangwon-mucha-gente-mejor-dia",
+    "fact": "Dieciséis reseñas señalan el fin de semana.",
+    "reason": "cifra \"16\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-mangwon-mucha-gente-mejor-dia",
+    "fact": "Cuarenta y siete de las 60 dan cuatro o cinco estrellas.",
+    "reason": "cifra \"47\" no encontrada"
+  },
+  {
+    "slug": "mercado-mangwon-mucha-gente-mejor-dia",
+    "fact": "Nueve personas encontraron el mercado tranquilo y dicen cuándo fueron.",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-mangwon-mucha-gente-mejor-dia",
+    "fact": "Cuatro lo visitaron entre semana: un lunes a las nueve, un martes a la una y media, un viernes a las once y una que no menciona la hora.",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-mangwon-mucha-gente-mejor-dia",
+    "fact": "Cinco fueron por la mañana, dos de ellas en fin de semana.",
+    "reason": "cifra \"5\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-mangwon-mucha-gente-mejor-dia",
+    "fact": "Tres reseñas señalan que los puestos abren tarde, los más conocidos cerca de las 11 a. m.",
+    "reason": "cifra \"3\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-namdaemun-cuando-hay-menos-gente",
+    "fact": "Sesenta y seis de 1376 reseñas dicen que el mercado de Namdaemun está lleno, abarrotado o muy concurrido: el 4.8%.",
     "reason": "cifra \"66\" no esta en la frase"
   },
   {
-    "slug": "sundae-korean-blood-sausage-gwangjang-market",
-    "fact": "The reviewer expected 13,000 won and was charged 15,000, and concluded afterwards that the stall had shown one menu, with sundae at 4,000 won, and charged from another.",
+    "slug": "mercado-namdaemun-cuando-hay-menos-gente",
+    "fact": "Cincuenta y tres de las 66 le dieron al mercado cuatro o cinco estrellas.",
+    "reason": "cifra \"53\" no encontrada"
+  },
+  {
+    "slug": "mercado-namdaemun-cuando-hay-menos-gente",
+    "fact": "Seis reseñas ubican la estrechez en los callejones de comida, y cinco cuentan que la multitud arruinó la visita.",
+    "reason": "cifra \"6\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-namdaemun-que-comprar-comer-resenas",
+    "fact": "Cincuenta y una reseñas dicen que en el mercado de Namdaemun se venden productos falsificados.",
+    "reason": "cifra \"51\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-namdaemun-que-comprar-comer-resenas",
+    "fact": "Veintiuna de las 51 están escritas en japonés, y nueve de ellas cuentan que los vendedores les gritaban que tenían copias.",
+    "reason": "cifra \"21\" no esta en la frase"
+  },
+  {
+    "slug": "mercado-namdaemun-que-comprar-comer-resenas",
+    "fact": "Las cifras provienen del corpus de investigación de SeoulFoodTour: 1376 reseñas con calificación del mercado de Namdaemun, recopiladas sin filtrar por calificación, 1076 de Google Maps y 300 de TripAdvisor, con fechas de junio de 2019 a septiembre de 2026; 1139 de ellas son de 2024 o posteriores.",
+    "reason": "voz editorial interna"
+  },
+  {
+    "slug": "mercados-de-seul-abiertos-domingos-feriados",
+    "fact": "En el mercado de Gwangjang, las dos filas del domingo tienen el mismo tamaño.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "mercados-de-seul-mas-baratos-que-supermercados",
+    "fact": "Veintitrés reseñas de los mercados de Gwangjang, Namdaemun y Mangwon comparan precios con un supermercado, una tienda departamental o un centro comercial: 18 dicen que el mercado es más barato y 5 que no.",
+    "reason": "cifra \"23\" no esta en la frase"
+  },
+  {
+    "slug": "mercados-de-seul-mas-baratos-que-supermercados",
+    "fact": "Nueve de las 23 están escritas en coreano: seis dicen que el mercado es más barato y tres que no.",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
+    "slug": "mercados-de-seul-mas-baratos-que-supermercados",
+    "fact": "Diez reseñas del mercado de Namdaemun nombran Shinsegae, la tienda departamental que está al lado, y la mayoría la usa como referencia para encontrar el mercado.",
+    "reason": "cifra \"10\" no esta en la frase"
+  },
+  {
+    "slug": "mercados-de-seul-mas-baratos-que-supermercados",
+    "fact": "Las cifras provienen del corpus de investigación de SeoulFoodTour.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "mercados-gwangjang-namdaemun-o-mangwon",
+    "fact": "Sesenta y ocho reseñas de Mangwon mencionan el mercado de Gwangjang, y dos reseñas de Gwangjang mencionan Mangwon.",
+    "reason": "cifra \"68\" no esta en la frase"
+  },
+  {
+    "slug": "mercados-nocturnos-seul-gwangjang-namdaemun-mangwon",
+    "fact": "En el mercado de Namdaemun, los reportes de cierres se concentran temprano. Cinco de los trece caen entre las 6 y las 7 p. m., y solo una reseña menciona una hora a la que todavía se servía comida: puestos que empezaban a cerrar después de las 10:30 p. m.",
+    "reason": "cifra \"10:30 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "mercados-nocturnos-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Cuarenta reseñas describen el mercado de Gwangjang al anochecer o de noche con comida y gente, o recomiendan ir a esas horas. Nueve mencionan una hora concreta, entre las 7 p. m. y las 11 p. m.",
+    "reason": "cifra \"11 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "mercados-nocturnos-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Las cifras provienen del corpus de investigación de SeoulFoodTour. Este artículo usa las reseñas con calificación de los tres mercados de los que tenemos una muestra representativa, recopilada sin filtrar por calificación: 1458 del mercado de Gwangjang, 1376 del mercado de Namdaemun y 1089 del mercado de Mangwon, de Google Maps y TripAdvisor.",
+    "reason": "voz editorial interna"
+  },
+  {
+    "slug": "mercados-seul-multitud-ninos-banos-acceso",
+    "fact": "Cincuenta y seis reseñas dicen que no está lleno o que es más tranquilo que otros mercados. Cuarenta están en inglés, catorce en chino y dos en japonés; ninguna está en coreano",
+    "reason": "cifra \"56\" no encontrada"
+  },
+  {
+    "slug": "mercados-seul-multitud-ninos-banos-acceso",
+    "fact": "Sesenta reseñas dicen que el mercado de Mangwon está lleno de gente, y 43 de ellas están en coreano",
+    "reason": "cifra \"60\" no encontrada"
+  },
+  {
+    "slug": "mercados-seul-multitud-ninos-banos-acceso",
+    "fact": "Nueve reseñadores lo encontraron tranquilo entre semana o por la mañana: un lunes a las nueve, un martes a la una y media, un viernes a las once, y a las diez en dos mañanas distintas",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
+    "slug": "mercados-seul-multitud-ninos-banos-acceso",
+    "fact": "Una familia descubrió que la mayoría de los puestos abre después de las 11 a.m.",
+    "reason": "cifra \"11 a.m.\" no esta en la frase"
+  },
+  {
+    "slug": "mercados-seul-multitud-ninos-banos-acceso",
+    "fact": "Sesenta y seis reseñas del mercado de Namdaemun dicen que está lleno de gente, el 4.8% de la muestra",
+    "reason": "cifra \"66\" no encontrada"
+  },
+  {
+    "slug": "mercados-seul-multitud-ninos-banos-acceso",
+    "fact": "Treinta y cinco reseñas dicen que hacía calor, bochorno o humedad, el 2.4% de la muestra, frente al 0.9% en el mercado de Namdaemun y el 0.3% en el mercado de Mangwon",
+    "reason": "cifra \"35\" no esta en la frase"
+  },
+  {
+    "slug": "mercados-seul-multitud-ninos-banos-acceso",
+    "fact": "Treinta y cuatro de las 35 se escribieron entre junio y septiembre",
+    "reason": "cifra \"34\" no encontrada"
+  },
+  {
+    "slug": "mercados-seul-multitud-ninos-banos-acceso",
+    "fact": "Cuarenta y tres reseñas describen una visita con niños o en familia, y apuntan en la misma dirección que las cifras sobre la multitud",
+    "reason": "cifra \"43\" no esta en la frase"
+  },
+  {
+    "slug": "mercados-seul-multitud-ninos-banos-acceso",
+    "fact": "Cinco reseñadores del mercado de Mangwon dicen que es adecuado para niños y ninguno lo desaconseja. Seis hacen advertencias a los padres sobre el mercado de Namdaemun. En el mercado de Gwangjang las opiniones están divididas: tres a favor y cuatro advertencias",
+    "reason": "cifra \"5\" no esta en la frase"
+  },
+  {
+    "slug": "mercados-seul-multitud-ninos-banos-acceso",
+    "fact": "Seis reseñas mencionan un cochecito. Dicen que llevarlo es incómodo en el mercado de Gwangjang y difícil en el mercado de Namdaemun, en dos reseñas cada uno, y fácil en el mercado de Mangwon, en una",
+    "reason": "cifra \"6\" no esta en la frase"
+  },
+  {
+    "slug": "mercados-seul-multitud-ninos-banos-acceso",
+    "fact": "Treinta y siete reseñas mencionan los baños, veintiuna de ellas en el mercado de Gwangjang",
+    "reason": "cifra \"37\" no esta en la frase"
+  },
+  {
+    "slug": "mercados-seul-multitud-ninos-banos-acceso",
+    "fact": "Ocho reseñadores del mercado de Gwangjang dicen que están limpios y cuatro se quejan",
+    "reason": "cifra \"8\" no esta en la frase"
+  },
+  {
+    "slug": "mercados-seul-multitud-ninos-banos-acceso",
+    "fact": "Solo siete reseñas de 3923 comentan algo",
+    "reason": "cifra \"7\" no esta en la frase"
+  },
+  {
+    "slug": "myeongdong-vs-mercados-namdaemun-gwangjang",
+    "fact": "Cuarenta y dos reseñas dicen que el mercado es más barato que Myeongdong: 30 del mercado de Namdaemun, 8 del mercado de Gwangjang y 4 del mercado de Mangwon.",
+    "reason": "cifra \"42\" no esta en la frase"
+  },
+  {
+    "slug": "myeongdong-vs-mercados-namdaemun-gwangjang",
+    "fact": "Treinta y ocho de las 42 son de personas que calificaron el mercado con cuatro o cinco estrellas.",
+    "reason": "cifra \"38\" no encontrada"
+  },
+  {
+    "slug": "myeongdong-vs-mercados-namdaemun-gwangjang",
+    "fact": "Las cifras provienen del corpus de investigación de SeoulFoodTour: las reseñas con calificación del mercado de Gwangjang (1458), el mercado de Namdaemun (1376) y el mercado de Mangwon (1089), recopiladas de Google Maps y TripAdvisor sin filtrar por calificación.",
+    "reason": "voz editorial interna"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "De 151 relatos de primera mano que nombran Naver Map o Kakao Map, 42 dicen que Google Maps no funciona para navegar en Corea, siete de ellos escritos en 2026, y 56 dicen que Naver Map los guio con precisión.",
+    "reason": "cifra \"7\" no esta en la frase"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Dieciséis usaron dos apps: Google Maps para encontrar un lugar y una app coreana para llegar.",
+    "reason": "cifra \"16\" no encontrada"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Cuarenta y dos de los 151 relatos dicen que Google Maps no funciona para navegar en Corea.",
+    "reason": "cifra \"42\" no esta en la frase"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Nueve dicen qué es lo que falta: las indicaciones para ir a pie o en auto.",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Siete de los 42 se escribieron en 2026, entre enero y septiembre.",
+    "reason": "cifra \"7\" no esta en la frase"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Cincuenta y seis relatos dicen que Naver Map los guio con precisión.",
+    "reason": "cifra \"56\" no esta en la frase"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Tres mencionan que da el número de la salida del metro que hay que tomar, y tres, que indica por qué vagón o puerta subir para hacer un transbordo más rápido.",
+    "reason": "cifra \"3\" no esta en la frase"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Dos dicen que muestra los cruces peatonales a lo largo de la ruta a pie.",
+    "reason": "cifra \"2\" no esta en la frase"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Diecinueve relatos dicen que buscar en inglés en Naver Map o Kakao Map no dio con el lugar.",
+    "reason": "cifra \"19\" no esta en la frase"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Dieciséis viajeros se quedaron con dos apps: Google Maps para encontrar el lugar, y Naver Map o Kakao Map para llegar.",
+    "reason": "cifra \"16\" no encontrada"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Siete de ellos describen el mismo truco: copiar el nombre o la dirección en coreano desde Google Maps y pegarlo en la app coreana.",
+    "reason": "cifra \"7\" no esta en la frase"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Seis relatos dicen que Kakao Map tiene menos inglés o exige saber algo de hangul.",
+    "reason": "cifra \"6\" no esta en la frase"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Siete personas navegaron con Kakao Map y quedaron conformes.",
+    "reason": "cifra \"7\" no esta en la frase"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "En ocho relatos se usa Kakao Map para las reseñas de restaurantes.",
+    "reason": "cifra \"8\" no esta en la frase"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Un viajero considera que 4.0 en Kakao Map es muy bueno y 4.5, excelente; otro advierte que las reseñas de Kakao son duras y que un restaurante concurrido con 2.5 puede ser bastante aceptable.",
+    "reason": "cifra \"4.0\" sin unidad ni escala"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "En seis relatos se eligen restaurantes según una calificación mínima, entre 4.0 y 4.6, y cuatro advierten que una calificación alta garantiza poco.",
+    "reason": "cifra \"4.0\" sin unidad ni escala"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Cuatro relatos mencionan que las reseñas de Naver Map señalan si un lugar es bueno para comer solo; dos describen un ícono de bola de arroz.",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Diez relatos describen casos en que Naver Map les falló.",
+    "reason": "cifra \"10\" no esta en la frase"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "En seis relatos, algo pedía un número de teléfono, una identificación o una tarjeta de Corea.",
+    "reason": "cifra \"6\" no esta en la frase"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Una app de mapas aparece en seis de esas 3923 reseñas del mercado de Gwangjang, el mercado de Namdaemun y el mercado de Mangwon, muy pocas para sacar alguna conclusión.",
+    "reason": "cifra \"6\" no esta en la frase"
+  },
+  {
+    "slug": "naver-map-kakao-map-google-maps-corea",
+    "fact": "Setenta y cuatro se descartaron: 42 son listas de enlaces o ruido, 23 fueron escritos por personas que todavía estaban planeando o preguntando, y 9 son duplicados.",
+    "reason": "cifra \"74\" no encontrada"
+  },
+  {
+    "slug": "pedir-comida-seul-sin-hablar-coreano",
+    "fact": "Atiende en inglés, chino y japonés a toda hora, de día y de noche; varios otros idiomas están disponibles durante el día",
+    "reason": "cifra \"1330\" no esta en la frase"
+  },
+  {
+    "slug": "precios-comida-seul-presupuesto-diario",
+    "fact": "Los precios del menú incluyen impuestos y no se deja propina",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "ropa-infantil-mercado-namdaemun",
+    "fact": "Quien escribió esa reseña compró nueve sacos de dormir infantiles para regalar a sus amistades y da las cuentas de un gorro de niño: 15,000 wones por uno, 9000 wones cada uno si compras más de tres.",
     "reason": "cifra \"15,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "ropa-infantil-mercado-namdaemun",
+    "fact": "Suggest to go at day time, shops will close at night.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "ropa-infantil-mercado-namdaemun",
+    "fact": "there were NO TOYS!",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "sundae-morcilla-coreana-mercado-gwangjang",
+    "fact": "Cuarenta y tres reseñas del mercado nombran el sundae, la morcilla coreana, y 12 dicen qué tal sabía: a cinco les gustó, a seis no y una lo calificó de común.",
+    "reason": "cifra \"43\" no esta en la frase"
+  },
+  {
+    "slug": "sundae-morcilla-coreana-mercado-gwangjang",
+    "fact": "Siete reseñas piden o nombran el sundae con tteokbokki, y un set de ambos con gimbap le costó 10,000 wones a una persona en 2025.",
+    "reason": "cifra \"7\" no esta en la frase"
+  },
+  {
+    "slug": "sundae-morcilla-coreana-mercado-gwangjang",
+    "fact": "Cuarenta y tres de 1458 reseñas del mercado de Gwangjang nombran el sundae: el 2.9%.",
+    "reason": "cifra \"43\" no esta en la frase"
+  },
+  {
+    "slug": "sundae-morcilla-coreana-mercado-gwangjang",
+    "fact": "Esperaba pagar 13,000 wones y le cobraron 15,000; después concluyó que el puesto le había mostrado un menú, con el sundae a 4000 wones, y le había cobrado con otro.",
+    "reason": "cifra \"13,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "tour-gastronomico-nocturno-seul",
+    "fact": "Dongdaemun no tiene rival, con carritos callejeros que funcionan hasta alrededor de las 5 a. m. y un distrito más animado a las 2 a. m. que a las 10 p. m.",
+    "reason": "cifra \"10 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "tour-gastronomico-nocturno-seul",
+    "fact": "Namdaemun, por su parte, sigue con movimiento pasada la 1 a. m.",
+    "reason": "cifra \"1 a. m.\" no esta en la frase"
+  },
+  {
+    "slug": "tour-gastronomico-vegano-vegetariano-halal-seul",
+    "fact": "el centro de la ciudad tiene hoy alrededor de 100 restaurantes veganos o con opciones veganas, frente a un par de docenas hace una década, concentrados en Hongdag y Yeonnam-dong (cafés y locales informales), Insadong (cocina de templo) y Gangnam (cocina a base de plantas de categoría)",
+    "reason": "frase no textual"
+  },
+  {
+    "slug": "tteokbokki-seul-gwangjang-mangwon-namdaemun",
+    "fact": "Seis de esas dieciséis reseñas de calificación baja están escritas en coreano.",
+    "reason": "cifra \"6\" no esta en la frase"
+  },
+  {
+    "slug": "tteokbokki-seul-gwangjang-mangwon-namdaemun",
+    "fact": "En junio de 2025, una persona pagó 10,000 wones por un combo de gimbap, tteokbokki y morcilla, y otra dice que el tteokbokki y el pastel de pescado cuestan lo mismo en todos los puestos, así que sirve cualquiera que se vea bien.",
+    "reason": "cifra \"10,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "tteokbokki-seul-gwangjang-mangwon-namdaemun",
+    "fact": "Tres reseñas se quejan del trato recibido en un puesto de tteokbokki.",
+    "reason": "cifra \"3\" no esta en la frase"
+  },
+  {
+    "slug": "tteokbokki-seul-gwangjang-mangwon-namdaemun",
+    "fact": "Las cifras provienen del corpus de investigación de SeoulFoodTour. Este artículo usa tres muestras de reseñas con calificación de Google Maps y TripAdvisor, cada una recopilada sin filtrar por calificación: 1458 reseñas del mercado de Gwangjang, 1089 del mercado de Mangwon y 1376 del mercado de Namdaemun.",
+    "reason": "voz editorial interna"
+  },
+  {
+    "slug": "yukhoe-pulpo-vivo-mercado-gwangjang",
+    "fact": "Una reseña de 2019 menciona una pausa por la tarde, con el servicio de nuevo a partir de las 3 p. m",
+    "reason": "cifra \"3 p. m.\" no esta en la frase"
   }
 ]
