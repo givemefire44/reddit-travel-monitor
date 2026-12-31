@@ -10,6 +10,51 @@
     "reason": "sin cifra"
   },
   {
+    "slug": "arena-o-subterraneo-coliseo-que-mejora-elegir",
+    "fact": "Las entradas prémium compradas a operadores normalmente deben recogerse en un punto de entrega cerca del Coliseo, dentro de franjas de ingreso estrictas",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "atico-coliseo-belvedere-vale-la-pena",
+    "fact": "Treinta y seis cuentan que subieron ellos mismos",
+    "reason": "cifra \"36\" no esta en la frase"
+  },
+  {
+    "slug": "atico-coliseo-belvedere-vale-la-pena",
+    "fact": "Ocho mencionan el ascensor y cuatro mencionan escaleras",
+    "reason": "cifra \"8\" no esta en la frase"
+  },
+  {
+    "slug": "atico-coliseo-belvedere-vale-la-pena",
+    "fact": "Se admiten grupos de hasta 25 personas cada 30 minutos, entre las 8:30 a.m. y las 2:30 p.m",
+    "reason": "cifra \"2:30 p.m.\" no esta en la frase"
+  },
+  {
+    "slug": "audioguia-gratis-coliseo-rick-steves",
+    "fact": "Sesenta se refieren al Coliseo, el Foro Romano o el Monte Palatino",
+    "reason": "cifra \"60\" no encontrada"
+  },
+  {
+    "slug": "audioguia-gratis-coliseo-rick-steves",
+    "fact": "Diecinueve de los 24 lo usaron sin quejas, y 15 de ellos lo elogian abiertamente",
+    "reason": "cifra \"19\" no esta en la frase"
+  },
+  {
+    "slug": "audioguia-gratis-coliseo-rick-steves",
+    "fact": "Diez lo usaron en el Coliseo y 14 en el Foro Romano",
+    "reason": "cifra \"10\" no esta en la frase"
+  },
+  {
+    "slug": "audioguia-gratis-coliseo-rick-steves",
+    "fact": "Diecisiete testimonios tienen fecha: cuatro son de 2019 y 13 de 2023 o posteriores",
+    "reason": "cifra \"17\" no esta en la frase"
+  },
+  {
+    "slug": "audioguia-gratis-coliseo-rick-steves",
+    "fact": "Su reglamento de visita, consultado el 7 de diciembre de 2026, hace obligatorios los auriculares con sistema de radio para grupos de nueve o más personas, guía incluido, para que el guía pueda hablar en voz baja",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
     "slug": "bathroom-breaks-colosseum-underground-combo-tours",
     "fact": "That 15–20 minute walk is your pre-tour buffer",
     "reason": "apertura no autonoma"
@@ -48,6 +93,156 @@
     "slug": "best-time-visit-colosseum-decision-matrix",
     "fact": "Night tours are described as \"so different from visiting during the day\" — structurally unavailable in morning slots.",
     "reason": "cifra \"7-day\" no esta en la frase"
+  },
+  {
+    "slug": "calendario-venta-entradas-coliseo",
+    "fact": "Se ha visto un tour de las 11:30 a. m. salir a la venta a las 12:00, y entradas para la franja de las 10:30 a. m. aparecer a las 2:10 p. m.",
+    "reason": "cifra \"2:10 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "calendario-venta-entradas-coliseo",
+    "fact": "Unas diecinueve entradas por salida a la venta si la agarras desde el inicio, y desaparecen en segundos, porque los operadores usan bots en la misma fila pública que tú actualizas a mano.",
+    "reason": "cifra \"19\" no encontrada"
+  },
+  {
+    "slug": "calendario-venta-entradas-coliseo",
+    "fact": "El carrito te da quince minutos.",
+    "reason": "cifra \"15\" no encontrada"
+  },
+  {
+    "slug": "calor-coliseo-sombra-agua-mejores-temporadas",
+    "fact": "El combo estándar dura 2.5 horas, con entrada con horario y sin pausa para ir al baño.",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "coliseo-con-ninos-edades-reglas-cochecitos",
+    "fact": "Los cochecitos plegables pequeños se permiten en los niveles principales, no en el subterráneo",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "coliseo-con-ninos-edades-reglas-cochecitos",
+    "fact": "Con niños, evita por completo las horas pico de 10:30 a.m. a 2:00 p.m.",
+    "reason": "cifra \"2:00 p.m.\" no esta en la frase"
+  },
+  {
+    "slug": "coliseo-con-ninos-edades-reglas-cochecitos",
+    "fact": "La mayoría de los niños mantiene el interés entre 1.5 y 2.5 horas, según la edad",
+    "reason": "cifra \"1.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "coliseo-horarios-y-mejor-epoca-para-visitar",
+    "fact": "Ochenta y ocho de ellas, el 72 por ciento, son visitas en junio, julio o agosto.",
+    "reason": "cifra \"88\" no encontrada"
+  },
+  {
+    "slug": "coliseo-llegar-tarde-entrada-con-horario",
+    "fact": "Las entradas de subterráneo, ático y Only Arena no tienen ninguna tolerancia de retraso.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "coliseo-llegar-tarde-entrada-con-horario",
+    "fact": "La entrada Full Experience con la arena es distinta: su página dice que se puede comprar en las taquillas el día de la visita.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "coliseo-logistica-dia-de-la-visita",
+    "fact": "Los 581 elementos de GetYourGuide promedian 4.94 estrellas: una muestra de compradores satisfechos, recogida después de la compra",
+    "reason": "cifra \"4.94\" sin unidad ni escala"
+  },
+  {
+    "slug": "coliseo-logistica-dia-de-la-visita",
+    "fact": "Los 424 elementos de Trustpilot promedian 1.63 estrellas: ahí va la gente después del tour a quejarse de los puntos de encuentro, los reembolsos y la atención al cliente, no de si el Foro le pareció interesante",
+    "reason": "cifra \"1.63\" sin unidad ni escala"
+  },
+  {
+    "slug": "coliseo-logistica-dia-de-la-visita",
+    "fact": "Segunda: el tour combinado estándar de 2.5 horas no contempla pausa para ir al baño, y la necesidad de agua y la exposición al calor en el tramo del Foro no son un detalle menor: un elemento del corpus relata que un niño necesitó atención médica por agotamiento por calor al final del tour",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "coliseo-logistica-dia-de-la-visita",
+    "fact": "La confusión con el punto de encuentro es el problema más citado en las reseñas de Trustpilot (promedio de 1.63, 424 elementos)",
+    "reason": "cifra \"1.63\" sin unidad ni escala"
+  },
+  {
+    "slug": "coliseo-logistica-dia-de-la-visita",
+    "fact": "El tour combinado estándar de 2.5 horas no incluye pausa para ir al baño",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "coliseo-o-vaticano-cual-visitar-primero",
+    "fact": "Los Museos cierran los domingos, salvo el último de cada mes.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "coliseo-o-vaticano-cual-visitar-primero",
+    "fact": "Setenta y cinco de esas reseñas corresponden a tours que visitan ambos lugares el mismo día.",
+    "reason": "cifra \"75\" no esta en la frase"
+  },
+  {
+    "slug": "coliseo-sin-fila-entrada-con-horario",
+    "fact": "Nueve de los 40 le habían comprado un tour ese mismo día a un vendedor en la plaza.",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
+    "slug": "coliseo-sin-fila-entrada-con-horario",
+    "fact": "Treinta y cuatro de los 40 relatos de espera son de 2018 y 2019, uno de 2020 y cinco de 2023 y 2024.",
+    "reason": "cifra \"34\" no esta en la frase"
+  },
+  {
+    "slug": "coliseo-sin-fila-entrada-con-horario",
+    "fact": "Once de los 36 positivos son reseñas de cinco estrellas de una sola plataforma de reservas donde casi todas las reseñas tienen cinco estrellas; sin ellas, quedan 25.",
+    "reason": "cifra \"11\" no esta en la frase"
+  },
+  {
+    "slug": "coliseo-sin-fila-entrada-con-horario",
+    "fact": "Otros once nunca llegaron a una fila: la reserva fue cancelada, cambiada a otra hora o no respetada al llegar, seis de ellas de 2022 en adelante.",
+    "reason": "cifra \"11\" no esta en la frase"
+  },
+  {
+    "slug": "coliseo-sin-fila-opciones",
+    "fact": "De 21,308 reseñas, publicaciones y comentarios de viajeros recopilados para este sitio, 419 usan la expresión \"sin fila\" o una variante cercana junto con el Coliseo",
+    "reason": "cifra \"21,308\" sin unidad ni escala"
+  },
+  {
+    "slug": "coliseo-sin-fila-opciones",
+    "fact": "Siete son de viajeros que habían pagado por adelantado y aun así tuvieron que hacer fila en un mostrador para canjear un voucher por una entrada; cinco de esos siete esperaron entre 31 y 60 minutos",
+    "reason": "cifra \"7\" no esta en la frase"
+  },
+  {
+    "slug": "coliseo-sin-fila-opciones",
+    "fact": "La mitad, 13, fueron de 30 minutos o menos, 12 fueron de entre 31 y 60 minutos, y una fue más larga",
+    "reason": "cifra \"31-60\" no encontrada"
+  },
+  {
+    "slug": "coliseo-sin-fila-opciones",
+    "fact": "Cuarenta y tres de los 73 relatos son de 2019 o antes y solo 22 son de 2023 a 2026",
+    "reason": "cifra \"43\" no encontrada"
+  },
+  {
+    "slug": "coliseo-tamano-grupo-tour-17-20-25",
+    "fact": "El subterráneo del Coliseo funciona con un tiempo fijo.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "coliseo-vaticano-hallazgos-replicados",
+    "fact": "En el Coliseo, la calificación cae de 4.70 estrellas en la décima parte más corta de las reseñas a 3.41 en la más larga; en el Vaticano, cae de 4.68 a 3.39.",
+    "reason": "cifra \"4.70\" sin unidad ni escala"
+  },
+  {
+    "slug": "coliseo-vaticano-hallazgos-replicados",
+    "fact": "Ambas caídas son de 1.29 estrellas.",
+    "reason": "cifra \"1.29\" sin unidad ni escala"
+  },
+  {
+    "slug": "coliseo-vaticano-hallazgos-replicados",
+    "fact": "Incluirlas movería el promedio de este corpus de 4.40 a 3.79 y haría que el gradiente de extensión pareciera el doble de pronunciado, que es el resultado falso que produjo un análisis anterior, antes de que se revisara la distribución de calificaciones por lugar.",
+    "reason": "cifra \"4.40\" sin unidad ni escala"
+  },
+  {
+    "slug": "coliseo-vaticano-hallazgos-replicados",
+    "fact": "Corpus: el corpus de investigación del Coliseo (4291 elementos pertinentes con calificación después de la exclusión, promedio del corpus 4.40) y el Vatican Tour Research Corpus (22,771 elementos, 7714 pertinentes con calificación, promedio del corpus 4.08).",
+    "reason": "cifra \"4.40\" sin unidad ni escala"
   },
   {
     "slug": "colosseum-24h-ticket-vs-24h-only-arena",
@@ -510,6 +705,11 @@
     "reason": "cifra \"75\" no esta en la frase"
   },
   {
+    "slug": "combo-coliseo-foro-palatino-mas-barato",
+    "fact": "La duración del tour va de 2.5 horas en un combo estándar a 3.5–4 horas cuando incluye el piso de la arena",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
     "slug": "commodus-passage-colosseum-secret-tunnel-2025",
     "fact": "The official ticket site sells it as Full Experience – Commodus Passage: €32, with 90 minutes in the Colosseum and a 30-minute educational tour at 1:00, 2:00 or 3:00 p.m.",
     "reason": "cifra \"3:00 p.m.\" no esta en la frase"
@@ -530,6 +730,11 @@
     "reason": "voz editorial interna"
   },
   {
+    "slug": "como-funcionan-entradas-coliseo-sitio-oficial",
+    "fact": "Un tour combinado típico dura de 3.5 a 4 horas.",
+    "reason": "cifra \"3.5\" sin unidad ni escala"
+  },
+  {
     "slug": "complete-guide-to-visiting-the-roman-colosseum-step-by-step",
     "fact": "Capacity limit: Maximum 3,000 visitors inside at once",
     "reason": "cifra \"3,000\" sin unidad ni escala"
@@ -538,6 +743,266 @@
     "slug": "complete-guide-to-visiting-the-roman-colosseum-step-by-step",
     "fact": "Yes, the Colosseum uses timed entry with a maximum of 3,000 visitors inside at once",
     "reason": "cifra \"3,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "construccion-del-coliseo-la-historia-no-contada",
+    "fact": "Su hijo Tito lo inauguró en el 80 d. C.",
+    "reason": "cifra \"80 d. C.\" no esta en la frase"
+  },
+  {
+    "slug": "construccion-del-coliseo-la-historia-no-contada",
+    "fact": "La construcción del Coliseo, cuyo nombre oficial es Anfiteatro Flavio, comenzó bajo el emperador Vespasiano entre los años 70 y 72 d. C.",
+    "reason": "cifra \"72 d. C.\" no esta en la frase"
+  },
+  {
+    "slug": "construccion-del-coliseo-la-historia-no-contada",
+    "fact": "Vespasiano y su hijo Tito dirigieron la campaña que culminó con la conquista de Jerusalén y la destrucción de su Templo en el 70 d. C.",
+    "reason": "cifra \"70 d. C.\" no esta en la frase"
+  },
+  {
+    "slug": "construccion-del-coliseo-la-historia-no-contada",
+    "fact": "Se estima que entre 12,000 y 20,000 prisioneros de guerra judíos fueron llevados a Roma para trabajar en la construcción del anfiteatro, donde soportaron un trabajo agotador y condiciones duras.",
+    "reason": "cifra \"12,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "construccion-del-coliseo-la-historia-no-contada",
+    "fact": "Se dice que las cacerías de animales continuaron hasta el 523 d. C.",
+    "reason": "cifra \"523 d. C.\" no esta en la frase"
+  },
+  {
+    "slug": "control-de-bolsos-coliseo-objetos-prohibidos",
+    "fact": "Dinero perdido: £180 por dos entradas, más otros €100 aproximadamente para volver a reservar para las 11:30 a. m.",
+    "reason": "cifra \"11:30 a. m.\" no esta en la frase"
+  },
+  {
+    "slug": "costo-real-entrada-barata-coliseo",
+    "fact": "Entrada sin fila, 2.5 h de narración en los tres sitios, guías mencionados por su nombre (Eleanora, Amanda, Sara)",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "cuanto-dura-tour-coliseo-comparacion",
+    "fact": "Los tours anunciados como \"Coliseo + Foro + Palatino\" duran 2.5 horas los más cortos y casi 4 horas con acceso a la arena.",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "cuanto-dura-tour-coliseo-comparacion",
+    "fact": "El combo verificado más corto de Coliseo + Foro + Palatino en nuestro corpus dura 2.5 horas.",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "cuanto-dura-tour-coliseo-comparacion",
+    "fact": "El combo de Vaticano y Coliseo en el mismo día es otra historia.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "cuanto-dura-tour-coliseo-comparacion",
+    "fact": "Dedicas un día completo, con una pausa de almuerzo al mediodía que organizas tú y un nuevo registro entre las dos mitades.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "cuanto-se-camina-coliseo-foro-romano-pasos",
+    "fact": "Los viajeros que registraron sus días de turismo en Roma anotaron una mediana de unos 21,000 pasos, con un rango de 10,000 a casi 31,000.",
+    "reason": "cifra \"21,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "cuanto-se-camina-coliseo-foro-romano-pasos",
+    "fact": "Treinta conteos de pasos registrados por viajeros en sus propios relatos de viaje sitúan un día típico de turismo en Roma en alrededor de 21,000 pasos, con una cuarta parte de los días por encima de 25,000.",
+    "reason": "cifra \"21,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "cuanto-se-camina-coliseo-foro-romano-pasos",
+    "fact": "Cuatro de los días registrados con más de 24,000 pasos fueron en agosto, con temperaturas de entre 90 y 99 grados Fahrenheit.",
+    "reason": "cifra \"24,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "cuanto-se-camina-coliseo-foro-romano-pasos",
+    "fact": "La entrada estándar cubre el Coliseo, el Foro Romano y el Palatino, y estos dos últimos siguen siendo accesibles con un ingreso separado dentro del plazo de validez de la entrada, lo que convierte un día de 25,000 pasos en dos días manejables.",
+    "reason": "cifra \"25,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "cuanto-se-camina-coliseo-foro-romano-pasos",
+    "fact": "Un día de 27,000 pasos a 91 grados Fahrenheit no es la misma experiencia que la misma ruta en abril, y los relatos en los que algo salió mal físicamente se concentran en los meses de verano.",
+    "reason": "cifra \"27,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "cuanto-se-camina-coliseo-foro-romano-pasos",
+    "fact": "Los relatos coinciden en describirla como empinada, y llega después del Coliseo y el Foro Romano, no antes, cuando las piernas ya están cargadas.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "cuanto-tiempo-visitar-coliseo",
+    "fact": "Los tours guiados de los tres sitios en nuestro catálogo tienen una duración indicada de 1 a 3.5 horas; la más frecuente es 2.5.",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "cuanto-tiempo-visitar-coliseo",
+    "fact": "Los conteos de viajeros vienen de nuestro corpus de 21,308 elementos, de los cuales 8903 son reseñas con calificación.",
+    "reason": "cifra \"21,308\" sin unidad ni escala"
+  },
+  {
+    "slug": "entrada-24h-coliseo-vs-24h-only-arena",
+    "fact": "El parque describe la entrada estándar como acceso al primer y segundo nivel \"sin la arena\".",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "entrada-coliseo-18-euros-precio-real-tours",
+    "fact": "El Coliseo recibe a más de 41,000 visitantes al día: aproximadamente una entrada escaneada cada 0.7 segundos.",
+    "reason": "cifra \"41,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "entrada-coliseo-18-euros-precio-real-tours",
+    "fact": "El Coliseo recibe a 41,000.",
+    "reason": "cifra \"41,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "entrada-coliseo-18-euros-precio-real-tours",
+    "fact": "El Louvre recibe a 30,000.",
+    "reason": "cifra \"30,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "entrada-coliseo-18-euros-precio-real-tours",
+    "fact": "El tour del Louvre dura 2.6 horas.",
+    "reason": "cifra \"2.6\" sin unidad ni escala"
+  },
+  {
+    "slug": "entrada-coliseo-18-euros-precio-real-tours",
+    "fact": "El de Pompeya dura 4.9 horas.",
+    "reason": "cifra \"4.9\" sin unidad ni escala"
+  },
+  {
+    "slug": "entrada-coliseo-18-euros-precio-real-tours",
+    "fact": "Solo ~1720 visitantes al día pueden acceder a la pintura, frente a 41,000 en el Coliseo.",
+    "reason": "cifra \"41,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "entrada-coliseo-18-euros-precio-real-tours",
+    "fact": "El Louvre combina precios altos (USD 194 en promedio) con duraciones cortas (2.6 horas).",
+    "reason": "cifra \"2.6\" sin unidad ni escala"
+  },
+  {
+    "slug": "entrada-gratis-coliseo-menores-18-reservar-retirar",
+    "fact": "Trece viajeros de nuestro corpus preguntaron cómo obtener la entrada gratuita de un niño, en publicaciones de 2018 a 2026.",
+    "reason": "cifra \"13\" no esta en la frase"
+  },
+  {
+    "slug": "entrada-gratis-coliseo-menores-18-reservar-retirar",
+    "fact": "Para la entrada estándar, tres cuentan que retiraron la entrada de un niño dentro del Coliseo, después del primer control, con reserva solo para los adultos.",
+    "reason": "cifra \"3\" no esta en la frase"
+  },
+  {
+    "slug": "entrada-gratis-coliseo-menores-18-reservar-retirar",
+    "fact": "Seis personas del corpus dicen que un revendedor o un tour cobró por un niño que, según la tarifa oficial, entra gratis.",
+    "reason": "cifra \"6\" no esta en la frase"
+  },
+  {
+    "slug": "entradas-coliseo-mismo-dia-taquilla",
+    "fact": "De un corpus de 21,308 textos sobre la visita al Coliseo, extrajimos todos los que trataban de comprar una entrada en el lugar o el mismo día: 232 después de eliminar duplicados.",
+    "reason": "cifra \"21,308\" sin unidad ni escala"
+  },
+  {
+    "slug": "entradas-coliseo-que-incluye-cada-opcion",
+    "fact": "Los tours nocturnos son experiencias guiadas fuera del horario de apertura, de 1.5 a 2 horas y en grupos reducidos, con acceso a la arena y a veces al subterráneo.",
+    "reason": "cifra \"1.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "entradas-combinadas-coliseo-que-incluyen",
+    "fact": "Doce se refieren al subterráneo y cuatro a la arena.",
+    "reason": "cifra \"12\" no encontrada"
+  },
+  {
+    "slug": "entradas-combinadas-coliseo-que-incluyen",
+    "fact": "Ocho de los 16 se enteraron en el lugar o dentro de los dos días previos a la visita.",
+    "reason": "cifra \"8\" no esta en la frase"
+  },
+  {
+    "slug": "entradas-combinadas-coliseo-que-incluyen",
+    "fact": "Diez de los 16 testimonios sobre operadores vienen de hilos de Reddit y cinco de reseñas de una o dos estrellas.",
+    "reason": "cifra \"10\" no encontrada"
+  },
+  {
+    "slug": "entradas-combinadas-coliseo-que-incluyen",
+    "fact": "Siete de los 16 testimonios sobre operadores no tienen fecha; los demás van de noviembre de 2022 a mayo de 2026.",
+    "reason": "cifra \"7\" no esta en la frase"
+  },
+  {
+    "slug": "estafas-coliseo-calle-o-reserva",
+    "fact": "(2) Si usas un tercero, reserva en GYG (promedio de 4.94, 581 reseñas) antes que con revendedores desconocidos.",
+    "reason": "cifra \"4.94\" sin unidad ni escala"
+  },
+  {
+    "slug": "foro-palatino-sin-coliseo",
+    "fact": "Treinta y tres relatos cumplen ese criterio, y se dividen por la mitad.",
+    "reason": "cifra \"33\" no esta en la frase"
+  },
+  {
+    "slug": "foro-palatino-sin-coliseo",
+    "fact": "Diecisiete describen el Foro o el Palatino como tranquilos, sin multitudes o con menos gente que el Coliseo.",
+    "reason": "cifra \"17\" no esta en la frase"
+  },
+  {
+    "slug": "foro-palatino-sin-coliseo",
+    "fact": "Diecisiete describen multitudes en el propio Foro.",
+    "reason": "cifra \"17\" no esta en la frase"
+  },
+  {
+    "slug": "foro-palatino-sin-coliseo",
+    "fact": "Doce de los relatos de calma y doce de los de multitudes son de 2024 o posteriores.",
+    "reason": "cifra \"12\" no encontrada"
+  },
+  {
+    "slug": "foro-palatino-sin-coliseo",
+    "fact": "La página de horarios del parque, consultada el 26 de noviembre de 2026, dice \"El área del Foro Romano-Palatino abre a las 9.00 a.m.\", y que del 25 de octubre de 2026 al 28 de febrero de 2027 el parque cierra a las 4.30 p.m., con último ingreso a las 3.30 p.m.",
+    "reason": "cifra \"3.30 p.m.\" no esta en la frase"
+  },
+  {
+    "slug": "foro-palatino-sin-coliseo",
+    "fact": "Veinte viajeros de nuestro corpus que visitaron ambos dicen que el Foro o el Palatino fue la mejor parte.",
+    "reason": "cifra \"20\" no esta en la frase"
+  },
+  {
+    "slug": "foro-palatino-sin-coliseo",
+    "fact": "Veinte relatos van más lejos y dicen que basta con ver el Coliseo desde afuera, o que impresiona más por fuera que por dentro.",
+    "reason": "cifra \"20\" no esta en la frase"
+  },
+  {
+    "slug": "foro-palatino-sin-coliseo",
+    "fact": "Dieciséis de los veinte relatos que dicen que basta con verlo desde afuera, y diez de los veinte que prefieren el Foro, son reseñas de TripAdvisor de tres estrellas o menos, un conjunto que recopilamos a propósito para estudiar qué sale mal; doce de las dieciséis son de 2019.",
+    "reason": "cifra \"16\" no esta en la frase"
+  },
+  {
+    "slug": "foro-palatino-sin-coliseo",
+    "fact": "Sin esas reseñas y sin las de cinco estrellas de GetYourGuide, nueve viajeros prefieren el Foro o el Palatino y cuatro dicen que basta con verlo desde afuera.",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
+    "slug": "foro-palatino-sin-coliseo",
+    "fact": "Seis viajeros mencionan un pase solo para el Foro como la entrada que usaron, lo que también es una anécdota.",
+    "reason": "cifra \"6\" no esta en la frase"
+  },
+  {
+    "slug": "foro-palatino-sin-coliseo",
+    "fact": "Los conteos de viajeros provienen de nuestro corpus de 21,308 textos.",
+    "reason": "cifra \"21,308\" sin unidad ni escala"
+  },
+  {
+    "slug": "foro-romano-antes-o-despues-del-coliseo",
+    "fact": "En 2026 el cambio cae el 25 de octubre, y desde ese día el último ingreso es a las 3.30 p. m.",
+    "reason": "cifra \"3.30 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "foro-romano-antes-o-despues-del-coliseo",
+    "fact": "Un horario de las 3 p. m. en noviembre te deja sin Foro esa tarde, porque los accesos dejan de admitir visitantes a las 3.30 p. m.",
+    "reason": "cifra \"3.30 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "foro-romano-con-prisa-desfase-horarios",
+    "fact": "Un caso verificado: tour a las 12:00 p. m., entrada al Coliseo a la 1:45 p. m.",
+    "reason": "cifra \"1:45 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "foro-romano-con-prisa-desfase-horarios",
+    "fact": "Al mismo tiempo, el tour combinado completo se describe como una experiencia de 2.5 horas",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
   },
   {
     "slug": "forum-palatine-without-colosseum",
@@ -610,6 +1075,11 @@
     "reason": "cifra \"4\" no esta en la frase"
   },
   {
+    "slug": "forum-pass-super-que-incluye-cual-elegir",
+    "fact": "No requiere franja horaria y es válida por un día.",
+    "reason": "sin cifra"
+  },
+  {
     "slug": "getyourguide-viator-tour-guy-coopculture-comparison",
     "fact": "In our corpus, 10 of 27 first-hand GetYourGuide accounts and 10 of 18 Viator accounts describe a booking that fell through, but most of the Viator failures come from a review sample weighted toward low ratings.",
     "reason": "voz editorial interna"
@@ -620,6 +1090,11 @@
     "reason": "voz editorial interna"
   },
   {
+    "slug": "gladiadores-fieras-y-ejecuciones-en-el-coliseo",
+    "fact": "Con unos 50,000 espectadores (Encyclopaedia Britannica), sentados en estricto orden desde los senadores hasta la gente común, las gradas reflejaban la pirámide social de Roma.",
+    "reason": "cifra \"50,000\" sin unidad ni escala"
+  },
+  {
     "slug": "gladiators-beasts-and-executions-what-really-happened-in-the-colosseum-arena",
     "fact": "In the first century AD about one fight in five killed the loser; by the third century it was closer to one in two.",
     "reason": "cifra \"one in five\" no encontrada"
@@ -628,6 +1103,26 @@
     "slug": "gladiators-beasts-and-executions-what-really-happened-in-the-colosseum-arena",
     "fact": "The figure for the first century, the decades when the Colosseum opened, comes from the fight results Romans painted on the walls of Pompeii, according to Alfonso Manas, a researcher at the University of California, Berkeley, quoted by Live Science in 2024: about one fight in five ended with the death of the loser.",
     "reason": "cifra \"one in five\" no encontrada"
+  },
+  {
+    "slug": "guia-coliseo-calor-caminata-ninos",
+    "fact": "En cuanto a la movilidad: para los niveles superiores, el parque reserva el ascensor panorámico a los visitantes con movilidad reducida que tengan una dificultad documentada para subir escaleras, con la entrada Full Experience Attic",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "guia-completa-visitar-coliseo-paso-a-paso",
+    "fact": "Último domingo de marzo – 30 de septiembre: 8:30 a. m. – 7:15 p. m.",
+    "reason": "cifra \"7:15 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "guia-completa-visitar-coliseo-paso-a-paso",
+    "fact": "1 de octubre – último sábado de octubre: 8:30 a. m. – 6:30 p. m.",
+    "reason": "cifra \"6:30 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "guia-completa-visitar-coliseo-paso-a-paso",
+    "fact": "Último domingo de octubre – 28 de febrero: 8:30 a. m. – 4:30 p. m.",
+    "reason": "cifra \"4:30 p. m.\" no esta en la frase"
   },
   {
     "slug": "guided-colosseum-tour-worth-it",
@@ -675,6 +1170,176 @@
     "reason": "frase no textual"
   },
   {
+    "slug": "importancia-y-fama-del-coliseo-romano",
+    "fact": "El Coliseo fue importante para la antigua Roma porque convirtió el lugar del lago del palacio de Nerón en una arena pública y exhibió el poder del emperador y el orden social de Roma ante unas 50,000 personas.",
+    "reason": "cifra \"50,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "importancia-y-fama-del-coliseo-romano",
+    "fact": "Britannica le atribuye unos 50,000 asientos.",
+    "reason": "cifra \"50,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "importancia-y-fama-del-coliseo-romano",
+    "fact": "Livius dice que el edificio siguió en uso durante al menos cinco siglos, mientras que los últimos espectáculos que registran Platner y Ashby, en 523, llegan unos cuatro siglos y medio después de la inauguración del año 80, según nuestro cálculo; Platner y Ashby, que escribían en 1929, estiman 45,000 asientos y espacio para unas 5000 personas de pie, mientras que Britannica da unos 50,000 asientos.",
+    "reason": "cifra \"45,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "ingenieria-del-coliseo-como-se-construyo",
+    "fact": "La Encyclopaedia Britannica le da 189 por 156 metros (620 por 513 pies) y unos 50,000 asientos; Platner y Ashby dan 48.50 metros para su muro exterior, unos 159 pies.",
+    "reason": "cifra \"50,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "ingenieria-del-coliseo-como-se-construyo",
+    "fact": "Platner y Ashby escriben que \"el muro exterior, o fachada, tiene 48.50 metros de altura\".",
+    "reason": "cifra \"48.50\" sin unidad ni escala"
+  },
+  {
+    "slug": "ingenieria-del-coliseo-como-se-construyo",
+    "fact": "Britannica cuenta cuatro pisos.",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "ingenieria-del-coliseo-como-se-construyo",
+    "fact": "Britannica dice que tenía asientos para unos 50,000 espectadores.",
+    "reason": "cifra \"50,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "ingenieria-del-coliseo-como-se-construyo",
+    "fact": "Cada uno mide 7.05 metros de alto y 4.20 de ancho, entre pilares de 2.40 metros de ancho y 2.70 de profundidad.",
+    "reason": "cifra \"7.05\" sin unidad ni escala"
+  },
+  {
+    "slug": "ingenieria-del-coliseo-como-se-construyo",
+    "fact": "Detrás de la fachada, Platner y Ashby cuentan un segundo muro 5.80 metros hacia adentro y un tercero 4.50 metros más allá, con corredores abovedados entre ellos que dan toda la vuelta al edificio.",
+    "reason": "cifra \"5.80\" sin unidad ni escala"
+  },
+  {
+    "slug": "ingenieria-del-coliseo-como-se-construyo",
+    "fact": "Platner y Ashby dicen que el piso de la arena \"debió de ser de madera\" y que descansaba sobre muros de entre 5.50 y 6.08 metros de altura, con restos de \"guaridas para fieras, montacargas y aparatos mecánicos de diversos tipos\".",
+    "reason": "cifra \"5.50\" sin unidad ni escala"
+  },
+  {
+    "slug": "mejor-momento-visitar-coliseo-matriz",
+    "fact": "Duración: 2.5 horas, con la parte del Foro descrita habitualmente como \"apresurada\" y con \"tiempo insuficiente para fotografiar\".",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "mejor-tour-coliseo-fotografia",
+    "fact": "El combo de 2.5 horas y 17 personas deja \"tiempo insuficiente para fotografía\" en el Foro",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "mejor-tour-coliseo-fotografia",
+    "fact": "Para un fotógrafo, una diferencia de 1 h 45 min en la hora de entrada es una catástrofe de planificación: no puedes previsualizar la hora dorada si la entrada se desplaza de forma imprevisible",
+    "reason": "frase no textual"
+  },
+  {
+    "slug": "mejor-tour-coliseo-fotografia",
+    "fact": "La contrapartida: La eficiencia y el menor precio de un combo de 2.5 horas con hasta 17 personas",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "mejor-tour-coliseo-fotografia",
+    "fact": "Un formato se destaca: el tour extendido en grupo reducido, de 3.5 a 4 horas",
+    "reason": "cifra \"3.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "mejor-tour-coliseo-menos-de-50-euros",
+    "fact": "El guía convierte montones de piedra en historias: cómo se ubicaba a 50,000 espectadores según su clase social, cómo los 80 montacargas del hipogeo lanzaban animales a través de trampillas, por qué el Foro era el corazón palpitante de un imperio.",
+    "reason": "frase no textual"
+  },
+  {
+    "slug": "mejor-tour-coliseo-tipo-de-viajero",
+    "fact": "Estos tours duran de 2.5 a 3 horas, incluyen auriculares y un recorrido estructurado por los principales puntos de interés, y suelen costar entre USD 39 y USD 60 por persona.",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "mejor-tour-coliseo-tipo-de-viajero",
+    "fact": "Suelen durar de 1.5 a 3 horas, que es más o menos el máximo que la mayoría de los niños aguanta antes de que aparezca el cansancio.",
+    "reason": "cifra \"1.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "mejores-guias-del-coliseo-por-nombre",
+    "fact": "En GetYourGuide, la calificación promedio de 581 elementos relacionados con el Coliseo es de 4.94.",
+    "reason": "cifra \"4.94\" sin unidad ni escala"
+  },
+  {
+    "slug": "mejores-guias-del-coliseo-por-nombre",
+    "fact": "En TripAdvisor, donde el filtro del corpus se ponderó intencionalmente hacia las reseñas de 1–3 estrellas, el promedio es de 3.77 en 6674 elementos.",
+    "reason": "cifra \"3.77\" sin unidad ni escala"
+  },
+  {
+    "slug": "mejores-guias-del-coliseo-por-nombre",
+    "fact": "En Trustpilot, adonde los clientes van específicamente a quejarse de fallas del operador (reservas, reembolsos, caos en el punto de encuentro), el promedio es de 1.63 en 424 elementos.",
+    "reason": "cifra \"1.63\" sin unidad ni escala"
+  },
+  {
+    "slug": "mejores-guias-del-coliseo-por-nombre",
+    "fact": "Leo — Maestro y artista de formación. Guio un tour combinado de 2.5 horas por el Coliseo, el Foro Romano y el Monte Palatino, con tiempo extra opcional en el Foro.",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "mejores-guias-del-coliseo-por-nombre",
+    "fact": "Reserva el combinado (Coliseo + Foro + Monte Palatino). Duración verificada en el corpus: 2.5 horas.",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "mejores-guias-del-coliseo-por-nombre",
+    "fact": "El promedio de 1.63 de esa plataforma refleja fallas en las reservas, los reembolsos y el punto de encuentro, no la experiencia durante el tour.",
+    "reason": "cifra \"1.63\" sin unidad ni escala"
+  },
+  {
+    "slug": "metodologia-de-investigacion",
+    "fact": "La muestra de GetYourGuide tiene un sesgo positivo. Contiene solo reseñas de personas que completaron una compra y decidieron dejar un comentario. El promedio de 4.94 refleja la satisfacción posterior a la compra, no la calidad general de los operadores",
+    "reason": "cifra \"4.94\" sin unidad ni escala"
+  },
+  {
+    "slug": "metodologia-de-investigacion",
+    "fact": "La muestra de Trustpilot tiene un sesgo negativo. La gente va a Trustpilot a quejarse. El promedio de 1.63 refleja la función estructural de la plataforma, no la calidad real de los operadores reseñados",
+    "reason": "cifra \"1.63\" sin unidad ni escala"
+  },
+  {
+    "slug": "monte-palatino-roma",
+    "fact": "Sí, la mayoría de las entradas combinadas del Coliseo incluyen el acceso tanto al Foro Romano como al Monte Palatino sin costo adicional",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "operadores-acreditados-subterraneo-coliseo",
+    "fact": "En nuestro corpus, 34 relatos de viajeros mencionan una hora de salida a la venta o una regla, y no coinciden: diez dicen que es a las 8:45 a.m., hora de Roma, diez dicen que cada franja horaria se abre exactamente 30 días antes, al minuto, y el resto menciona otras horas.",
+    "reason": "cifra \"10\" no esta en la frase"
+  },
+  {
+    "slug": "pasaje-comodo-tunel-secreto-coliseo",
+    "fact": "El sitio oficial de entradas lo vende como Full Experience – Commodus Passage: €32, con 90 minutos en el Coliseo y un tour educativo de 30 minutos a la 1:00, las 2:00 o las 3:00 p.m.",
+    "reason": "cifra \"3:00 p.m.\" no esta en la frase"
+  },
+  {
+    "slug": "pasaje-comodo-tunel-secreto-coliseo",
+    "fact": "Ingreso al Coliseo a las 12:00 p.m., tour educativo a la 1:00 p.m.",
+    "reason": "cifra \"1:00 p.m.\" no esta en la frase"
+  },
+  {
+    "slug": "pasaje-comodo-tunel-secreto-coliseo",
+    "fact": "Ingreso al Coliseo a la 1:00 p.m., tour educativo a las 2:00 p.m.",
+    "reason": "cifra \"2:00 p.m.\" no esta en la frase"
+  },
+  {
+    "slug": "pasaje-comodo-tunel-secreto-coliseo",
+    "fact": "Ingreso al Coliseo a las 2:00 p.m., tour educativo a las 3:00 p.m.",
+    "reason": "cifra \"3:00 p.m.\" no esta en la frase"
+  },
+  {
+    "slug": "pasaje-comodo-tunel-secreto-coliseo",
+    "fact": "La carpeta de prensa fijaba como días de apertura el lunes y el miércoles, de 1:00 a 4:00 p.m.",
+    "reason": "cifra \"4:00 p.m.\" no esta en la frase"
+  },
+  {
+    "slug": "pasaje-comodo-tunel-secreto-coliseo",
+    "fact": "La carpeta de prensa indicaba español a la 1:00 p.m., italiano a las 2:00 p.m. e inglés a las 3:00 p.m.",
+    "reason": "cifra \"3:00 p.m.\" no esta en la frase"
+  },
+  {
     "slug": "private-colosseum-tour",
     "fact": "up to 50,000 spectators once cheered",
     "reason": "cifra \"50,000\" sin unidad ni escala"
@@ -685,9 +1350,154 @@
     "reason": "voz editorial interna"
   },
   {
+    "slug": "punto-de-encuentro-o-acceso-coliseo",
+    "fact": "Veintiséis lo encontraron con facilidad.",
+    "reason": "cifra \"26\" no esta en la frase"
+  },
+  {
+    "slug": "punto-de-encuentro-o-acceso-coliseo",
+    "fact": "A veintiséis les costó encontrarlo, o recibieron una dirección vaga o equivocada, y aun así se unieron al tour.",
+    "reason": "cifra \"26\" no esta en la frase"
+  },
+  {
+    "slug": "punto-de-encuentro-o-acceso-coliseo",
+    "fact": "Nueve nunca lo encontraron y perdieron el tour.",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
+    "slug": "punto-de-encuentro-o-acceso-coliseo",
+    "fact": "Nueve no pudieron encontrar el punto de encuentro o al guía, y cinco llegaron tarde.",
+    "reason": "cifra \"9\" no esta en la frase"
+  },
+  {
+    "slug": "punto-de-encuentro-o-acceso-coliseo",
+    "fact": "Seis de los 14 dicen cuánto se retrasaron: cuatro, 10 minutos o menos; uno, de 10 a 15 minutos; uno, 45.",
+    "reason": "cifra \"6\" no esta en la frase"
+  },
+  {
+    "slug": "punto-de-encuentro-o-acceso-coliseo",
+    "fact": "Nueve de estos relatos son de 2018 y 2019, y once, de 2022 a 2026.",
+    "reason": "cifra \"11\" no encontrada"
+  },
+  {
+    "slug": "punto-de-encuentro-o-acceso-coliseo",
+    "fact": "Cinco relatos de primera mano describen haber perdido el subterráneo, u otra visita acompañada a cargo del parque, en el punto de encuentro del grupo en el interior; dos de los cinco son de 2019.",
+    "reason": "cifra \"5\" no esta en la frase"
+  },
+  {
+    "slug": "que-predice-una-buena-visita-al-coliseo",
+    "fact": "En la décima parte más larga de las reseñas, las que escribe la gente que tiene una queja, quienes se interesaron por la historia le dan al Coliseo 1.89 estrellas más que todos los demás.",
+    "reason": "cifra \"1.89\" sin unidad ni escala"
+  },
+  {
+    "slug": "que-ver-cerca-del-coliseo",
+    "fact": "El Arco de Constantino no requiere entrada: Turismo Roma, el sitio oficial de turismo de la ciudad, indica que es de acceso gratuito.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "que-ver-cerca-del-coliseo",
+    "fact": "Toda entrada del Coliseo incluye un ingreso al Foro Romano y al Monte Palatino, y el reglamento de visita del parque incluye los Foros Imperiales en ese mismo ingreso (leído el 22 de noviembre de 2026)",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "que-ver-cerca-del-coliseo",
+    "fact": "la página del parque sobre la Domus Aurea dice 9.15 – 17.15 (leído el 24 de noviembre de 2026), y su página de horarios y entradas dice que las visitas se programan cada 15 minutos de 9:00 a.m. a 4:30 p.m., con último ingreso a las 3:30 p.m. (leído el 14 de noviembre de 2026)",
+    "reason": "cifra \"9.15\" sin unidad ni escala"
+  },
+  {
+    "slug": "que-ver-cerca-del-coliseo",
+    "fact": "Da como horario de lunes a sábado de 9.00 a 12.30 y de 14.00 a 18.00, y domingos y feriados de 12.00 a 18.00, con último ingreso media hora antes de cada cierre (leído el 24 de noviembre de 2026)",
+    "reason": "cifra \"9.00\" sin unidad ni escala"
+  },
+  {
+    "slug": "que-ver-cerca-del-coliseo",
+    "fact": "Más cerca, el parque del Colle Oppio (el monte Opio) es un jardín público, abierto de 7.00 al anochecer",
+    "reason": "cifra \"7.00\" sin unidad ni escala"
+  },
+  {
     "slug": "request-specific-colosseum-guide-booking",
     "fact": "Book a max-7-person small-group tour on GetYourGuide — you cannot pick the guide, but the 4.94 avg ensures a high floor",
     "reason": "frase no textual"
+  },
+  {
+    "slug": "resenas-coliseo-que-nombran-al-vendedor",
+    "fact": "\"According to the booking, the start time is 9.45 and we were supposed to be there 20 minutes before the start. We were there at 9.25 but our guide was not there and we had to wait for him until 10.20.\"",
+    "reason": "frase no textual"
+  },
+  {
+    "slug": "resenas-tours-coliseo-5-estrellas-1-estrella",
+    "fact": "TripAdvisor se ubica en 3.77 con 6674 elementos",
+    "reason": "cifra \"3.77\" sin unidad ni escala"
+  },
+  {
+    "slug": "resenas-tours-coliseo-5-estrellas-1-estrella",
+    "fact": "Google Maps, en 4.77 con 1224 elementos, pero las reseñas de Google Maps tratan sobre el Coliseo en sí, no sobre ningún operador",
+    "reason": "cifra \"4.77\" sin unidad ni escala"
+  },
+  {
+    "slug": "resenas-tours-coliseo-5-estrellas-1-estrella",
+    "fact": "Conjunto de datos: 12,774 elementos verificados en el corpus total (versión 1, mayo de 2026)",
+    "reason": "cifra \"12,774\" sin unidad ni escala"
+  },
+  {
+    "slug": "reservar-entradas-coliseo-con-anticipacion",
+    "fact": "El Coliseo tiene rampas y ascensores para sillas de ruedas, aunque algunas áreas (como el subterráneo) siguen siendo complicadas.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "revendedores-coliseo-son-confiables",
+    "fact": "GYG promedia 4.94 en 581 reseñas, con guías cuyos nombres se repiten en elogios de 5 estrellas",
+    "reason": "cifra \"4.94\" sin unidad ni escala"
+  },
+  {
+    "slug": "revendedores-coliseo-son-confiables",
+    "fact": "El 3.77 de TripAdvisor en 6674 reseñas es lo más cercano que tiene el corpus a una verdadera línea de base: una muestra lo bastante grande para incluir tanto la ansiedad previa al tour como la reflexión posterior",
+    "reason": "cifra \"3.77\" sin unidad ni escala"
+  },
+  {
+    "slug": "revendedores-coliseo-son-confiables",
+    "fact": "Si dejas de lado la guerra de marcas, lo que las plataformas de reventa venden en realidad es un combo de 2.5 horas: Coliseo + Foro Romano + Monte Palatino, a menudo con acceso a la arena y entrada sin fila",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "revendedores-coliseo-son-confiables",
+    "fact": "Obtienes auriculares confiables, la posibilidad de hacer preguntas y un guía que puede adaptar el ritmo a niños o personas mayores: la diferencia entre \"un buen tour\" y \"lo mejor del viaje\"",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "revendedores-coliseo-son-confiables",
+    "fact": "Obtienes reserva con un clic, proceso de pago en varios idiomas y una experiencia en el lugar de 4.94 estrellas si llegas 30 minutos antes",
+    "reason": "cifra \"4.94\" sin unidad ni escala"
+  },
+  {
+    "slug": "revendedores-coliseo-son-confiables",
+    "fact": "Revendedor (GYG, promedio de 4.94): guías de calidad confiable, acceso sin fila y disponibilidad, pero a un precio 2–3 veces mayor y con el riesgo del punto de encuentro",
+    "reason": "cifra \"4.94\" sin unidad ni escala"
+  },
+  {
+    "slug": "revendedores-tours-coliseo-estafa",
+    "fact": "Nuestro corpus reúne 21,308 elementos, de los cuales 8903 son reseñas con calificación en estrellas",
+    "reason": "cifra \"21,308\" sin unidad ni escala"
+  },
+  {
+    "slug": "roma-en-un-dia-coliseo-foro-vaticano",
+    "fact": "Incluso un recorrido de 30–60 minutos alcanza para disfrutar de las ruinas de los palacios y las vistas panorámicas, y es un cierre natural para la parte del día dedicada a la Roma antigua antes de la pausa para almuerzo.",
+    "reason": "frase no textual"
+  },
+  {
+    "slug": "roma-en-un-dia-coliseo-foro-vaticano",
+    "fact": "Reserva unas 3–4 horas de la tarde para los Museos Vaticanos, la Capilla Sixtina y la Basílica de San Pedro; lo ideal es empezar la visita a los museos entre las 2:00 y las 3:00 p. m.",
+    "reason": "cifra \"3:00 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "roma-en-un-dia-coliseo-foro-vaticano",
+    "fact": "Aquí puedes encontrar de todo, desde cocina romana clásica y pizza al horno de leña hasta bistrós más modernos y locales de vinos naturales; la mayoría de los lugares tiene más gente entre las 8:00 y las 10:00 p. m.",
+    "reason": "cifra \"10:00 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "roma-pass-coliseo-reserva-que-incluye",
+    "fact": "Si no llevas el pase al ingreso, no te dejan entrar, aunque tengas reserva",
+    "reason": "sin cifra"
   },
   {
     "slug": "roma-pass-colosseum-reservation-what-it-includes",
@@ -715,6 +1525,31 @@
     "reason": "apertura no autonoma"
   },
   {
+    "slug": "sitio-oficial-coliseo-entradas-agotadas",
+    "fact": "En nuestro corpus de 21,308 elementos leímos los 43 que coincidían con la búsqueda, y 26 son relatos de primera mano sobre una entrada premium agotada a los pocos segundos o minutos de salir a la venta",
+    "reason": "cifra \"21,308\" sin unidad ni escala"
+  },
+  {
+    "slug": "sitio-oficial-coliseo-entradas-agotadas",
+    "fact": "Veinticinco vienen de Reddit y uno de YouTube; los que tienen fecha van de 2018 a 2026 y nueve no la tienen",
+    "reason": "cifra \"25\" no esta en la frase"
+  },
+  {
+    "slug": "sitio-oficial-coliseo-entradas-agotadas",
+    "fact": "ningún comprador puede completar más de tres compras al día en los canales autorizados (art. 2)",
+    "reason": "cifra \"three\" no encontrada"
+  },
+  {
+    "slug": "sitio-oficial-coliseo-entradas-agotadas",
+    "fact": "Los que tienen fecha van de 2019 a 2026 y tres no la tienen",
+    "reason": "cifra \"3\" no esta en la frase"
+  },
+  {
+    "slug": "sitio-oficial-coliseo-entradas-agotadas",
+    "fact": "solo corresponde un reembolso cuando el sitio se cierra de manera forzosa por una calamidad o por decisión de las autoridades de seguridad pública (reglamento de visitas, art. 1.3, leído el 22 de noviembre de 2026)",
+    "reason": "sin cifra"
+  },
+  {
     "slug": "skip-the-line-colosseum-do-you-really-need-it",
     "fact": "June through August (peak summer): Skip-the-line is non-negotiable.",
     "reason": "sin cifra"
@@ -722,6 +1557,151 @@
   {
     "slug": "skip-the-line-colosseum-do-you-really-need-it",
     "fact": "The first Sunday of each month offers free entry to all visitors, which creates enormous demand.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Veinticuatro sitúan el fracaso en el momento en que se abrió una fecha",
+    "reason": "cifra \"24\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Catorce de ellos dicen que las entradas desaparecieron de inmediato, en segundos o en minutos",
+    "reason": "cifra \"14\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Veintidós relatos en primera persona lo describen: en nueve, el carrito no aceptaba una entrada que la página mostraba como disponible; en seis, el sitio bloqueó al comprador por actualizar la página demasiadas veces, y en siete se cayó o se agotó el tiempo de espera",
+    "reason": "cifra \"22\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Cuarenta y tres relatos en primera persona describen la compra de la entrada oficial al subterráneo o del tour del propio parque por el subterráneo, 16 de ellos solo después de varios intentos",
+    "reason": "cifra \"43\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Once de los viajeros que lo lograron describen el mismo giro: la entrada aparecía como agotada o no disponible, y más tarde apareció y la compraron",
+    "reason": "cifra \"11\" no encontrada"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Treinta y cuatro textos de nuestro corpus dan una hora o una regla para la salida a la venta del subterráneo, y no coinciden",
+    "reason": "cifra \"34\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Diez mencionan las 8:45 a.m., hora de Roma",
+    "reason": "cifra \"10\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Diez dicen que cada franja horaria se abre exactamente 30 días antes, al minuto, de modo que una franja de la tarde se abre por la tarde",
+    "reason": "cifra \"10\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Cinco mencionan una hora entre las 8:15 y las 8:33 a.m., siete mencionan las 9:00 a.m., y relatos aislados mencionan las 8:50, las 10:30, algún momento entre las 9 y las 10, y la medianoche",
+    "reason": "cifra \"7\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Catorce de los 34 no tienen fecha, y ocho nombran un sitio web de venta de entradas distinto del oficial del parque, así que algunos pueden describir un sistema que ya no se aplica",
+    "reason": "cifra \"14\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Veinte textos mencionan entradas que salen siete días antes de la visita en relación con el subterráneo: catorce lo afirman o planifican en función de ello, cuatro preguntan si es verdad y dos tienen los dos plazos invertidos",
+    "reason": "cifra \"20\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "En las páginas del parque, leídas el 26 de noviembre de 2026, siete días es el plazo de otra entrada, la Full Experience con la arena, y la página de la entrada al subterráneo indica solo 30 días",
+    "reason": "cifra \"7\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "El anexo técnico de las reglas para operadores, leído el 26 de noviembre de 2026, dice que la disponibilidad asignada a un operador y no usada dentro del plazo, fijado en siete días antes de la visita, se libera y vuelve al sistema para su venta en los demás canales del parque",
+    "reason": "cifra \"7\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Buscamos en todo el corpus de 21,308 textos explicaciones de por qué se agotan las entradas oficiales del Coliseo, y leímos cada pasaje que arrojaron las búsquedas",
+    "reason": "cifra \"21,308\" sin unidad ni escala"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Cuarenta y un viajeros dan una de dos razones",
+    "reason": "cifra \"41\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Veintisiete dicen que los bots o las compras automatizadas se llevan las entradas",
+    "reason": "cifra \"27\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Catorce dicen que las empresas de tours o los revendedores las acaparan, sin mencionar bots",
+    "reason": "cifra \"14\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Catorce de los 41 marcan la explicación como una suposición con sus propias palabras: \"creo\", \"asumo\", \"supongo\", \"probablemente\"",
+    "reason": "cifra \"14\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Veintiuno de los 55 viajeros que no pudieron conseguir la entrada dicen qué compraron en su lugar",
+    "reason": "cifra \"21\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Dieciocho compraron otra de las entradas del propio parque: la entrada estándar, una con la arena o una con el ático",
+    "reason": "cifra \"18\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-entradas-agotadas-por-que",
+    "fact": "Tres compraron un tour de un operador",
+    "reason": "cifra \"3\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-guia-honesta",
+    "fact": "Cincuenta y tres elogian esa parte de la visita o dicen que vale el costo adicional, 14 no dan un veredicto sobre ella y 15 expresan decepción",
+    "reason": "cifra \"53\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-guia-honesta",
+    "fact": "Cuarenta y cinco de las 53 reseñas positivas vienen de GetYourGuide, donde todas las reseñas de este grupo son de cinco estrellas y todos sus autores habían comprado un tour guiado; son de 2025 y 2026",
+    "reason": "cifra \"45\" no encontrada"
+  },
+  {
+    "slug": "subterraneo-coliseo-guia-honesta",
+    "fact": "Catorce de las 15 reseñas de decepción vienen de TripAdvisor, donde nuestra muestra se recopiló dando más peso, a propósito, a las calificaciones bajas",
+    "reason": "cifra \"14\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-guia-honesta",
+    "fact": "El resto del corpus, 12,405 publicaciones y comentarios de Reddit, YouTube y Quora, tiene 951 textos que mencionan el subterráneo",
+    "reason": "cifra \"12,405\" sin unidad ni escala"
+  },
+  {
+    "slug": "subterraneo-coliseo-guia-honesta",
+    "fact": "Los precios se verificaron por última vez con las fichas de los operadores el 7 de diciembre de 2026",
+    "reason": "frase no textual"
+  },
+  {
+    "slug": "subterraneo-coliseo-primavera-grupos-escolares",
+    "fact": "La primavera también tiene cuatro de los días de entrada gratuita del parque: el primer domingo de marzo, abril y mayo, y el 25 de abril, según la página del parque sobre horarios de apertura, leída el 26 de noviembre de 2026",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-primavera-grupos-escolares",
+    "fact": "El Coliseo abre a las 8:30 a.m.",
+    "reason": "cifra \"8:30 a.m.\" no esta en la frase"
+  },
+  {
+    "slug": "subterraneo-coliseo-vale-la-pena-calificaciones",
+    "fact": "Esas son las condiciones en las que escribían los visitantes a los que les encantó.",
     "reason": "sin cifra"
   },
   {
@@ -733,6 +1713,121 @@
     "slug": "the-incredible-engineering-of-the-colosseum-how-it-was-built-and-how-it-worked",
     "fact": "The much larger figure of 87,000 comes from the Regionary Catalogue, as Platner and Ashby cite it, which gives the amphitheater 87,000 loca.",
     "reason": "cifra \"87,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "tour-coliseo-problemas-operadores",
+    "fact": "Ningún operador del corpus presenta una política documentada de reembolso para tours parciales.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "tour-coliseo-problemas-operadores",
+    "fact": "Pagas por adelantado el precio completo de un tour combinado de 2.5 horas.",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "tour-guiado-del-coliseo-1817-resenas",
+    "fact": "La app gratuita del parque, MyColosseum, incluye audioguías en italiano e inglés para el Coliseo",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "tour-nocturno-coliseo-vale-la-pena",
+    "fact": "Sales tarde, a menudo entre las 10 y las 11 p. m",
+    "reason": "cifra \"11 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "tour-nocturno-coliseo-vale-la-pena",
+    "fact": "La mayoría de los tours nocturnos dura entre 2 y 2.5 horas",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "tour-privado-del-coliseo",
+    "fact": "De pie en la arena, verás el Coliseo desde su perspectiva, rodeado por las gradas de piedra donde llegaron a vitorear hasta 50,000 espectadores",
+    "reason": "cifra \"50,000\" sin unidad ni escala"
+  },
+  {
+    "slug": "tour-privado-del-coliseo",
+    "fact": "La mayoría de los tours privados dura de 2.5 a 3 horas y recorre el Coliseo, el Foro Romano y el Monte Palatino",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "tour-privado-o-grupal-coliseo",
+    "fact": "Con 17 personas tienes el mismo itinerario, la misma entrada sin fila, las mismas 2.5 horas.",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "tour-privado-o-grupal-coliseo",
+    "fact": "El tour combinado estándar de 2.5 horas, que cubre el Coliseo + el Foro Romano + el Monte Palatino con entrada sin fila, tiene la mejor relación entre precio y sitios visitados del corpus.",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "tour-privado-o-grupal-coliseo",
+    "fact": "La diferencia de calificaciones entre plataformas es brutal: los tours publicados en GetYourGuide promedian 4.94 en 581 elementos; las reseñas de Trustpilot sobre los sitios web de los operadores promedian 1.63 en 424 elementos.",
+    "reason": "cifra \"4.94\" sin unidad ni escala"
+  },
+  {
+    "slug": "tour-privado-o-grupal-coliseo",
+    "fact": "GetYourGuide promedia 4.94 en 581 elementos.",
+    "reason": "cifra \"4.94\" sin unidad ni escala"
+  },
+  {
+    "slug": "tour-real-coliseo-o-revendedor-callejero",
+    "fact": "GYG promedia 4.94 en 581 reseñas:",
+    "reason": "cifra \"4.94\" sin unidad ni escala"
+  },
+  {
+    "slug": "tour-subterraneo-coliseo-entrada",
+    "fact": "Es válida para un ingreso al Coliseo a la hora reservada y un ingreso al Foro Romano, el Palatino y los sitios SUPER el día anterior, el mismo día o el día siguiente.",
+    "reason": "sin cifra"
+  },
+  {
+    "slug": "tour-subterraneo-coliseo-entrada",
+    "fact": "El Topographical Dictionary of Ancient Rome de Platner y Ashby da para estas subestructuras una altura de 5.50 a 6.08 metros, unos 18 a 20 pies, y registra en ellas \"rastros de guaridas para fieras, montacargas y aparatos mecánicos de diversos tipos\".",
+    "reason": "cifra \"5.50\" sin unidad ni escala"
+  },
+  {
+    "slug": "tours-caros-mejores-resenas-analisis-433-tours",
+    "fact": "Cuesta USD 40. Tiene 109,040 reseñas. Su calificación es de 4.6 de 5.",
+    "reason": "cifra \"109,040\" sin unidad ni escala"
+  },
+  {
+    "slug": "tours-caros-mejores-resenas-analisis-433-tours",
+    "fact": "El Paris Pass Plus cuesta USD 211, cubre más de 55 atracciones y tiene 3.8 de 5 con 595 reseñas.",
+    "reason": "cifra \"3.8\" sin unidad ni escala"
+  },
+  {
+    "slug": "tours-caros-mejores-resenas-analisis-433-tours",
+    "fact": "Una Guía privada del Louvre centrada en los maestros del Renacimiento cuesta USD 295 y tiene 4.0 con 41 reseñas.",
+    "reason": "cifra \"4.0\" sin unidad ni escala"
+  },
+  {
+    "slug": "tours-caros-mejores-resenas-analisis-433-tours",
+    "fact": "Un Tour del Louvre con primer acceso cuesta USD 176 y tiene 4.2 con 21 reseñas.",
+    "reason": "cifra \"4.2\" sin unidad ni escala"
+  },
+  {
+    "slug": "tours-coliseo-ninos-auriculares-bano",
+    "fact": "El combo estándar cubre el Coliseo, el Foro Romano y el Monte Palatino en 2.5 horas.",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "tours-coliseo-ninos-auriculares-bano",
+    "fact": "Para un niño, la experiencia del \"tour\" puede alargarse hasta cerca de cuatro horas de estar de pie, caminar y esperar, no 2.5.",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "tours-coliseo-ninos-auriculares-bano",
+    "fact": "Despiertas a la familia a las 7 a. m. en plenas vacaciones para llegar a un punto de encuentro a las 8:00–9:00 a. m.",
+    "reason": "cifra \"8:00–9:00 a. m.\" no esta en la frase"
+  },
+  {
+    "slug": "tours-coliseo-ninos-auriculares-bano",
+    "fact": "Sumas un margen de 30–45 minutos antes de la entrada (baño, agua, algo de comer) a las 2.5 horas del tour.",
+    "reason": "cifra \"2.5\" sin unidad ni escala"
+  },
+  {
+    "slug": "vale-la-pena-monte-palatino-vista-subida-tiempo",
+    "fact": "El reglamento fija el último ingreso una hora antes del cierre, lo que en invierno significa las 3.30 p. m.",
+    "reason": "cifra \"3.30 p. m.\" no esta en la frase"
   },
   {
     "slug": "vatican-and-colosseum-tours-in-one-day-how-to-see-both",
@@ -753,6 +1848,11 @@
     "slug": "vatican-colosseum-same-day-realistic",
     "fact": "Trustpilot (1.63 avg, 424 reviews) documents recurring issues: unsigned meeting points, late arrivals finding no representative, and £180 lost with no refund",
     "reason": "escala no textual"
+  },
+  {
+    "slug": "vaticano-coliseo-mismo-dia-realista",
+    "fact": "La contrapartida: Renuncias a dormir hasta tarde en vacaciones para empezar entre las 7:30 y las 8:30 a. m.",
+    "reason": "cifra \"8:30 a. m.\" no esta en la frase"
   },
   {
     "slug": "what-to-see-near-the-colosseum",

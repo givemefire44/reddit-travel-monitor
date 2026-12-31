@@ -521,73 +521,113 @@
   },
   {
     "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
-    "fact": "Este artigo usa as avaliações com nota dos três mercados para os quais temos uma amostra representativa, coletada sem filtrar por nota: 1.458 do Mercado Gwangjang, 1.376 do Mercado Namdaemun e 1.089 do Mercado Mangwon, vindas do Google Maps e do TripAdvisor.",
-    "reason": "cifra \"1.458\" sin unidad ni escala"
+    "fact": "En Namdaemun, 26 hallaron tiendas cerradas al atardecer, de 5 a 9 p. m.",
+    "reason": "cifra \"9 p. m.\" no esta en la frase"
   },
   {
     "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
-    "fact": "Este artigo usa as avaliações com nota dos três mercados para os quais temos uma amostra representativa, coletada sem filtrar por nota: 1.458 do Mercado Gwangjang, 1.376 do Mercado Namdaemun e 1.089 do Mercado Mangwon, vindas do Google Maps e do TripAdvisor.",
-    "reason": "cifra \"1.458\" sin unidad ni escala"
+    "fact": "Trece de ellas dan una hora concreta, y esas horas van de las 5 p. m. a las 9 p. m.",
+    "reason": "cifra \"9 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Cuarenta reseñas describen los puestos de comida abiertos y con mucha gente al final de la tarde o en la noche, y nueve de ellas dan una hora concreta entre las 7 y las 11 p. m.",
+    "reason": "cifra \"11 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Dieciocho reseñas describen un desayuno allí, y cinco sitúan la apertura hacia las 9 a. m.",
+    "reason": "cifra \"9 a. m.\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "En Namdaemun, 26 hallaron tiendas cerradas al atardecer, de 5 a 9 p. m.",
+    "reason": "cifra \"9 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Trece de ellas dan una hora concreta, y esas horas van de las 5 p. m. a las 9 p. m.",
+    "reason": "cifra \"9 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Cuarenta reseñas describen los puestos de comida abiertos y con mucha gente al final de la tarde o en la noche, y nueve de ellas dan una hora concreta entre las 7 y las 11 p. m.",
+    "reason": "cifra \"11 p. m.\" no esta en la frase"
+  },
+  {
+    "slug": "horarios-mercados-seul-gwangjang-namdaemun-mangwon",
+    "fact": "Dieciocho reseñas describen un desayuno allí, y cinco sitúan la apertura hacia las 9 a. m.",
+    "reason": "cifra \"9 a. m.\" no esta en la frase"
   },
   {
     "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
-    "fact": "This stall had a 20-30minute line up at every time we walked past.",
-    "reason": "apertura no autonoma"
+    "fact": "En Namdaemun atrae el hotteok de verduras relleno de fideos de vidrio, que se vende cerca de la puerta 2; doce reseñas describen la fila.",
+    "reason": "cifra \"12\" no esta en la frase"
   },
   {
     "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
-    "fact": "go early in the morning, no Queues at all",
-    "reason": "sin cifra"
+    "fact": "Veintinueve de las 93 reseñas nombran la versión de verduras, también llamada japchae hotteok: una masa frita rellena de fideos de vidrio y verduras.",
+    "reason": "cifra \"29\" no esta en la frase"
   },
   {
     "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
-    "fact": "the hoddeok place (either cash or bank transfer).",
-    "reason": "sin cifra"
+    "fact": "Cuarenta y una de las 43 opiniones sobre el sabor en el mercado de Namdaemun son buenas.",
+    "reason": "cifra \"41\" no encontrada"
   },
   {
     "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
-    "fact": "só 34 das suas 1.458 avaliações citam o hotteok",
-    "reason": "cifra \"1.458\" sin unidad ni escala"
+    "fact": "En el mercado de Mangwon, trece reseñas nombran un mismo puesto: Hunhun Hotteok (훈훈호떡), que también aparece escrito como Hoon Hoon y Hun Hun.",
+    "reason": "cifra \"13\" no esta en la frase"
   },
   {
     "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
-    "fact": "Este artigo usa três amostras de avaliações com nota do Google Maps e do TripAdvisor, todas coletadas sem filtro por nota: 1.376 avaliações do Mercado Namdaemun, 1.089 do Mercado Mangwon e 1.458 do Mercado Gwangjang",
-    "reason": "cifra \"1.376\" sin unidad ni escala"
+    "fact": "Ocho reseñas dicen que el hotteok popular está en el sótano.",
+    "reason": "cifra \"8\" no esta en la frase"
   },
   {
     "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
-    "fact": "Uma avaliação só conta como veredito quando a pessoa comeu o hotteok e diz como estava: é o caso de 84",
-    "reason": "frase no textual"
+    "fact": "Veintiséis de las 29 opiniones sobre el sabor son buenas.",
+    "reason": "cifra \"26\" no esta en la frase"
   },
   {
     "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
-    "fact": "This stall had a 20-30minute line up at every time we walked past.",
-    "reason": "apertura no autonoma"
+    "fact": "Nueve de las doce opiniones sobre el sabor son buenas y tres lo califican de común y corriente.",
+    "reason": "cifra \"9\" no esta en la frase"
   },
   {
     "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
-    "fact": "go early in the morning, no Queues at all",
-    "reason": "sin cifra"
+    "fact": "En Namdaemun atrae el hotteok de verduras relleno de fideos de vidrio, que se vende cerca de la puerta 2; doce reseñas describen la fila.",
+    "reason": "cifra \"12\" no esta en la frase"
   },
   {
     "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
-    "fact": "the hoddeok place (either cash or bank transfer).",
-    "reason": "sin cifra"
+    "fact": "Veintinueve de las 93 reseñas nombran la versión de verduras, también llamada japchae hotteok: una masa frita rellena de fideos de vidrio y verduras.",
+    "reason": "cifra \"29\" no esta en la frase"
   },
   {
     "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
-    "fact": "só 34 das suas 1.458 avaliações citam o hotteok",
-    "reason": "cifra \"1.458\" sin unidad ni escala"
+    "fact": "Cuarenta y una de las 43 opiniones sobre el sabor en el mercado de Namdaemun son buenas.",
+    "reason": "cifra \"41\" no encontrada"
   },
   {
     "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
-    "fact": "Este artigo usa três amostras de avaliações com nota do Google Maps e do TripAdvisor, todas coletadas sem filtro por nota: 1.376 avaliações do Mercado Namdaemun, 1.089 do Mercado Mangwon e 1.458 do Mercado Gwangjang",
-    "reason": "cifra \"1.376\" sin unidad ni escala"
+    "fact": "En el mercado de Mangwon, trece reseñas nombran un mismo puesto: Hunhun Hotteok (훈훈호떡), que también aparece escrito como Hoon Hoon y Hun Hun.",
+    "reason": "cifra \"13\" no esta en la frase"
   },
   {
     "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
-    "fact": "Uma avaliação só conta como veredito quando a pessoa comeu o hotteok e diz como estava: é o caso de 84",
-    "reason": "frase no textual"
+    "fact": "Ocho reseñas dicen que el hotteok popular está en el sótano.",
+    "reason": "cifra \"8\" no esta en la frase"
+  },
+  {
+    "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
+    "fact": "Veintiséis de las 29 opiniones sobre el sabor son buenas.",
+    "reason": "cifra \"26\" no esta en la frase"
+  },
+  {
+    "slug": "hotteok-seul-namdaemun-mangwon-gwangjang",
+    "fact": "Nueve de las doce opiniones sobre el sabor son buenas y tres lo califican de común y corriente.",
+    "reason": "cifra \"9\" no esta en la frase"
   },
   {
     "slug": "ingles-para-pedir-nos-mercados-de-seul",
@@ -733,6 +773,96 @@
     "slug": "mantas-ropa-de-cama-mercado-gwangjang",
     "fact": "Quince reseñas mencionan personal que habla chino o que es de Taiwán",
     "reason": "cifra \"15\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Cuarenta y dos dicen qué tal sabía: 33 lo califican de bueno, 8 de común y a 1 no le gustó",
+    "reason": "cifra \"42\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Cuarenta de las 124 están escritas en japonés, 33 en inglés, 32 en chino y 16 en coreano",
+    "reason": "cifra \"40\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Cincuenta de las 124 solo incluyen el gimbap en la lista de cosas que vende el mercado",
+    "reason": "cifra \"50\" no encontrada"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Siete de los 42 veredictos vienen de reseñas de tres estrellas o menos, y tres de esos siete son buenos",
+    "reason": "cifra \"3\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Ocho reseñas describen el tamaño: tamaño bocado, mini, de un bocado cada uno",
+    "reason": "cifra \"8\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Cuatro mencionan la salsa para mojar, que es mostaza o mostaza con salsa de soya",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Dos reseñas mencionan una versión con hoja de perilla",
+    "reason": "cifra \"2\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Trece personas lo comieron junto con tteokbokki, la combinación que los puestos venden lado a lado",
+    "reason": "cifra \"13\" no encontrada"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Monyeo Gimbap (모녀김밥) es el nombre que dan las reseñas: aparece en cuatro, todas escritas en chino",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Cuarenta y dos dicen qué tal sabía: 33 lo califican de bueno, 8 de común y a 1 no le gustó",
+    "reason": "cifra \"42\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Cuarenta de las 124 están escritas en japonés, 33 en inglés, 32 en chino y 16 en coreano",
+    "reason": "cifra \"40\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Cincuenta de las 124 solo incluyen el gimbap en la lista de cosas que vende el mercado",
+    "reason": "cifra \"50\" no encontrada"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Siete de los 42 veredictos vienen de reseñas de tres estrellas o menos, y tres de esos siete son buenos",
+    "reason": "cifra \"3\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Ocho reseñas describen el tamaño: tamaño bocado, mini, de un bocado cada uno",
+    "reason": "cifra \"8\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Cuatro mencionan la salsa para mojar, que es mostaza o mostaza con salsa de soya",
+    "reason": "cifra \"4\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Dos reseñas mencionan una versión con hoja de perilla",
+    "reason": "cifra \"2\" no esta en la frase"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Trece personas lo comieron junto con tteokbokki, la combinación que los puestos venden lado a lado",
+    "reason": "cifra \"13\" no encontrada"
+  },
+  {
+    "slug": "mayak-gimbap-mercado-gwangjang",
+    "fact": "Monyeo Gimbap (모녀김밥) es el nombre que dan las reseñas: aparece en cuatro, todas escritas en chino",
+    "reason": "cifra \"4\" no esta en la frase"
   },
   {
     "slug": "mejores-zonas-tour-gastronomico-seul",

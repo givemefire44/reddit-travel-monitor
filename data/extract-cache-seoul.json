@@ -6477,14 +6477,14 @@
       ]
     },
     "horarios-mercados-seul-gwangjang-namdaemun-mangwon": {
-      "hash": "37bdec4b85639e7d0382002f20f7eaf6564dbb58e75da3ea457f51eef7a8e3e8",
+      "hash": "7f6defaa65b3976ffb1e25d2bdf27ecb7fb231150f9a2903efa95c4e95deaa70",
       "candidatos": [
         {
-          "fact": "No Namdaemun, 26 viram lojas fechadas no início da noite, das 5 da tarde às 9 da noite.",
+          "fact": "En Namdaemun, 26 hallaron tiendas cerradas al atardecer, de 5 a 9 p. m.",
           "figures": [
             "26",
-            "5 da tarde",
-            "9 da noite"
+            "5",
+            "9 p. m."
           ],
           "topics": [
             "markets",
@@ -6493,24 +6493,25 @@
           "scale": null
         },
         {
-          "fact": "No Gwangjang, 40 descrevem barracas de comida cheias à noite, mas quatro que chegaram a partir das 8h30 da noite viram muitas fechadas.",
+          "fact": "En Gwangjang, 40 describen puestos de comida llenos de noche, pero cuatro que llegaron a las 8:30 p. m. o después hallaron muchos cerrados.",
           "figures": [
             "40",
-            "quatro",
-            "8h30 da noite"
+            "cuatro",
+            "8:30 p. m."
           ],
           "topics": [
             "markets",
-            "timing"
+            "timing",
+            "crowds"
           ],
           "scale": null
         },
         {
-          "fact": "No Mangwon, 19 acharam barracas fechadas de manhã, e dez dizem que a comida pronta começa lá pelas 11h.",
+          "fact": "En Mangwon, 19 llegaron de mañana a puestos cerrados y diez dicen que la comida preparada empieza hacia las 11.",
           "figures": [
             "19",
-            "dez",
-            "11h"
+            "diez",
+            "11"
           ],
           "topics": [
             "markets",
@@ -6519,22 +6520,33 @@
           "scale": null
         },
         {
-          "fact": "Treze delas citam um horário, e eles vão das 5 da tarde às 9 da noite.",
+          "fact": "Veintiséis reseñas dicen que cierra al caer la tarde, o cuentan que al llegar encontraron las tiendas cerradas.",
           "figures": [
-            "Treze",
-            "5 da tarde",
-            "9 da noite"
+            "Veintiséis"
           ],
           "topics": [
             "markets",
             "timing"
           ],
-          "scale": "O Mercado Namdaemun é o mercado diurno. Vinte e seis avaliações dizem que ele fecha no início da noite ou contam que a pessoa chegou e encontrou as lojas fechadas."
+          "scale": null
         },
         {
-          "fact": "Trinta avaliações do Namdaemun descrevem comida de rua ou jantar por lá à noite.",
+          "fact": "Trece de ellas dan una hora concreta, y esas horas van de las 5 p. m. a las 9 p. m.",
           "figures": [
-            "Trinta"
+            "Trece",
+            "5 p. m.",
+            "9 p. m."
+          ],
+          "topics": [
+            "markets",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Treinta reseñas de Namdaemun describen comida callejera o una cena allí al final de la tarde o en la noche.",
+          "figures": [
+            "Treinta"
           ],
           "topics": [
             "markets",
@@ -6544,9 +6556,9 @@
           "scale": null
         },
         {
-          "fact": "Sete dizem que os carrinhos de comida são montados no fim da tarde, enquanto as lojas fecham, e cinco descrevem um turno de atacado que funciona tarde da noite.",
+          "fact": "Siete dicen que los carritos de comida se instalan al final de la tarde, cuando cierran las tiendas, y cinco describen un turno mayorista que vende hasta tarde en la noche.",
           "figures": [
-            "Sete",
+            "Siete",
             "cinco"
           ],
           "topics": [
@@ -6556,9 +6568,9 @@
           "scale": null
         },
         {
-          "fact": "Vinte e duas avaliações encontraram algo fechado do meio da tarde em diante.",
+          "fact": "Veintidós reseñas encontraron algo cerrado desde media tarde.",
           "figures": [
-            "Vinte e duas"
+            "Veintidós"
           ],
           "topics": [
             "markets",
@@ -6567,9 +6579,9 @@
           "scale": null
         },
         {
-          "fact": "Em doze delas, o que tinha fechado eram as lojas de tecidos, roupas e roupa de cama, enquanto as barracas de comida continuavam funcionando.",
+          "fact": "En doce de ellas, lo que había cerrado eran las tiendas de telas, ropa y ropa de cama, mientras los puestos de comida seguían funcionando.",
           "figures": [
-            "doze"
+            "doce"
           ],
           "topics": [
             "markets",
@@ -6579,12 +6591,25 @@
           "scale": null
         },
         {
-          "fact": "Quarenta avaliações descrevem as barracas de comida abertas e movimentadas à noite, e nove delas citam um horário entre 7 e 11 da noite.",
+          "fact": "Cuarenta reseñas describen los puestos de comida abiertos y con mucha gente al final de la tarde o en la noche, y nueve de ellas dan una hora concreta entre las 7 y las 11 p. m.",
           "figures": [
-            "Quarenta",
-            "nove",
+            "Cuarenta",
+            "nueve",
             "7",
-            "11 da noite"
+            "11 p. m."
+          ],
+          "topics": [
+            "markets",
+            "timing",
+            "crowds"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Cuatro visitantes que llegaron a las 8:30 p. m. o después encontraron cerrados muchos de los puestos de comida.",
+          "figures": [
+            "Cuatro",
+            "8:30 p. m."
           ],
           "topics": [
             "markets",
@@ -6594,10 +6619,9 @@
           "scale": null
         },
         {
-          "fact": "Quatro avaliadores que chegaram às 8h30 da noite ou depois encontraram muitas das barracas de comida fechadas.",
+          "fact": "Uno, entre semana, encontró el mercado cerrado y muerto a las 8:30.",
           "figures": [
-            "Quatro",
-            "8h30 da noite"
+            "8:30"
           ],
           "topics": [
             "markets",
@@ -6606,10 +6630,9 @@
           "scale": null
         },
         {
-          "fact": "Outro encontrou cerca de metade das barracas fechada às 9, e outro não foi atendido em dois lugares às 9 da noite de um sábado.",
+          "fact": "Otro encontró cerca de la mitad de los puestos cerrados a las 9, y a otro no lo atendieron en dos lugares a las 9 de un sábado.",
           "figures": [
-            "9",
-            "9 da noite"
+            "9"
           ],
           "topics": [
             "markets",
@@ -6618,10 +6641,9 @@
           "scale": null
         },
         {
-          "fact": "Quatorze avaliações o descrevem nesse período, e três o encontraram fechando.",
+          "fact": "La cuarta reseña, escrita en coreano, dice que entre semana la mayor parte del mercado cierra hacia las 9, salvo los puestos del centro.",
           "figures": [
-            "Quatorze",
-            "três"
+            "9"
           ],
           "topics": [
             "markets",
@@ -6630,7 +6652,19 @@
           "scale": null
         },
         {
-          "fact": "No Mercado Mangwon, 19 avaliações contam que a pessoa chegou de manhã e encontrou barracas fechadas, ou alertam para não ir cedo.",
+          "fact": "Catorce reseñas lo describen al final de la tarde o en la noche, y tres lo encontraron cerrando.",
+          "figures": [
+            "Catorce",
+            "tres"
+          ],
+          "topics": [
+            "markets",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "En el mercado de Mangwon, 19 reseñas cuentan que llegaron por la mañana y encontraron puestos cerrados, o advierten que no conviene ir temprano.",
           "figures": [
             "19"
           ],
@@ -6641,25 +6675,24 @@
           "scale": null
         },
         {
-          "fact": "Dez delas dizem que as barracas de comida pronta começam por volta das 11h, e nove dessas dez estão escritas em chinês.",
+          "fact": "Diez de ellas dicen que los puestos de comida preparada empiezan hacia las 11, y nueve de esas diez están escritas en chino.",
           "figures": [
-            "Dez",
-            "11h",
-            "nove",
-            "dez"
+            "Diez",
+            "11",
+            "nueve"
           ],
           "topics": [
             "markets",
             "timing",
-            "language"
+            "dishes"
           ],
           "scale": null
         },
         {
-          "fact": "Cinco avaliações situam a abertura por volta das 9h, e uma delas acrescenta que as barracas que funcionam nesse horário são principalmente de hortifrúti, carnes, frutos do mar e acompanhamentos.",
+          "fact": "Cinco reseñas sitúan la apertura hacia las 9 a. m., y una de ellas agrega que los puestos que venden a esa hora son sobre todo de frutas y verduras, carne, pescados y mariscos, y guarniciones.",
           "figures": [
             "Cinco",
-            "9h"
+            "9 a. m."
           ],
           "topics": [
             "markets",
@@ -6668,10 +6701,9 @@
           "scale": null
         },
         {
-          "fact": "Duas encontraram a maioria das barracas aberta por volta das 10h30.",
+          "fact": "Dos encontraron la mayoría de los puestos abiertos hacia las 10:30.",
           "figures": [
-            "Duas",
-            "10h30"
+            "10:30"
           ],
           "topics": [
             "markets",
@@ -6680,23 +6712,22 @@
           "scale": null
         },
         {
-          "fact": "Nove avaliações dizem que ele funciona desde o início da manhã, e 16 descrevem um café da manhã por lá.",
+          "fact": "Nueve reseñas dicen que funciona desde primera hora de la mañana, y 16 cuentan que desayunaron allí.",
           "figures": [
-            "Nove",
+            "Nueve",
             "16"
           ],
           "topics": [
             "markets",
-            "timing"
+            "timing",
+            "dishes"
           ],
           "scale": null
         },
         {
-          "fact": "Dezoito avaliações descrevem um café da manhã por lá, e cinco situam a abertura por volta das 9h.",
+          "fact": "Siete visitantes que llegaron por la mañana encontraron tiendas aún sin abrir, y uno de ellos, que escribe en japonés, explica la división: a primera hora solo están abiertos los lugares que sirven comida.",
           "figures": [
-            "Dezoito",
-            "cinco",
-            "9h"
+            "Siete"
           ],
           "topics": [
             "markets",
@@ -6705,10 +6736,49 @@
           "scale": null
         },
         {
-          "fact": "Três avaliações dizem que a multidão chega a partir das 11h, mais ou menos.",
+          "fact": "Dieciocho reseñas describen un desayuno allí, y cinco sitúan la apertura hacia las 9 a. m.",
           "figures": [
-            "Três",
-            "11h"
+            "Dieciocho",
+            "cinco",
+            "9 a. m."
+          ],
+          "topics": [
+            "markets",
+            "timing",
+            "dishes"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Seis encontraron puestos aún sin abrir por la mañana.",
+          "figures": [
+            "Seis"
+          ],
+          "topics": [
+            "markets",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Dos de esas seis se refieren al piso de ropa vintage, en la planta alta, que según una reseña de octubre de 2025 ahora abre a las 11.",
+          "figures": [
+            "Dos",
+            "seis",
+            "11"
+          ],
+          "topics": [
+            "markets",
+            "shopping",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Tres reseñas dicen que la multitud llega a partir de las 11, más o menos.",
+          "figures": [
+            "Tres",
+            "11"
           ],
           "topics": [
             "markets",
@@ -6718,11 +6788,11 @@
           "scale": null
         },
         {
-          "fact": "Dez avaliações do Gwangjang, doze do Namdaemun e oito do Mangwon recomendam ir cedo ou são de quem foi cedo e encontrou tranquilo, e nos três mercados outros avaliadores foram cedo e encontraram parte do mercado ainda fechada.",
+          "fact": "Diez reseñas de Gwangjang, doce de Namdaemun y ocho de Mangwon recomiendan ir temprano o cuentan que así lo encontraron tranquilo, y en los tres mercados otros visitantes fueron temprano y encontraron parte del mercado todavía cerrada.",
           "figures": [
-            "Dez",
-            "doze",
-            "oito"
+            "Diez",
+            "doce",
+            "ocho"
           ],
           "topics": [
             "markets",
@@ -6732,7 +6802,7 @@
           "scale": null
         },
         {
-          "fact": "No Mercado Gwangjang, 15 avaliações dizem que algo fecha no domingo e 15 descrevem uma ida no domingo em que havia comida e muita gente.",
+          "fact": "En el mercado de Gwangjang, 15 reseñas dicen que algo cierra el domingo y 15 cuentan que fueron un domingo y encontraron comida y mucha gente.",
           "figures": [
             "15"
           ],
@@ -6744,9 +6814,21 @@
           "scale": null
         },
         {
-          "fact": "Nove avaliações dizem as duas coisas: as lojas que vendem mercadorias estavam fechadas e as barracas de comida estavam abertas.",
+          "fact": "Nueve reseñas dicen ambas cosas: las tiendas que venden mercancía estaban cerradas y los puestos de comida estaban abiertos.",
           "figures": [
-            "Nove"
+            "Nueve"
+          ],
+          "topics": [
+            "markets",
+            "timing",
+            "shopping"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "En el mercado de Namdaemun, once reseñas dicen que el domingo es día de descanso o que gran parte del mercado está cerrada.",
+          "figures": [
+            "once"
           ],
           "topics": [
             "markets",
@@ -6755,9 +6837,22 @@
           "scale": null
         },
         {
-          "fact": "No Mercado Namdaemun, onze avaliações dizem que domingo é dia de descanso ou que boa parte do mercado fecha.",
+          "fact": "Ocho fueron un domingo y encontraron puestos callejeros o puestos de comida funcionando, y siete reseñas dicen ambas cosas.",
           "figures": [
-            "onze"
+            "Ocho",
+            "siete"
+          ],
+          "topics": [
+            "markets",
+            "timing",
+            "dishes"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Tres más dicen que parte del mercado cierra o tiene horario reducido los fines de semana, sin precisar el día.",
+          "figures": [
+            "Tres"
           ],
           "topics": [
             "markets",
@@ -6766,10 +6861,9 @@
           "scale": null
         },
         {
-          "fact": "Oito são de quem foi no domingo e encontrou barracas de rua ou de comida funcionando, e sete avaliações dizem as duas coisas.",
+          "fact": "Su día de cierre, según las reseñas, es el lunes: tres de ellas, de enero de 2023, octubre de 2024 y octubre de 2025, dicen que algunos de los puestos más conocidos cierran los lunes.",
           "figures": [
-            "Oito",
-            "sete"
+            "tres"
           ],
           "topics": [
             "markets",
@@ -6778,9 +6872,12 @@
           "scale": null
         },
         {
-          "fact": "Onze avaliadores descrevem uma ida no domingo e nenhum relata algo fechado.",
+          "fact": "Doce reseñas cuentan que fueron un feriado y encontraron puestos o tiendas cerrados: siete en el mercado de Gwangjang, tres en el de Namdaemun y dos en el de Mangwon.",
           "figures": [
-            "Onze"
+            "Doce",
+            "siete",
+            "tres",
+            "dos"
           ],
           "topics": [
             "markets",
@@ -6789,9 +6886,11 @@
           "scale": null
         },
         {
-          "fact": "O dia de fechamento, segundo as avaliações, é a segunda-feira: três delas, de janeiro de 2023, outubro de 2024 e outubro de 2025, dizem que algumas das barracas mais conhecidas fecham às segundas.",
+          "fact": "Cuatro mencionan Chuseok, tres mencionan el día de Año Nuevo y dos mencionan el Año Nuevo Lunar.",
           "figures": [
-            "três"
+            "Cuatro",
+            "tres",
+            "dos"
           ],
           "topics": [
             "markets",
@@ -6800,34 +6899,7 @@
           "scale": null
         },
         {
-          "fact": "Doze avaliações descrevem uma ida em um feriado, com barracas ou lojas fechadas: sete no Mercado Gwangjang, três no Mercado Namdaemun e duas no Mercado Mangwon.",
-          "figures": [
-            "Doze",
-            "sete",
-            "três",
-            "duas"
-          ],
-          "topics": [
-            "markets",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Quatro citam o Chuseok, três citam o dia de Ano-Novo e duas citam o Ano-Novo Lunar.",
-          "figures": [
-            "Quatro",
-            "três",
-            "duas"
-          ],
-          "topics": [
-            "markets",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "No Mercado Gwangjang, cinco avaliações de feriado dizem que as barracas de comida estavam abertas mesmo assim.",
+          "fact": "En el mercado de Gwangjang, cinco reseñas de feriados dicen que los puestos de comida estaban abiertos de todos modos.",
           "figures": [
             "cinco"
           ],
@@ -6839,24 +6911,25 @@
           "scale": null
         },
         {
-          "fact": "Vinte e cinco avaliações do Mangwon dizem que os fins de semana são lotados ou aconselham um dia útil, o que equivale a 2,3% da amostra dele.",
+          "fact": "Veinticinco reseñas de Mangwon dicen que los fines de semana está repleto o aconsejan ir entre semana, lo que equivale al 2.3% de su muestra.",
           "figures": [
-            "Vinte e cinco",
-            "2,3%"
+            "Veinticinco",
+            "2.3%"
           ],
           "topics": [
             "markets",
-            "crowds"
+            "crowds",
+            "timing"
           ],
           "scale": null
         },
         {
-          "fact": "No Mercado Gwangjang são 12 avaliações, ou 0,8%, e no Mercado Namdaemun, 8 avaliações, ou 0,6%.",
+          "fact": "En el mercado de Gwangjang son 12 reseñas, o el 0.8%, y en el de Namdaemun 8 reseñas, o el 0.6%.",
           "figures": [
             "12",
-            "0,8%",
+            "0.8%",
             "8",
-            "0,6%"
+            "0.6%"
           ],
           "topics": [
             "markets",
@@ -6865,33 +6938,35 @@
           "scale": null
         },
         {
-          "fact": "Dezoito das 25 avaliações do Mangwon estão escritas em coreano, e cinco delas falam de estacionamento.",
+          "fact": "Dieciocho de las 25 reseñas de Mangwon están escritas en coreano, y cinco de ellas tratan del estacionamiento.",
           "figures": [
-            "Dezoito",
+            "Dieciocho",
             "25",
             "cinco"
           ],
           "topics": [
             "markets",
+            "crowds",
             "language"
           ],
           "scale": null
         },
         {
-          "fact": "Nove avaliações dizem que estava lotado em dia útil também, entre elas uma de segunda-feira e uma de quinta à tarde.",
+          "fact": "Nueve reseñas dicen que también había mucha gente entre semana, entre ellas las de un lunes y un jueves por la tarde.",
           "figures": [
-            "Nove"
+            "Nueve"
           ],
           "topics": [
             "markets",
-            "crowds"
+            "crowds",
+            "timing"
           ],
           "scale": null
         },
         {
-          "fact": "Onze avaliações dizem de onde tiraram o horário e depois contam que ele não se confirmou: Google Maps, um guia de viagem, a internet, uma placa, o horário de fechamento informado.",
+          "fact": "Once reseñas mencionan de dónde sacaron el horario y luego dicen que no se cumplió: Google Maps, una guía de viaje, internet, un letrero, la hora de cierre indicada.",
           "figures": [
-            "Onze"
+            "Once"
           ],
           "topics": [
             "markets",
@@ -6901,23 +6976,11 @@
           "scale": null
         },
         {
-          "fact": "Cinco são sobre o Mercado Gwangjang, cinco sobre o Mercado Namdaemun e uma sobre o Mercado Mangwon.",
+          "fact": "Cinco son sobre el mercado de Gwangjang, cinco sobre el de Namdaemun y una sobre el de Mangwon.",
           "figures": [
             "Cinco",
             "cinco",
-            "uma"
-          ],
-          "topics": [
-            "markets",
-            "timing"
-          ],
-          "scale": "Onze avaliações dizem de onde tiraram o horário e depois contam que ele não se confirmou: Google Maps, um guia de viagem, a internet, uma placa, o horário de fechamento informado."
-        },
-        {
-          "fact": "Treze avaliações do Gwangjang e treze do Namdaemun informam a hora em que encontraram algo fechado.",
-          "figures": [
-            "Treze",
-            "treze"
+            "una"
           ],
           "topics": [
             "markets",
@@ -6926,11 +6989,51 @@
           "scale": null
         },
         {
-          "fact": "Este artigo usa as avaliações com nota dos três mercados para os quais temos uma amostra representativa, coletada sem filtrar por nota: 1.458 do Mercado Gwangjang, 1.376 do Mercado Namdaemun e 1.089 do Mercado Mangwon, vindas do Google Maps e do TripAdvisor.",
+          "fact": "En el mercado de Namdaemun, a los autores de dos reseñas en japonés les habían dicho que el mercado funciona hasta las 11 p. m.; uno llegó después de las 8 y el otro después de las 9, y ambos encontraron casi todo cerrado.",
           "figures": [
-            "1.458",
-            "1.376",
-            "1.089"
+            "dos",
+            "11 p. m.",
+            "8",
+            "9"
+          ],
+          "topics": [
+            "markets",
+            "timing",
+            "language"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "El autor de una reseña citada más arriba había leído que el mercado de Gwangjang cierra a las 6 p. m. y encontró la comida en marcha a las 10.",
+          "figures": [
+            "6 p. m.",
+            "10"
+          ],
+          "topics": [
+            "markets",
+            "timing",
+            "dishes"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Trece reseñas de Gwangjang y trece de Namdaemun dan una hora en la que encontraron algo cerrado.",
+          "figures": [
+            "Trece",
+            "trece"
+          ],
+          "topics": [
+            "markets",
+            "timing"
+          ],
+          "scale": null
+        },
+        {
+          "fact": "Este artículo usa las reseñas con calificación de los tres mercados de los que tenemos una muestra representativa, recopilada sin filtrar por calificación: 1458 del mercado de Gwangjang, 1376 del mercado de Namdaemun y 1089 del mercado de Mangwon, de Google Maps y TripAdvisor.",
+          "figures": [
+            "1458",
+            "1376",
+            "1089"
           ],
           "topics": [
             "markets"
@@ -6938,7 +7041,7 @@
           "scale": null
         },
         {
-          "fact": "Juntas, elas retornam 551 avaliações, escritas entre 2018 e 2026.",
+          "fact": "Juntas arrojan 551 reseñas, escritas entre 2018 y 2026.",
           "figures": [
             "551",
             "2018",
@@ -7092,14 +7195,13 @@
       ]
     },
     "hotteok-seul-namdaemun-mangwon-gwangjang": {
-      "hash": "75a81630a8ead7985974757f23afd7d2a6519823ae0037f8406b702e43b667fc",
+      "hash": "a4d0b6f5353f2e821710be53064cf452521862f3f97591bc81ef471e6bca24c8",
       "candidatos": [
         {
-          "fact": "Nas nossas amostras, o hotteok é citado em 6,8% das avaliações do Mercado Namdaemun, 7,1% do Mangwon e 2,3% do Gwangjang",
+          "fact": "En Namdaemun atrae el hotteok de verduras relleno de fideos de vidrio, que se vende cerca de la puerta 2; doce reseñas describen la fila.",
           "figures": [
-            "6,8%",
-            "7,1%",
-            "2,3%"
+            "2",
+            "12"
           ],
           "topics": [
             "markets",
@@ -7108,19 +7210,7 @@
           "scale": null
         },
         {
-          "fact": "No Namdaemun, o atrativo é o hotteok de legumes com macarrão transparente, vendido perto do Portão 2, e doze avaliações descrevem a fila",
-          "figures": [
-            "doze"
-          ],
-          "topics": [
-            "markets",
-            "dishes",
-            "crowds"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Das 84 pessoas que dizem como estava o seu, 76 o consideram bom",
+          "fact": "De 84 personas que dicen qué tal sabía, 76 lo califican de bueno.",
           "figures": [
             "84",
             "76"
@@ -7132,9 +7222,9 @@
           "scale": null
         },
         {
-          "fact": "Vinte e nove das 93 avaliações citam a versão de legumes, também chamada de hotteok de japchae: uma massa frita recheada com macarrão transparente e legumes",
+          "fact": "Veintinueve de las 93 reseñas nombran la versión de verduras, también llamada japchae hotteok: una masa frita rellena de fideos de vidrio y verduras.",
           "figures": [
-            "Vinte e nove",
+            "29",
             "93"
           ],
           "topics": [
@@ -7144,44 +7234,9 @@
           "scale": null
         },
         {
-          "fact": "40 minute wait in mid- afternoon for savory vegetable hotteok",
+          "fact": "Cuarenta y una de las 43 opiniones sobre el sabor en el mercado de Namdaemun son buenas.",
           "figures": [
-            "40 minute"
-          ],
-          "topics": [
-            "markets",
-            "crowds",
-            "dishes"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "This stall had a 20-30minute line up at every time we walked past.",
-          "figures": [
-            "20-30"
-          ],
-          "topics": [
-            "markets",
-            "crowds"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Went here at 7AM, there was no line on the famous vegetable hotteok at the entrance.",
-          "figures": [
-            "7AM"
-          ],
-          "topics": [
-            "markets",
-            "crowds",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Quarenta e um dos 43 veredictos no Mercado Namdaemun são bons",
-          "figures": [
-            "Quarenta e um",
+            "41",
             "43"
           ],
           "topics": [
@@ -7191,9 +7246,9 @@
           "scale": null
         },
         {
-          "fact": "No Mercado Mangwon, treze avaliações citam a mesma barraca: Hunhun Hotteok (훈훈호떡), nome que também aparece nas avaliações como Hoon Hoon e Hun Hun",
+          "fact": "En el mercado de Mangwon, trece reseñas nombran un mismo puesto: Hunhun Hotteok (훈훈호떡), que también aparece escrito como Hoon Hoon y Hun Hun.",
           "figures": [
-            "treze"
+            "13"
           ],
           "topics": [
             "markets",
@@ -7202,50 +7257,31 @@
           "scale": null
         },
         {
-          "fact": "Oito avaliações dizem que o popular hotteok fica no subsolo",
+          "fact": "Ocho reseñas dicen que el hotteok popular está en el sótano.",
           "figures": [
-            "Oito"
+            "8"
           ],
           "topics": [
-            "markets",
-            "dishes"
+            "markets"
           ],
           "scale": null
         },
         {
-          "fact": "Uma pessoa coreana esperou 50 minutos em fevereiro de 2023 e concluiu que o hotteok vale uma espera curta em dia de semana, mas que é difícil justificar cinquenta minutos",
+          "fact": "Una persona coreana esperó 50 minutos en febrero de 2023 y concluyó que el hotteok está bien para una espera corta entre semana, pero que es difícil de justificar por cincuenta minutos.",
           "figures": [
-            "50 minutos"
+            "50"
           ],
           "topics": [
             "markets",
+            "timing",
             "crowds"
           ],
           "scale": null
         },
         {
-          "fact": "go early in the morning, no Queues at all",
-          "figures": [],
-          "topics": [
-            "markets",
-            "crowds",
-            "timing"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Also the hoddeok place (either cash or bank transfer).",
-          "figures": [],
-          "topics": [
-            "markets",
-            "payments"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Vinte e seis dos 29 veredictos são bons",
+          "fact": "Veintiséis de las 29 opiniones sobre el sabor son buenas.",
           "figures": [
-            "Vinte e seis",
+            "26",
             "29"
           ],
           "topics": [
@@ -7255,10 +7291,10 @@
           "scale": null
         },
         {
-          "fact": "só 34 das suas 1.458 avaliações citam o hotteok",
+          "fact": "El mercado de Gwangjang es conocido por otras cosas, y solo 34 de sus 1458 reseñas nombran el hotteok.",
           "figures": [
             "34",
-            "1.458"
+            "1458"
           ],
           "topics": [
             "markets",
@@ -7267,11 +7303,11 @@
           "scale": null
         },
         {
-          "fact": "Dos doze veredictos, nove são bons e três consideram o hotteok comum",
+          "fact": "Nueve de las doce opiniones sobre el sabor son buenas y tres lo califican de común y corriente.",
           "figures": [
-            "doze",
-            "nove",
-            "três"
+            "9",
+            "12",
+            "3"
           ],
           "topics": [
             "markets",
@@ -7280,10 +7316,10 @@
           "scale": null
         },
         {
-          "fact": "A pessoa pediu um hotteok clássico e esperava pagar ₩2.000, mas cobraram ₩2.500",
+          "fact": "Quien la escribió pidió un hotteok clásico, esperaba pagar 2000 wones y le cobraron 2500",
           "figures": [
-            "₩2.000",
-            "₩2.500"
+            "2000",
+            "2500"
           ],
           "topics": [
             "markets",
@@ -7292,11 +7328,11 @@
           "scale": null
         },
         {
-          "fact": "Os preços relatados no Mercado Namdaemun sobem de forma constante: ₩1.000 em três avaliações do fim de 2019 e do início de 2020, ₩2.000 pelo de legumes em junho de 2024 e ₩2.500 em duas avaliações de maio e junho de 2025",
+          "fact": "Los precios que se mencionan en el mercado de Namdaemun suben de forma constante: 1000 wones en tres reseñas de finales de 2019 y principios de 2020, 2000 wones por el de verduras en junio de 2024 y 2500 wones en dos reseñas de mayo y junio de 2025.",
           "figures": [
-            "₩1.000",
-            "₩2.000",
-            "₩2.500"
+            "1000",
+            "2000",
+            "2500"
           ],
           "topics": [
             "markets",
@@ -7305,9 +7341,9 @@
           "scale": null
         },
         {
-          "fact": "Uma avaliação japonesa de dezembro de 2025 observa que o hotteok ali tinha ficado mais caro, com preços a partir de ₩2.000",
+          "fact": "Una reseña japonesa de diciembre de 2025 señala que el hotteok había subido allí, con precios desde 2000 wones.",
           "figures": [
-            "₩2.000"
+            "2000"
           ],
           "topics": [
             "markets",
@@ -7316,49 +7352,14 @@
           "scale": null
         },
         {
-          "fact": "Este artigo usa três amostras de avaliações com nota do Google Maps e do TripAdvisor, todas coletadas sem filtro por nota: 1.376 avaliações do Mercado Namdaemun, 1.089 do Mercado Mangwon e 1.458 do Mercado Gwangjang",
+          "fact": "Este artículo usa tres muestras de reseñas con calificación de Google Maps y TripAdvisor, cada una recopilada sin filtrar por calificación: 1376 reseñas del mercado de Namdaemun, 1089 del mercado de Mangwon y 1458 del mercado de Gwangjang.",
           "figures": [
-            "1.376",
-            "1.089",
-            "1.458"
+            "1376",
+            "1089",
+            "1458"
           ],
           "topics": [
             "markets"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "O resultado são 204 avaliações: 93, 77 e 34",
-          "figures": [
-            "204",
-            "93",
-            "77",
-            "34"
-          ],
-          "topics": [
-            "markets",
-            "dishes"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Elas vão de novembro de 2018 a setembro de 2026, e 126 são de 2025 ou 2026",
-          "figures": [
-            "126"
-          ],
-          "topics": [
-            "markets"
-          ],
-          "scale": "Elas vão de novembro de 2018 a setembro de 2026, e 126 são de 2025 ou 2026"
-        },
-        {
-          "fact": "Uma avaliação só conta como veredito quando a pessoa comeu o hotteok e diz como estava: é o caso de 84",
-          "figures": [
-            "84"
-          ],
-          "topics": [
-            "markets",
-            "dishes"
           ],
           "scale": null
         }
@@ -8865,78 +8866,65 @@
       ]
     },
     "mayak-gimbap-mercado-gwangjang": {
-      "hash": "99bc27bae48d5c2c6e7804b26a3e36f7257953c7666a7e094fb2da47642d1555",
+      "hash": "0fbfa78616a2d49d0908169f3c4b684d8b0923b6db089c78d87b7131ed61fe70",
       "candidatos": [
         {
-          "fact": "Três avaliações informam o preço, e todas falam em ₩3.000 a porção: duas de 2019 e uma de outubro de 2025",
+          "fact": "De 1458 reseñas del mercado, 124 nombran el gimbap y 40 de ellas lo llaman mayak gimbap, la versión de un bocado",
           "figures": [
-            "₩3.000",
-            "2019",
-            "outubro de 2025"
+            "1458",
+            "124",
+            "40"
           ],
           "topics": [
             "markets",
-            "pricing",
             "dishes"
           ],
           "scale": null
         },
         {
-          "fact": "Três avaliações relatam que uma barraca esperava um pedido por pessoa, ou mais",
-          "figures": [
-            "Três"
-          ],
-          "topics": [
-            "markets",
-            "etiquette",
-            "dishes"
-          ],
-          "scale": "De 1.458 avaliações do mercado, 124 citam o gimbap e 40 delas o chamam de mayak gimbap, a versão de uma mordida só"
-        },
-        {
-          "fact": "Das 42 pessoas que dão um veredito, 33 dizem que o gimbap estava bom",
+          "fact": "Cuarenta y dos dicen qué tal sabía: 33 lo califican de bueno, 8 de común y a 1 no le gustó",
           "figures": [
             "42",
-            "33"
+            "33",
+            "8",
+            "1"
           ],
           "topics": [
             "dishes",
             "markets"
           ],
-          "scale": "Quarenta e duas avaliações dizem o que acharam do sabor do gimbap"
+          "scale": "Las cifras provienen del corpus de investigación de SeoulFoodTour."
         },
         {
-          "fact": "Oito o consideram comum e uma não gostou",
+          "fact": "Tres dan un precio de 3000 wones la porción, la última de octubre de 2025, y tres hablan de un puesto que esperaba una porción por persona",
           "figures": [
-            "Oito",
-            "uma"
+            "3000"
           ],
           "topics": [
+            "pricing",
             "dishes",
             "markets"
           ],
-          "scale": "Quarenta e duas avaliações dizem o que acharam do sabor do gimbap"
+          "scale": null
         },
         {
-          "fact": "Quarenta das 124 estão escritas em japonês, 33 em inglês, 32 em chinês e 16 em coreano",
+          "fact": "Cuarenta de las 124 están escritas en japonés, 33 en inglés, 32 en chino y 16 en coreano",
           "figures": [
-            "Quarenta",
-            "124",
+            "40",
             "33",
             "32",
             "16"
           ],
           "topics": [
             "language",
-            "markets",
-            "dishes"
+            "markets"
           ],
           "scale": null
         },
         {
-          "fact": "Cinquenta das 124 apenas listam o gimbap entre as coisas que o mercado vende",
+          "fact": "Cincuenta de las 124 solo incluyen el gimbap en la lista de cosas que vende el mercado",
           "figures": [
-            "Cinquenta",
+            "50",
             "124"
           ],
           "topics": [
@@ -8946,88 +8934,114 @@
           "scale": null
         },
         {
-          "fact": "O único veredito negativo é uma avaliação de uma estrela, de 2019, escrita por alguém que também foi cobrado duas vezes por outro prato",
+          "fact": "El único veredicto negativo es una reseña de una estrella de 2019, de alguien a quien además le cobraron dos veces otro plato",
           "figures": [
-            "uma estrela",
             "2019"
           ],
           "topics": [
-            "markets",
             "dishes",
-            "pricing"
+            "pricing",
+            "markets"
           ],
           "scale": null
         },
         {
-          "fact": "Sete dos 42 vereditos vêm de avaliações de três estrelas ou menos, e três dos sete são positivos",
+          "fact": "Siete de los 42 veredictos vienen de reseñas de tres estrellas o menos, y tres de esos siete son buenos",
           "figures": [
-            "Sete",
             "42",
-            "três estrelas",
-            "três"
+            "3",
+            "7"
           ],
           "topics": [
-            "markets",
+            "dishes",
+            "markets"
+          ],
+          "scale": "Las cifras provienen del corpus de investigación de SeoulFoodTour."
+        },
+        {
+          "fact": "Ocho reseñas describen el tamaño: tamaño bocado, mini, de un bocado cada uno",
+          "figures": [
+            "8"
+          ],
+          "topics": [
+            "dishes"
+          ],
+          "scale": "Las cifras provienen del corpus de investigación de SeoulFoodTour."
+        },
+        {
+          "fact": "Cuatro mencionan la salsa para mojar, que es mostaza o mostaza con salsa de soya",
+          "figures": [
+            "4"
+          ],
+          "topics": [
+            "dishes"
+          ],
+          "scale": "Las cifras provienen del corpus de investigación de SeoulFoodTour."
+        },
+        {
+          "fact": "Dos reseñas mencionan una versión con hoja de perilla",
+          "figures": [
+            "2"
+          ],
+          "topics": [
+            "dishes"
+          ],
+          "scale": "Las cifras provienen del corpus de investigación de SeoulFoodTour."
+        },
+        {
+          "fact": "Trece personas lo comieron junto con tteokbokki, la combinación que los puestos venden lado a lado",
+          "figures": [
+            "13"
+          ],
+          "topics": [
+            "dishes",
+            "markets"
+          ],
+          "scale": "Las cifras provienen del corpus de investigación de SeoulFoodTour."
+        },
+        {
+          "fact": "Tres reseñas dan un precio, y todas dicen 3000 wones la porción: dos de 2019 y una de octubre de 2025",
+          "figures": [
+            "3000",
+            "2019"
+          ],
+          "topics": [
+            "pricing",
             "dishes"
           ],
           "scale": null
         },
         {
-          "fact": "Oito avaliações descrevem o tamanho: de uma mordida, mini, uma mordida cada",
+          "fact": "Monyeo Gimbap (모녀김밥) es el nombre que dan las reseñas: aparece en cuatro, todas escritas en chino",
           "figures": [
-            "Oito"
-          ],
-          "topics": [
-            "dishes",
-            "markets"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Quatro mencionam o molho, que é mostarda ou mostarda com molho de soja",
-          "figures": [
-            "Quatro"
-          ],
-          "topics": [
-            "dishes",
-            "markets"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Treze pessoas comeram o gimbap junto com tteokbokki, a combinação que as barracas vendem lado a lado",
-          "figures": [
-            "Treze"
-          ],
-          "topics": [
-            "dishes",
-            "markets"
-          ],
-          "scale": null
-        },
-        {
-          "fact": "Monyeo Gimbap (모녀김밥) é o nome que aparece nas avaliações, em quatro delas, todas escritas em chinês",
-          "figures": [
-            "quatro"
+            "4"
           ],
           "topics": [
             "markets",
             "dishes",
             "language"
           ],
+          "scale": "Las cifras provienen del corpus de investigación de SeoulFoodTour."
+        },
+        {
+          "fact": "Este artículo usa una parte: 1458 reseñas con calificación del mercado de Gwangjang en Google Maps y TripAdvisor, recopiladas sin filtrar por calificación, de las cuales 242 dan de una a tres estrellas y 1216 dan cuatro o cinco",
+          "figures": [
+            "1458",
+            "242",
+            "1216"
+          ],
+          "topics": [
+            "markets"
+          ],
           "scale": null
         },
         {
-          "fact": "Isso dá 124 avaliações: 69 do Google Maps e 55 do TripAdvisor, datadas de março de 2019 a setembro de 2026, sendo 76 de 2025 ou 2026",
+          "fact": "Eso da 124 reseñas: 69 de Google Maps y 55 de TripAdvisor, con fechas de marzo de 2019 a septiembre de 2026, 76 de ellas de 2025 o 2026",
           "figures": [
             "124",
             "69",
             "55",
-            "março de 2019",
-            "setembro de 2026",
-            "76",
-            "2025",
-            "2026"
+            "76"
           ],
           "topics": [
             "markets",
